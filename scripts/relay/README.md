@@ -148,15 +148,15 @@ GET  /library-counts   → 200 {"ok":true,"counts":{"AnoMech@library":12},"likes
 GitHub 自带的 `schedule` 实测不可靠：`translate.yml` 的周一自动跑，9/21 晚到北京 17:49、9/28 晚到 18:46（都应在 12:00），
 其余定时工作流也普遍晚 2.5–6 小时，有时整个事件不触发。所以**准点触发改由本 worker 负责**：
 
-- **Cloudflare Cron Trigger** `0 0 * * 1,5`（UTC，= 北京时间周一/周五 08:00）
+- **Cloudflare Cron Trigger** `0 0 * * *`（每天 UTC 00:00，即北京时间 08:00）
 - → worker `scheduled()` → GitHub `repository_dispatch`（`translate-now`）→ 立即起一轮 `translate.yml`
 - 用 `repository_dispatch` 而不是 `workflow_dispatch`：前者只需要 App 已具备的 **Contents: Read and write**（界面译文直传在用），后者要额外开 Actions 权限
-- `translate.yml` 里的两个 `schedule` 保留作为兜底；重复跑到时是增量，不会重翻
+- 这条 Cron 是唯一的定时入口。手动运行和插件仓库投稿仍可额外触发增量翻译。
 
 启用步骤（Cloudflare 后台，一次）：
 1. worker → **Edit code** → 粘贴本仓库最新的 `scripts/relay/worker.js` → Deploy（v7 起才有 `scheduled` 处理器）
-2. worker → **Settings → Triggers → Cron Triggers → Add**：`0 0 * * 1,5` → Save
-3. 验证：临时再加一条 `*/10 * * * *`，10 分钟内 GitHub Actions 应出现一条 `repository_dispatch` 的 `update-translations` 运行；验证完删掉临时条目
+2. 在 Worker 的 **Settings → Trigger Events → Cron Triggers** 编辑现有规则为 `0 0 * * *` 并保存。首次配置时添加这一条规则。
+3. 刷新后确认只有一条 Cron，下一次执行时间为 UTC 00:00。到点后可在 GitHub Actions 查看中继触发的 `update-translations` 运行。
 
 ## 防滥用（现状）
 

@@ -2,9 +2,7 @@ name: update-translations
 
 # 节奏（三处对齐，可单独改）：
 #   · 下载数：download-count.yml 每半小时及发布版本时回写下载数（数据统计，与译文无关）
-#   · 全量译文：周一与周五 08:00（北京时间）跑本工作流，只翻译新增或原文改过的条目
-#     （准点由 scripts/relay 的中继 Worker Cron 发 repository_dispatch 触发；
-#      GitHub 自带 schedule 不可靠——实测延迟 5–7 小时、偶发整次丢掉，只留作兜底）
+#   · 目录译文：每天北京时间 08:00 由 Cloudflare 中继定时触发一次增量翻译。
 #   · 一行简介与冷门仓库：Aetherfeed 不含 Punchline、也不收录国服/小众库，
 #     所以工作流会先看 `scripts/repos.txt`（维护者用 scripts/export-repo-list.py 从本机导出的仓库清单），
 #     拿真实仓库文件当语料；没有这份清单时退回只用 Aetherfeed。
@@ -14,12 +12,8 @@ name: update-translations
 #     （玩家译文 Source=user，机器译永不覆盖）。插件侧每两周拉一次新词表。
 
 on:
-  schedule:
-    # 每周一、周五 00:00 UTC（北京时间 08:00）——兜底；GitHub 的 schedule 实测会延迟数小时
-    - cron: '0 0 * * 1'
-    - cron: '0 0 * * 5'
   repository_dispatch:
-    # 中继 Worker（scripts/relay）的 Cloudflare Cron Trigger 准点唤醒：0 0 * * 1,5
+    # Cloudflare Cron（0 0 * * *，UTC）和插件仓库投稿工作流共用此事件。
     types: [translate-now]
   workflow_dispatch:
     inputs:

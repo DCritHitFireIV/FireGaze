@@ -37,7 +37,7 @@
 //       reset 同时持久抑制这份基线；旧基线不会在清空后复活。管理失败如实返回，不回滚删除。
 //   · 准点唤醒译文工作流（Cloudflare Cron Trigger）——2026-10-05 新增（v7）：
 //       GitHub 自带 schedule 实测延迟数小时（9/21、9/28 的周一跑晚了 5.8/6.8 小时），
-//       所以周一/周五 00:00 UTC（北京 08:00）由本 worker 发 repository_dispatch(translate-now)。
+//       每天 00:00 UTC（北京时间 08:00）由本 worker 发 repository_dispatch(translate-now)。
 //
 // 鉴权（二选一，客户端不持有任何凭据）：
 //   ① GitHub App（推荐，「机器人」身份，不用任何个人 token）：
@@ -1389,7 +1389,7 @@ async function githubToken(env, repo, context = null) {
   return env.GITHUB_TOKEN ?? null; // 兼容旧部署
 }
 
-// ── 准点唤醒译文工作流（Cloudflare Cron Trigger：0 0 * * 1,5）──
+// ── 每日唤醒译文工作流（Cloudflare Cron Trigger：0 0 * * *）──
 // 用 repository_dispatch 而不是 workflow_dispatch：前者只要 App 已具备的 Contents: R/W，
 // 后者要额外开 Actions: R/W。
 async function dispatchTranslate(env) {
@@ -1558,7 +1558,7 @@ export default {
     return json({ ok: true, issue: issue.html_url, number: issue.number });
   },
 
-  // Cloudflare Cron Trigger（0 0 * * 1,5 = 北京周一/周五 08:00）：准点唤醒译文工作流。
+  // Cloudflare 每天北京时间 08:00 触发一次。
   // 失败只记日志：工作流里的 schedule 兜底，且 cron 下一轮还会再来。
   async scheduled(controller, env, ctx) {
     try {
