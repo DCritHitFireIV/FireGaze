@@ -1,0 +1,5779 @@
+{
+  "issue": "direct-2026-12-06T09-25-08-803Z-7006fa9d",
+  "receivedAt": "2026-12-06 09:25:26",
+  "author": "匿名直传",
+  "plugin": "DiademGatherer",
+  "fingerprint": "519033bbac38c143",
+  "packFile": "DiademGatherer@user-519033.json",
+  "accepted": 717,
+  "filled": 717,
+  "overwritten": 0,
+  "kept": 0,
+  "rejected": [],
+  "payload": {
+    "type": "uit-contribution",
+    "plugin": "DiademGatherer",
+    "kinds": [
+      "llm"
+    ],
+    "entries": [
+      {
+        "Original": "[DiademGatherer] Auto-logout cancelled (",
+        "Translated": "[DiademGatherer] 自动登出已取消 (",
+        "Context": "AutoLogoutManager.Cancel",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Auto-logout timed out (blocked by combat or UI) — cancelled.",
+        "Translated": "[DiademGatherer] 自动登出超时（被战斗或界面阻挡） — 已取消。",
+        "Context": "AutoLogoutManager.OnFrameworkUpdate",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Logging out (",
+        "Translated": "[DiademGatherer] 正在登出 (",
+        "Context": "AutoLogoutManager.OnFrameworkUpdate",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " min (",
+        "Translated": " 分钟 (",
+        "Context": "AutoLogoutManager.Schedule",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Click Cancel Logout in the window to abort.",
+        "Translated": "点击窗口中的“取消登出”以中止。",
+        "Context": "AutoLogoutManager.Schedule",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Auto-logout scheduled in ",
+        "Translated": "[DiademGatherer] 自动登出已安排在 ",
+        "Context": "AutoLogoutManager.Schedule",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Gear and Furniture",
+        "Translated": "装备与家具",
+        "Context": "Configuration..cctor",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "Materials",
+        "Translated": "材料",
+        "Context": "Configuration..cctor",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "Scrips",
+        "Translated": "票券",
+        "Context": "Configuration..cctor",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Scrips spent — returning to Potkin to finish turning in.",
+        "Translated": "[DiademGatherer] 票券已花费 — 返回波特金处完成交票。",
+        "Context": "CraftingManager.EndShopping",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Shopping complete.",
+        "Translated": "[DiademGatherer] 购物完成。",
+        "Context": "CraftingManager.EndShopping",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " scrips — spending at Enie before they cap.",
+        "Translated": " 票券 — 在达到上限前于艾妮处花费。",
+        "Context": "CraftingManager.EnterShopStage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Crafting loop is mid-step — let it finish or Stop first.",
+        "Translated": "[DiademGatherer] 制作循环正在执行中 — 请等待其完成或先点击停止。",
+        "Context": "CraftingManager.ForceKupo",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Kupo runs in the Firmament — go there first.",
+        "Translated": "[DiademGatherer] 库啵抽奖在苍穹街进行 — 请先前往该处。",
+        "Context": "CraftingManager.ForceKupo",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Play Kupo Now — heading to Lizbeth.",
+        "Translated": "[DiademGatherer] 立即进行库啵抽奖 — 正在前往莉丝贝特处。",
+        "Context": "CraftingManager.ForceKupo",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Stop the Route/Fishing loop first.",
+        "Translated": "[DiademGatherer] 请先停止路线/钓鱼循环。",
+        "Context": "CraftingManager.ForceKupo",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] vnavmesh is not available.",
+        "Translated": "[DiademGatherer] vnavmesh 不可用。",
+        "Context": "CraftingManager.ForceKupo",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Crafting/Shop loop is already running — Stop it first.",
+        "Translated": "[DiademGatherer] 制作/商店循环已在运行 — 请先停止它。",
+        "Context": "CraftingManager.ForceShop",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Enie is in the Firmament — go there first.",
+        "Translated": "[DiademGatherer] 艾妮位于苍穹街 — 请先前往该处。",
+        "Context": "CraftingManager.ForceShop",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] No enabled purchase goals with remaining count (or shopping is disabled).",
+        "Translated": "[DiademGatherer] 没有剩余数量的启用购买目标（或购物功能已禁用）。",
+        "Context": "CraftingManager.ForceShop",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Spend Scrips Now — heading to Enie.",
+        "Translated": "[DiademGatherer] 立即花费票券 — 正在前往艾妮处。",
+        "Context": "CraftingManager.ForceShop",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " cap — skipping its turn-ins. Switch off ",
+        "Translated": " 达到上限 — 跳过其交票。请关闭 ",
+        "Context": "CraftingManager.HandleAwaitTurnIn",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " mid-turn-in — pausing to spend before the cap.",
+        "Translated": " 交票中 — 暂停并在达到上限前花费票券。",
+        "Context": "CraftingManager.HandleAwaitTurnIn",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " toward kupo).",
+        "Translated": " 用于库啵抽奖)。",
+        "Context": "CraftingManager.HandleAwaitTurnIn",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "\"Stop at a class score cap\" in Settings if that looks wrong.",
+        "Translated": "设置中的“达到职业分数上限时停止”，如果显示有误请检查此项。",
+        "Context": "CraftingManager.HandleAwaitTurnIn",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "'s class is at ",
+        "Translated": " 的职业分数已达到 ",
+        "Context": "CraftingManager.HandleAwaitTurnIn",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": ", at or past the ",
+        "Translated": "，达到或超过 ",
+        "Context": "CraftingManager.HandleAwaitTurnIn",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Kupo vouchers are full — turn-ins would earn nothing. Playing kupo first, then finishing the batch.",
+        "Translated": "[DiademGatherer] 库啵券已满 — 交票将不会获得任何收益。将先进行库啵抽奖，然后再完成当前批次。",
+        "Context": "CraftingManager.HandleAwaitTurnIn",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Scrips at ",
+        "Translated": "[DiademGatherer] 票券数量：",
+        "Context": "CraftingManager.HandleAwaitTurnIn",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Turn-in complete (",
+        "Translated": "[DiademGatherer] 交票完成 (",
+        "Context": "CraftingManager.HandleAwaitTurnIn",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Turn-in stalled — stopping. (Hand-in window name may differ.)",
+        "Translated": "[DiademGatherer] 交票停滞 — 正在停止。（提交窗口的名称可能有所不同。）",
+        "Context": "CraftingManager.HandleAwaitTurnIn",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": " nearby — stopping.",
+        "Translated": " 在附近 — 正在停止。",
+        "Context": "CraftingManager.HandleGoTo",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Can't find ",
+        "Translated": "[DiademGatherer] 找不到 ",
+        "Context": "CraftingManager.HandleGoTo",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Vouchers spent — back to Potkin to finish the turn-in.",
+        "Translated": "[DiademGatherer] 库啵券已花费 — 返回波特金处完成交票。",
+        "Context": "CraftingManager.HandleKupoWrapUp",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " via Artisan.",
+        "Translated": " 通过 Artisan。",
+        "Context": "CraftingManager.HandleStartBatch",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "\" is a different crafter's recipe than your current job — switch class (or let Artisan's gearset settings handle it).",
+        "Translated": "” 是当前职业以外的制作职业配方 — 请切换职业（或让 Artisan 的装备组设置来处理）。",
+        "Context": "CraftingManager.HandleStartBatch",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "\" — check the name. Stopping.",
+        "Translated": "” — 请检查名称。正在停止。",
+        "Context": "CraftingManager.HandleStartBatch",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] \"",
+        "Translated": "[DiademGatherer] “",
+        "Context": "CraftingManager.HandleStartBatch",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Artisan rejected the craft request. Stopping.",
+        "Translated": "[DiademGatherer] Artisan 拒绝了制作请求。正在停止。",
+        "Context": "CraftingManager.HandleStartBatch",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Crafting ",
+        "Translated": "[DiademGatherer] 正在制作 ",
+        "Context": "CraftingManager.HandleStartBatch",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] No craft goal left to run — every goal is disabled, already skipped for missing materials, or over the score cap. Stopping.",
+        "Translated": "[DiademGatherer] 没有可执行的制作目标 — 所有目标均被禁用、因缺少材料被跳过，或已超过分数上限。正在停止。",
+        "Context": "CraftingManager.HandleStartBatch",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] No recipe for \"",
+        "Translated": "[DiademGatherer] 找不到 “",
+        "Context": "CraftingManager.HandleStartBatch",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "all craft goals finished / capped",
+        "Translated": "所有制作目标已完成/达到上限",
+        "Context": "CraftingManager.HandleStartBatch",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "out of crafts",
+        "Translated": "制作次数耗尽",
+        "Context": "CraftingManager.HandleStartBatch",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " — turning in the partial batch.",
+        "Translated": " — 正在提交部分批次。",
+        "Context": "CraftingManager.HandleWaitArtisan",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "\" crafted nothing (out of materials?) — skipping to the next goal.",
+        "Translated": "” 未制作出任何物品（材料不足？） — 跳过至下一个目标。",
+        "Context": "CraftingManager.HandleWaitArtisan",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "\" in your bags — the item name didn't resolve, so the batch can never look complete. Re-pick the collectable in the Crafting tab. Stopping.",
+        "Translated": "” 在你的背包中 — 物品名称无法解析，因此批次永远无法判定为完成。请在“制作”选项卡中重新选择收藏品。正在停止。",
+        "Context": "CraftingManager.HandleWaitArtisan",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Artisan stopped at ",
+        "Translated": "[DiademGatherer] Artisan 停止于 ",
+        "Context": "CraftingManager.HandleWaitArtisan",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Can't count \"",
+        "Translated": "[DiademGatherer] 无法统计 “",
+        "Context": "CraftingManager.HandleWaitArtisan",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Crafting batch took too long — stopping.",
+        "Translated": "[DiademGatherer] 制作批次耗时过长 — 正在停止。",
+        "Context": "CraftingManager.HandleWaitArtisan",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Left the Firmament — crafting loop stopped.",
+        "Translated": "[DiademGatherer] 已离开苍穹街 — 制作循环已停止。",
+        "Context": "CraftingManager.OnFrameworkUpdate",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] At Lizbeth — playing kupo cards.",
+        "Translated": "[DiademGatherer] 已到达莉丝贝特处 — 正在进行库啵抽奖。",
+        "Context": "CraftingManager.OnReachedLizbeth",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] At Potkin — handing in ",
+        "Translated": "[DiademGatherer] 已到达波特金处 — 正在提交 ",
+        "Context": "CraftingManager.OnReachedPotkin",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Artisan is not available (install/enable it).",
+        "Translated": "[DiademGatherer] Artisan 不可用（请安装/启用它）。",
+        "Context": "CraftingManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Crafting loop started.",
+        "Translated": "[DiademGatherer] 制作循环已启动。",
+        "Context": "CraftingManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Crafting runs in the Firmament — go there first.",
+        "Translated": "[DiademGatherer] 制作在苍穹街进行 — 请先前往该处。",
+        "Context": "CraftingManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] No enabled craft goals — add some on the Crafting tab.",
+        "Translated": "[DiademGatherer] 没有启用的制作目标 — 请在“制作”选项卡中添加。",
+        "Context": "CraftingManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Stop the Route/Fishing loop before starting Crafting.",
+        "Translated": "[DiademGatherer] 请在开始制作前停止路线/钓鱼循环。",
+        "Context": "CraftingManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] vnavmesh is not available (install/enable it).",
+        "Translated": "[DiademGatherer] vnavmesh 不可用（请安装/启用它）。",
+        "Context": "CraftingManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Crafting loop stopped.",
+        "Translated": "[DiademGatherer] 制作循环已停止。",
+        "Context": "CraftingManager.Stop",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Closing Kupo dialogue",
+        "Translated": "正在关闭库啵对话",
+        "Context": "CraftingManager.get_StatusLabel",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Crafting via Artisan",
+        "Translated": "通过 Artisan 制作",
+        "Context": "CraftingManager.get_StatusLabel",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Idle",
+        "Translated": "空闲",
+        "Context": "CraftingManager.get_StatusLabel",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Playing Kupo of Fortune",
+        "Translated": "正在进行幸运库啵抽奖",
+        "Context": "CraftingManager.get_StatusLabel",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Returning to crafting spot",
+        "Translated": "正在返回制作点",
+        "Context": "CraftingManager.get_StatusLabel",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Spending scrips at Enie",
+        "Translated": "正在艾妮处花费票券",
+        "Context": "CraftingManager.get_StatusLabel",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Starting batch",
+        "Translated": "正在开始批次",
+        "Context": "CraftingManager.get_StatusLabel",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Turning in collectables",
+        "Translated": "正在提交收藏品",
+        "Context": "CraftingManager.get_StatusLabel",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Walking to Lizbeth",
+        "Translated": "正在前往莉丝贝特处",
+        "Context": "CraftingManager.get_StatusLabel",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Walking to Potkin",
+        "Translated": "正在前往波特金处",
+        "Context": "CraftingManager.get_StatusLabel",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Auto-logout in ",
+        "Translated": "将在以下时间后自动登出：",
+        "Context": "MainWindow.DrawAutoLogoutBanner",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Logging out (",
+        "Translated": "正在登出 (",
+        "Context": "MainWindow.DrawAutoLogoutBanner",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Artisan not connected.",
+        "Translated": "Artisan 未连接。",
+        "Context": "MainWindow.DrawCraftControls",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Stop the Route/Fishing loop first.",
+        "Translated": "请先停止路线/钓鱼循环。",
+        "Context": "MainWindow.DrawCraftControls",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Walk to Lizbeth and play kupo cards once, then stop.",
+        "Translated": "走到莉丝贝特处进行一次库啵抽奖，然后停止。",
+        "Context": "MainWindow.DrawCraftControls",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "vnavmesh not connected.",
+        "Translated": "vnavmesh 未连接。",
+        "Context": "MainWindow.DrawCraftControls",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": " score: ",
+        "Translated": " 分数：",
+        "Context": "MainWindow.DrawCraftGoals",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "(pick a collectable)",
+        "Translated": "（选择一个收藏品）",
+        "Context": "MainWindow.DrawCraftGoals",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BeginCombo"
+      },
+      {
+        "Original": "Batch",
+        "Translated": "批次",
+        "Context": "MainWindow.DrawCraftGoals",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Collectable",
+        "Translated": "收藏品",
+        "Context": "MainWindow.DrawCraftGoals",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Have",
+        "Translated": "已有",
+        "Context": "MainWindow.DrawCraftGoals",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "On",
+        "Translated": "启用",
+        "Context": "MainWindow.DrawCraftGoals",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Remove",
+        "Translated": "移除",
+        "Context": "MainWindow.DrawCraftGoals",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": " turn-ins to Lizbeth",
+        "Translated": " 次交票前往莉丝贝特处",
+        "Context": "MainWindow.DrawCraftingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.ProgressBar"
+      },
+      {
+        "Original": "Active: ",
+        "Translated": "激活：",
+        "Context": "MainWindow.DrawCraftingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Collectable Queue",
+        "Translated": "收藏品队列",
+        "Context": "MainWindow.DrawCraftingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Kupo of Fortune Progress",
+        "Translated": "幸运库啵进度",
+        "Context": "MainWindow.DrawCraftingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " pts)",
+        "Translated": " 分)",
+        "Context": "MainWindow.DrawFishingLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": " pts/hr)",
+        "Translated": " 分/小时)",
+        "Context": "MainWindow.DrawFishingLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Caught This Instance",
+        "Translated": "本实例已钓获",
+        "Context": "MainWindow.DrawFishingLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Fishing Session",
+        "Translated": "钓鱼会话",
+        "Context": "MainWindow.DrawFishingLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Main spot",
+        "Translated": "主钓点",
+        "Context": "MainWindow.DrawFishingLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Next wariness shuffle in ",
+        "Translated": "下次鱼群警戒重置在 ",
+        "Context": "MainWindow.DrawFishingLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.ProgressBar"
+      },
+      {
+        "Original": "Rate",
+        "Translated": "速率",
+        "Context": "MainWindow.DrawFishingLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Shuffle spot ",
+        "Translated": "轮换钓点 ",
+        "Context": "MainWindow.DrawFishingLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Stand Point",
+        "Translated": "站位点",
+        "Context": "MainWindow.DrawFishingLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "warming up…",
+        "Translated": "预热中…",
+        "Context": "MainWindow.DrawFishingLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "\nBait: ",
+        "Translated": "\n鱼饵：",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": " in bags",
+        "Translated": " 在背包中",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " pts / ",
+        "Translated": " 分 / ",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": " scrips",
+        "Translated": " 票券",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " scrips each\n",
+        "Translated": " 票券/个\n",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "+ Gathering (have ",
+        "Translated": "+ 采集力（拥有 ",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "+ Gathering on Fisher.",
+        "Translated": "+ 捕鱼人的采集力。",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": ", bites ",
+        "Translated": "，咬钩 ",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": ": 0 — restock bait!",
+        "Translated": "：0 — 请补充鱼饵！",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "AutoHook Preset",
+        "Translated": "AutoHook 预设",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Bait: ",
+        "Translated": "鱼饵：",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Exact AutoHook preset name",
+        "Translated": "精确的 AutoHook 预设名称",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.InputTextWithHint"
+      },
+      {
+        "Original": "Exact, case-sensitive AutoHook preset name (trailing spaces count).",
+        "Translated": "精确区分大小写的 AutoHook 预设名称（末尾空格也计入）。",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Fishing Hole",
+        "Translated": "钓鱼洞",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Move after %d min",
+        "Translated": "%d 分钟后移动",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": "Move when fish grow wary",
+        "Translated": "鱼群产生警戒时移动",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Need ",
+        "Translated": "需要 ",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Observed at about 45 minutes in the Diadem.",
+        "Translated": "在云冠群岛约 45 分钟时观察到。",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Requires ",
+        "Translated": "要求 ",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Target: ",
+        "Translated": "目标：",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Temporary preset auto-removed on stop/exit.",
+        "Translated": "临时预设会在停止/退出时自动移除。",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Tug: ",
+        "Translated": "咬钩力度：",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Wariness Shuffle",
+        "Translated": "警戒轮换",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Auger Gauge",
+        "Translated": "钻机量表",
+        "Context": "MainWindow.DrawGatheringLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Current Step",
+        "Translated": "当前步骤",
+        "Context": "MainWindow.DrawGatheringLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Gathers This Instance",
+        "Translated": "本实例已采集",
+        "Context": "MainWindow.DrawGatheringLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Live Telemetry",
+        "Translated": "实时遥测",
+        "Context": "MainWindow.DrawGatheringLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Waiting for navmesh build… ",
+        "Translated": "等待导航网格构建中… ",
+        "Context": "MainWindow.DrawGatheringLiveCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Aetheromatic Auger",
+        "Translated": "以太钻机",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Auto-reinstance",
+        "Translated": "自动重置实例",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Botany Route 1",
+        "Translated": "园艺路线 1",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Burst: P8, G8  ·  Near-node Auger",
+        "Translated": "爆发：P8, G8  ·  近节点钻机",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Burst: R8, B8  ·  R6 Icetrap detour",
+        "Translated": "爆发：R8, B8  ·  R6 冰陷阱绕路",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Certify loot at Flotpassant",
+        "Translated": "在弗洛帕桑处鉴定战利品",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Loop route indefinitely",
+        "Translated": "无限循环路线",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Route Selection",
+        "Translated": "路线选择",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Run Options",
+        "Translated": "运行选项",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " at ",
+        "Translated": " 位于 ",
+        "Context": "MainWindow.DrawManualFishingSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": " · auto-face",
+        "Translated": " · 自动面向",
+        "Context": "MainWindow.DrawManualFishingSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": " · facing ",
+        "Translated": " · 朝向 ",
+        "Context": "MainWindow.DrawManualFishingSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "(facing ",
+        "Translated": "(朝向 ",
+        "Context": "MainWindow.DrawManualFishingSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Only needed if the automatic lookup fails.\nStand IN the hole facing the water (or while casting) and press this.",
+        "Translated": "仅在自动查找失败时需要。\n站在洞内面向水面（或施法时）并按此按钮。",
+        "Context": "MainWindow.DrawManualFishingSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "[DiademGatherer] Can't read your position right now.",
+        "Translated": "[DiademGatherer] 目前无法读取您的位置。",
+        "Context": "MainWindow.DrawManualFishingSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Recorded ",
+        "Translated": "[DiademGatherer] 已记录 ",
+        "Context": "MainWindow.DrawManualFishingSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "main: game data (auto-faces water)",
+        "Translated": "主：游戏数据（自动面向水面）",
+        "Context": "MainWindow.DrawManualFishingSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "main: game data (learned facing ",
+        "Translated": "主：游戏数据（已学习朝向 ",
+        "Context": "MainWindow.DrawManualFishingSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "override: <",
+        "Translated": "覆盖： <",
+        "Context": "MainWindow.DrawManualFishingSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": " before starting.",
+        "Translated": " 再开始。",
+        "Context": "MainWindow.DrawRouteStartFooter",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Heads up: switch to ",
+        "Translated": "注意：请切换至 ",
+        "Context": "MainWindow.DrawRouteStartFooter",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " Firmament Score",
+        "Translated": " 苍穹街分数",
+        "Context": "MainWindow.DrawScoreCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Score updates automatically after your next Flotpassant certification.",
+        "Translated": "分数将在您下次在弗洛帕桑处鉴定后自动更新。",
+        "Context": "MainWindow.DrawScoreCard",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": " (path copied).",
+        "Translated": "（路径已复制）。",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " — set to Debug for full detail.",
+        "Translated": " — 设置为“调试”以获取详细信息。",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Auto-Logout",
+        "Translated": "自动登出",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Bountiful min GP: %d",
+        "Translated": "丰饶技能最低 GP：%d",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": "Cap: %d",
+        "Translated": "上限：%d",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": "Cast Bountiful only above this GP — banks the rest for burst nodes.",
+        "Translated": "仅当 GP 高于此值时才使用丰饶技能 — 剩余 GP 将保留用于爆发型采集点。",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Crafting & Score Cap",
+        "Translated": "制作与分数上限",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Dalamud log level is ",
+        "Translated": "Dalamud 日志级别为 ",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Diadem cap is 3h — 150 min leaves margin.",
+        "Translated": "云冠群岛上限为 3 小时 — 150 分钟可留出余量。",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Gear Repair",
+        "Translated": "装备修理",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "How far from a waypoint to look for the spawned node.",
+        "Translated": "从航点出发寻找刷新采集点的搜索距离。",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Keep %d vouchers",
+        "Translated": "保留 %d 张库啵券",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": "Kupo every %d turn-ins",
+        "Translated": "每 %d 次交票后进行库啵抽奖",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": "Log out when finished (out of bait, 500k cap, or out of crafts)",
+        "Translated": "完成后登出（鱼饵耗尽、达到 50 万上限或制作次数耗尽）",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Node search radius: %d y",
+        "Translated": "采集点搜索半径：%d y",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": "Reinstance after: %d min",
+        "Translated": "重置实例时间：%d 分钟",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": "Repair below: %d%%",
+        "Translated": "低于此百分比时修理：%d%%",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": "Repair gear between instances",
+        "Translated": "在重置实例间修理装备",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Report saved — path copied to clipboard.",
+        "Translated": "报告已保存 — 路径已复制到剪贴板。",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Routes & Timing",
+        "Translated": "路线与计时",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Saves this plugin's recent log lines and settings next to the plugin config and copies the path.",
+        "Translated": "将插件的最近日志行和设置保存在插件配置旁边，并复制路径。",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Stop at class score cap",
+        "Translated": "达到职业分数上限时停止",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Stop playing kupo cards once this many vouchers remain (0 = spend all).",
+        "Translated": "当剩余这么多库啵券时停止抽奖（0 = 全部花光）。",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Troubleshooting & Diagnostics",
+        "Translated": "故障排除与诊断",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Wait %d min before logout",
+        "Translated": "登出前等待 %d 分钟",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": "[DiademGatherer] Couldn't open the folder: ",
+        "Translated": "[DiademGatherer] 无法打开文件夹：",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Couldn't write the report: ",
+        "Translated": "[DiademGatherer] 无法写入报告：",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Report saved to ",
+        "Translated": "[DiademGatherer] 报告已保存至 ",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "  ·  buy in bulk",
+        "Translated": "  · 批量购买",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "  ·  one at a time",
+        "Translated": "  · 逐个购买",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": " left to buy — counts down as it buys.",
+        "Translated": " 剩余待购买 — 购买时会倒数。",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": " scrips each",
+        "Translated": " 票券/个",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "(pick an item)",
+        "Translated": "（选择一个物品）",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BeginCombo"
+      },
+      {
+        "Original": "Auto-spend scrips at Enie",
+        "Translated": "在艾妮处自动花费票券",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Buying forever — the count is ignored.",
+        "Translated": "永久购买 — 忽略数量限制。",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Filter items…",
+        "Translated": "筛选物品…",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.InputTextWithHint"
+      },
+      {
+        "Original": "Go to the Firmament to spend scrips at Enie.",
+        "Translated": "前往苍穹街在艾妮处花费票券。",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Item",
+        "Translated": "物品",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Keep Buying",
+        "Translated": "持续购买",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CalcTextSize"
+      },
+      {
+        "Original": "Keep buying this forever (ignores the count) so leftover scrips never cap.\nOnly one item can be the sink — setting it here clears the others.",
+        "Translated": "永久持续购买此物品（忽略数量），以便剩余的票券不会达到上限。\n只能有一个物品作为消耗品 — 在此处设置将清除其他物品的该状态。",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Only walk to Enie once scrips reach this. Applies to both crafting and certification turn-ins.",
+        "Translated": "仅当票券达到此数量时才前往艾妮处。适用于制作和鉴定交票。",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Purchase Goals",
+        "Translated": "购买目标",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Skybuilders' Scrips",
+        "Translated": "重建票券",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Spend at %d",
+        "Translated": "达到 %d 时花费",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": "To Buy",
+        "Translated": "待购买",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Walk to Enie and spend scrips on your enabled goals right now, then stop.",
+        "Translated": "立即前往艾妮处并为启用的目标花费票券，然后停止。",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "always",
+        "Translated": "始终",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " recorded",
+        "Translated": " 已记录",
+        "Context": "MainWindow.DrawShuffleSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Remove this spot",
+        "Translated": "移除此钓点",
+        "Context": "MainWindow.DrawShuffleSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Stand further down the island where you can still cast into this hole and press this.\nSpots are picked randomly on start and wariness shuffles.",
+        "Translated": "站在岛屿更下方仍能向此洞抛竿的位置并按此按钮。\n钓点在开始和警戒轮换时随机选取。",
+        "Context": "MainWindow.DrawShuffleSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "[DiademGatherer] Shuffle spot ",
+        "Translated": "[DiademGatherer] 轮换钓点 ",
+        "Context": "MainWindow.DrawShuffleSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "none recorded — won't move",
+        "Translated": "未记录 — 不会移动",
+        "Context": "MainWindow.DrawShuffleSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "spot ",
+        "Translated": "钓点 ",
+        "Context": "MainWindow.DrawShuffleSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "y from you",
+        "Translated": "码距您",
+        "Context": "MainWindow.DrawShuffleSpots",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Crafting",
+        "Translated": "制作",
+        "Context": "MainWindow.DrawSidebar",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "DEPENDENCIES",
+        "Translated": "依赖项",
+        "Context": "MainWindow.DrawSidebar",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "DiademGatherer ",
+        "Translated": "云冠群岛采集器 ",
+        "Context": "MainWindow.DrawSidebar",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Fishing",
+        "Translated": "钓鱼",
+        "Context": "MainWindow.DrawSidebar",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Gathering",
+        "Translated": "采集",
+        "Context": "MainWindow.DrawSidebar",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Ready",
+        "Translated": "就绪",
+        "Context": "MainWindow.DrawSidebar",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CalcTextSize"
+      },
+      {
+        "Original": "Scrip Shop",
+        "Translated": "票券商店",
+        "Context": "MainWindow.DrawSidebar",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Settings",
+        "Translated": "设置",
+        "Context": "MainWindow.DrawSidebar",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "  ·  16 built-in nodes",
+        "Translated": "  ·  16 个内置采集点",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " enabled goals",
+        "Translated": " 个启用目标",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " free",
+        "Translated": " 空闲",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "CRAFTING",
+        "Translated": "制作",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CalcTextSize"
+      },
+      {
+        "Original": "Collapse to compact status bar",
+        "Translated": "折叠为紧凑状态栏",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Crafting Loop  ·  ",
+        "Translated": "制作循环  ·  ",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Expand full window",
+        "Translated": "展开完整窗口",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Instance: —",
+        "Translated": "实例：—",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "Mining Route 1",
+        "Translated": "采矿路线 1",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Outside Diadem",
+        "Translated": "云冠群岛外",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "PAUSED",
+        "Translated": "已暂停",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CalcTextSize"
+      },
+      {
+        "Original": "READY",
+        "Translated": "就绪",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CalcTextSize"
+      },
+      {
+        "Original": "REINSTANCING",
+        "Translated": "重置实例中",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CalcTextSize"
+      },
+      {
+        "Original": "RUNNING",
+        "Translated": "运行中",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CalcTextSize"
+      },
+      {
+        "Original": "Scrip Shop  ·  ",
+        "Translated": "票券商店  ·  ",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Scrips: ",
+        "Translated": "票券：",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "The Diadem",
+        "Translated": "云冠群岛",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "The Firmament",
+        "Translated": "苍穹街",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextDisabled"
+      },
+      {
+        "Original": "·  Bags: ",
+        "Translated": "·  背包：",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Botanist",
+        "Translated": "园艺工",
+        "Context": "MainWindow.GatherJobName",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Fisher",
+        "Translated": "捕鱼人",
+        "Context": "MainWindow.GatherJobName",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Miner",
+        "Translated": "采矿工",
+        "Context": "MainWindow.GatherJobName",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Off",
+        "Translated": "关闭",
+        "Context": "MainWindow.SidebarDepRow",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CalcTextSize"
+      },
+      {
+        "Original": "Toggle the Diadem Gatherer window. Subcommands: start, stop, pause, reinstance.",
+        "Translated": "切换云冠群岛采集器窗口。子命令：start, stop, pause, reinstance。",
+        "Context": "Plugin..ctor",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ CommandInfo.HelpMessage"
+      },
+      {
+        "Original": "[DiademGatherer] Usage: /diadem [start | stop | pause | reinstance]",
+        "Translated": "[DiademGatherer] 用法：/diadem [start | stop | pause | reinstance]",
+        "Context": "Plugin.OnCommand",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Cycle complete — looping.",
+        "Translated": "[DiademGatherer] 循环完成 — 继续下一轮。",
+        "Context": "RouteManager.AdvanceNode",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Route complete.",
+        "Translated": "[DiademGatherer] 路线完成。",
+        "Context": "RouteManager.AdvanceNode",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " (is AutoHook up to date?). Stopping rather than fishing with an unknown preset.",
+        "Translated": "（AutoHook 是否已更新？）。正在停止，而不是使用未知预设钓鱼。",
+        "Context": "RouteManager.ApplyFishingPreset",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Failed to load the built-in AutoHook preset for ",
+        "Translated": "[DiademGatherer] 无法加载内置 AutoHook 预设，针对 ",
+        "Context": "RouteManager.ApplyFishingPreset",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Entering the Diadem via Aurvael…",
+        "Translated": "[DiademGatherer] 正在通过奥尔维勒进入云冠群岛…",
+        "Context": "RouteManager.BeginDiademEntry",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": ") — leaving the duty…",
+        "Translated": "） — 正在离开副本…",
+        "Context": "RouteManager.BeginReinstance",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Reinstancing (",
+        "Translated": "[DiademGatherer] 正在重置实例 (",
+        "Context": "RouteManager.BeginReinstance",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " (detour, gauge=",
+        "Translated": " (绕路，量表=",
+        "Context": "RouteManager.CheckNavmeshArrival",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " after ",
+        "Translated": " 之后 ",
+        "Context": "RouteManager.CheckNavmeshArrival",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": " repaths — ",
+        "Translated": " 次重新寻路 — ",
+        "Context": "RouteManager.CheckNavmeshArrival",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": " repaths — reinstancing.",
+        "Translated": " 次重新寻路 — 正在重置实例。",
+        "Context": "RouteManager.CheckNavmeshArrival",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Auger fired at ",
+        "Translated": "[DiademGatherer] 已向 ",
+        "Context": "RouteManager.CheckNavmeshArrival",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Stuck at ",
+        "Translated": "[DiademGatherer] 卡在于 ",
+        "Context": "RouteManager.CheckNavmeshArrival",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "skipping the node (enable Auto Reinstance to reset the instance instead).",
+        "Translated": "跳过该采集点（请启用“自动重置实例”来重置副本）。",
+        "Context": "RouteManager.CheckNavmeshArrival",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "stuck",
+        "Translated": "卡住",
+        "Context": "RouteManager.CheckNavmeshArrival",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Couldn't get airborne (obstructed take-off?). Stopping.",
+        "Translated": "[DiademGatherer] 无法起飞（起飞受阻？）。正在停止。",
+        "Context": "RouteManager.EnsureAirborne",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": " — handing the rod to AutoHook (",
+        "Translated": " — 将鱼竿交给 AutoHook (",
+        "Context": "RouteManager.EnterFishingActive",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] AutoHook isn't installed or isn't loaded, so nothing would actually fish. Stopping.",
+        "Translated": "[DiademGatherer] AutoHook 未安装或未加载，因此实际上不会钓鱼。正在停止。",
+        "Context": "RouteManager.EnterFishingActive",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] In ",
+        "Translated": "[DiademGatherer] 在 ",
+        "Context": "RouteManager.EnterFishingActive",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "preset \"",
+        "Translated": "预设 “",
+        "Context": "RouteManager.EnterFishingActive",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " is up — detouring to shoot it.",
+        "Translated": " 已出现 — 正在绕路前往射击。",
+        "Context": "RouteManager.FinishWaypoint",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " tries, ",
+        "Translated": " 次尝试，",
+        "Context": "RouteManager.HandleFishStart",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] AutoHook wouldn't start fishing after ",
+        "Translated": "[DiademGatherer] AutoHook 在 ",
+        "Context": "RouteManager.HandleFishStart",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Couldn't cast from the main spot — rotating to a shuffle spot.",
+        "Translated": "[DiademGatherer] 无法从主钓点抛竿 — 正在轮换至备用钓点。",
+        "Context": "RouteManager.HandleFishStart",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Couldn't start fishing at shuffle spot ",
+        "Translated": "[DiademGatherer] 无法在备用钓点开始钓鱼 ",
+        "Context": "RouteManager.HandleFishStart",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Out of bait (or no bait equipped) — restock/equip bait and start again. Stopping.",
+        "Translated": "[DiademGatherer] 鱼饵耗尽（或未装备鱼饵） — 请补充/装备鱼饵后重新开始。正在停止。",
+        "Context": "RouteManager.HandleFishStart",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "couldn't start at main spot",
+        "Translated": "无法在主钓点开始",
+        "Context": "RouteManager.HandleFishStart",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "couldn't start at shuffle spot ",
+        "Translated": "无法在备用钓点开始 ",
+        "Context": "RouteManager.HandleFishStart",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "including turning toward the water and stepping up to the rim. Stand where you can cast and press \"Record main spot\", or check the preset. Stopping.",
+        "Translated": "包括转向水面并走到边缘。站在可以抛竿的位置并按“记录主钓点”，或检查预设。正在停止。",
+        "Context": "RouteManager.HandleFishStart",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "moving on to the next one. Re-record that spot if this keeps happening.",
+        "Translated": "移至下一个。如果这种情况持续发生，请重新记录该钓点。",
+        "Context": "RouteManager.HandleFishStart",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "out of bait",
+        "Translated": "鱼饵耗尽",
+        "Context": "RouteManager.HandleFishStart",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " min, fish are wary",
+        "Translated": " 分钟，鱼群已警戒",
+        "Context": "RouteManager.HandleFishingActive",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " — stopping.",
+        "Translated": " — 正在停止。",
+        "Context": "RouteManager.HandleFishingActive",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Out of ",
+        "Translated": "[DiademGatherer] ",
+        "Context": "RouteManager.HandleFishingActive",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "fished here ",
+        "Translated": "已在此钓鱼 ",
+        "Context": "RouteManager.HandleFishingActive",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "out of ",
+        "Translated": "耗尽 ",
+        "Context": "RouteManager.HandleFishingActive",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " attempts (h=",
+        "Translated": " 次尝试 (h=",
+        "Context": "RouteManager.HandleFishingApproach",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "). Stopping — if the ",
+        "Translated": ")。正在停止 — 如果 ",
+        "Context": "RouteManager.HandleFishingApproach",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Couldn't get into ",
+        "Translated": "[DiademGatherer] 无法进入 ",
+        "Context": "RouteManager.HandleFishingApproach",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] vnavmesh mesh never became ready. Check /vnav and start again.",
+        "Translated": "[DiademGatherer] vnavmesh 网格从未准备就绪。请检查 /vnav 并重新开始。",
+        "Context": "RouteManager.HandleFishingApproach",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "position looks wrong, stand in the hole and press \"Record main spot\".",
+        "Translated": "位置看起来不对，请站在洞内并按“记录主钓点”。",
+        "Context": "RouteManager.HandleFishingApproach",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": " min",
+        "Translated": " 分钟",
+        "Context": "RouteManager.HandleFlyingToNode",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "[DiademGatherer] Couldn't get airborne (obstructed take-off?). Stopping instead of running there on foot.",
+        "Translated": "[DiademGatherer] 无法起飞（起飞受阻？）。停止运行，而不是步行前往。",
+        "Context": "RouteManager.HandleFlyingToNode",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Couldn't mount for 60s (in combat?). Stopping.",
+        "Translated": "[DiademGatherer] 60秒内无法骑乘（在战斗中？）。正在停止。",
+        "Context": "RouteManager.HandleFlyingToNode",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] vnavmesh mesh never became ready. Check /vnav — wait for the build to hit 100% and start again.",
+        "Translated": "[DiademGatherer] vnavmesh 网格从未准备就绪。请检查 /vnav — 等待构建达到 100% 后重新开始。",
+        "Context": "RouteManager.HandleFlyingToNode",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "instance timer",
+        "Translated": "实例计时器",
+        "Context": "RouteManager.HandleFlyingToNode",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "nothing gathered in ",
+        "Translated": " 内未采集到任何物品 ",
+        "Context": "RouteManager.HandleFlyingToNode",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " is at ",
+        "Translated": " 当前为 ",
+        "Context": "RouteManager.HandleReinstanceCertifying",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " scrips — spending at Enie ",
+        "Translated": " 票券 — 正在艾妮处花费 ",
+        "Context": "RouteManager.HandleReinstanceCertifying",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " — capped, skipping its turn-ins.",
+        "Translated": " — 已达上限，跳过其交票。",
+        "Context": "RouteManager.HandleReinstanceCertifying",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Couldn't find the inspection entry in Flotpassant's menu — skipping certification.",
+        "Translated": "[DiademGatherer] 无法在弗洛帕桑的菜单中找到“鉴定”选项 — 跳过鉴定。",
+        "Context": "RouteManager.HandleReinstanceCertifying",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "before certifying more.",
+        "Translated": "再进行更多鉴定。",
+        "Context": "RouteManager.HandleReinstanceCertifying",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Aurvael's menu has no 'Diadem' entry — stopping.",
+        "Translated": "[DiademGatherer] 奥尔维勒的菜单中没有“云冠群岛”选项 — 正在停止。",
+        "Context": "RouteManager.HandleReinstanceDialogue",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Selected 'Travel to the Diadem' 3× without zoning in — something is eating the confirmation (YesAlready?). Stopping to avoid queueing duplicate registrations.",
+        "Translated": "[DiademGatherer] 选择了 3 次“前往云冠群岛”但未进入副本 — 某些东西拦截了确认（是 YesAlready 吗？）。正在停止以避免重复排队登记。",
+        "Context": "RouteManager.HandleReinstanceDialogue",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Can't click Leave Duty — leaving the duty manually will let the bot continue.",
+        "Translated": "[DiademGatherer] 无法点击“离开副本” — 手动离开副本可让机器人继续运行。",
+        "Context": "RouteManager.HandleReinstanceLeaving",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "%) — heading back in.",
+        "Translated": "%） — 正在返回。",
+        "Context": "RouteManager.HandleReinstanceRepairing",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Gear repaired (",
+        "Translated": "[DiademGatherer] 装备已修理 (",
+        "Context": "RouteManager.HandleReinstanceRepairing",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Repair didn't complete (out of dark matter?) — continuing without it.",
+        "Translated": "[DiademGatherer] 修理未完成（暗物质不足？） — 将在不修理的情况下继续。",
+        "Context": "RouteManager.HandleReinstanceRepairing",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Scrips spent — back to Flotpassant to finish certifying.",
+        "Translated": "[DiademGatherer] 票券已花费 — 返回弗洛帕桑处完成鉴定。",
+        "Context": "RouteManager.HandleReinstanceShopping",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Reinstanced — heading back to the hole.",
+        "Translated": "[DiademGatherer] 已重置实例 — 正在返回钓洞。",
+        "Context": "RouteManager.HandleReinstanceWaitDiadem",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Reinstanced — restarting route from the top.",
+        "Translated": "[DiademGatherer] 已重置实例 — 从路线开头重新开始。",
+        "Context": "RouteManager.HandleReinstanceWaitDiadem",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Two instances in a row with zero fish — reinstancing isn't the problem. Check the AutoHook preset name and that you're on Fisher. Stopping.",
+        "Translated": "[DiademGatherer] 连续两个实例钓鱼量为零 — 重置实例不是问题所在。请检查 AutoHook 预设名称以及您是否处于捕鱼人职业。正在停止。",
+        "Context": "RouteManager.HandleReinstanceWaitDiadem",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Two instances in a row with zero gathers — reinstancing isn't the problem. Check the route's recorded positions and that you're on the right job. Stopping.",
+        "Translated": "[DiademGatherer] 连续两个实例采集量为零 — 重置实例不是问题所在。请检查路线的记录位置以及您是否处于正确的职业。正在停止。",
+        "Context": "RouteManager.HandleReinstanceWaitDiadem",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] A full lap with ZERO gathers — no nodes are being found at these waypoints. Check the route's recorded positions and that you're on the right job. Stopping.",
+        "Translated": "[DiademGatherer] 完整一圈采集量为零 — 在这些航点未找到任何采集点。请检查路线的记录位置以及您是否处于正确的职业。正在停止。",
+        "Context": "RouteManager.NoGatherHere",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Nothing gathered at 3 nodes in a row — nodes may not be up on this route, or the recorded waypoints are off. Check you're on the right job/route.",
+        "Translated": "[DiademGatherer] 连续 3 个采集点未采集到任何物品 — 该路线上可能没有刷新采集点，或者记录的航点有偏差。请检查您是否处于正确的职业/路线。",
+        "Context": "RouteManager.NoGatherHere",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Entered the Diadem — heading for the hole.",
+        "Translated": "[DiademGatherer] 已进入云冠群岛 — 正在前往钓洞。",
+        "Context": "RouteManager.OnFrameworkUpdate",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Entered the Diadem — starting route.",
+        "Translated": "[DiademGatherer] 已进入云冠群岛 — 开始路线。",
+        "Context": "RouteManager.OnFrameworkUpdate",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Left the Diadem unexpectedly — stopping. (AutoRetainer MultiMode or another plugin may have teleported you.)",
+        "Translated": "[DiademGatherer] 意外离开云冠群岛 — 正在停止。（可能是 AutoRetainer MultiMode 或其他插件将您传送走了。）",
+        "Context": "RouteManager.OnFrameworkUpdate",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Paused. Resume re-approaches the current node; Skip moves to the next.",
+        "Translated": "[DiademGatherer] 已暂停。恢复将重新接近当前采集点；跳过将移至下一个。",
+        "Context": "RouteManager.Pause",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " has reached ",
+        "Translated": " 已达到 ",
+        "Context": "RouteManager.ProceedToRepairOrEntry",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " points — nothing more to earn here. Stopping.",
+        "Translated": " 分 — 此处已无法获得更多分数。正在停止。",
+        "Context": "RouteManager.ProceedToRepairOrEntry",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " reached ",
+        "Translated": " 已达到 ",
+        "Context": "RouteManager.ProceedToRepairOrEntry",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " score cap",
+        "Translated": " 分数上限",
+        "Context": "RouteManager.ProceedToRepairOrEntry",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " — not re-entering the Diadem. Stopping.",
+        "Translated": " — 不再进入云冠群岛。正在停止。",
+        "Context": "RouteManager.ProceedToRepairOrEntry",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "% but no dark matter to repair with — ",
+        "Translated": "%，但没有暗物质可用于修理 — ",
+        "Context": "RouteManager.ProceedToRepairOrEntry",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "% — repairing before heading back in.",
+        "Translated": "% — 在返回前进行修理。",
+        "Context": "RouteManager.ProceedToRepairOrEntry",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Gear at ",
+        "Translated": "[DiademGatherer] 装备耐久度为 ",
+        "Context": "RouteManager.ProceedToRepairOrEntry",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "restock it, or turn repair off in Settings.",
+        "Translated": "补充暗物质，或在设置中关闭修理功能。",
+        "Context": "RouteManager.ProceedToRepairOrEntry",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": " scrips — spending at Enie before heading back in.",
+        "Translated": " 票券 — 在返回前于艾妮处花费。",
+        "Context": "RouteManager.ProceedToShoppingOrEntry",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Reinstance flow timed out (8 min). Stopping — check where you ended up.",
+        "Translated": "[DiademGatherer] 重置实例流程超时（8 分钟）。正在停止 — 请检查您最终所在的位置。",
+        "Context": "RouteManager.ReinstanceTimedOut",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": " is at X ",
+        "Translated": " 位于 X ",
+        "Context": "RouteManager.ResolveFishingSpot",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": " per the game's data, but ",
+        "Translated": " 根据游戏数据，但 ",
+        "Context": "RouteManager.ResolveFishingSpot",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "\" in the game's fishing-spot data (non-English client?). Fly there yourself, stand in the hole, and press \"Record main spot\" in the Fishing panel.",
+        "Translated": "” 未在游戏的钓点数据中找到（非英文客户端？）。请自行飞往该处，站在洞内，并在“钓鱼”面板中按“记录主钓点”。",
+        "Context": "RouteManager.ResolveFishingSpot",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Couldn't find \"",
+        "Translated": "[DiademGatherer] 找不到 “",
+        "Context": "RouteManager.ResolveFishingSpot",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "vnavmesh has no mesh there. Wait for the mesh to finish building, or record the spot manually in the Fishing panel.",
+        "Translated": "vnavmesh 在该处没有网格。请等待网格构建完成，或在“钓鱼”面板中手动记录钓点。",
+        "Context": "RouteManager.ResolveFishingSpot",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Resumed — heading back to ",
+        "Translated": "[DiademGatherer] 已恢复 — 正在返回 ",
+        "Context": "RouteManager.Resume",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Resumed — heading to ",
+        "Translated": "[DiademGatherer] 已恢复 — 正在前往 ",
+        "Context": "RouteManager.Resume",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": ", but no shuffle spots are recorded for ",
+        "Translated": "，但未记录 ",
+        "Context": "RouteManager.ShiftStandPoint",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": ", so staying put. Stand further down the island ",
+        "Translated": " 的备用钓点，因此保持原位。请站在岛屿更下方 ",
+        "Context": "RouteManager.ShiftStandPoint",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "where you can still fish and press \"Add shuffle spot\" (two or three is plenty).",
+        "Translated": "仍能钓鱼的位置并按“添加备用钓点”（两三个就足够了）。",
+        "Context": "RouteManager.ShiftStandPoint",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Re-approaching ",
+        "Translated": "[DiademGatherer] 正在重新接近 ",
+        "Context": "RouteManager.SkipCurrentNode",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Skipping ",
+        "Translated": "[DiademGatherer] 正在跳过 ",
+        "Context": "RouteManager.SkipCurrentNode",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Every node in the route was skipped — vnavmesh is rejecting all movement. Are you in the Diadem with the mesh built? Stopping.",
+        "Translated": "[DiademGatherer] 路线中的所有采集点均被跳过 — vnavmesh 拒绝了所有移动。您是否在已构建网格的云冠群岛中？正在停止。",
+        "Context": "RouteManager.SkipNode",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": " expects ",
+        "Translated": " 期望 ",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": " has unrecorded nodes — cannot start.",
+        "Translated": " 包含未记录的采集点 — 无法启动。",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": " nodes.",
+        "Translated": " 个采集点。",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " — switch jobs or ",
+        "Translated": " — 请切换职业或 ",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": ", cycle ",
+        "Translated": "，循环 ",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "BOTANIST",
+        "Translated": "园艺工",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "MINER",
+        "Translated": "采矿工",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] No route selected.",
+        "Translated": "[DiademGatherer] 未选择路线。",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Not in the Diadem yet — the route will begin automatically on zone-in.",
+        "Translated": "[DiademGatherer] 尚未进入云冠群岛 — 路线将在进入区域时自动开始。",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Note: you don't appear to be in the Diadem.",
+        "Translated": "[DiademGatherer] 注意：您似乎不在云冠群岛中。",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Starting ",
+        "Translated": "[DiademGatherer] 正在开始 ",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Stop the Crafting/Shop loop before starting a route.",
+        "Translated": "[DiademGatherer] 请在开始路线前停止制作/商店循环。",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] vnavmesh is not available. Cannot start.",
+        "Translated": "[DiademGatherer] vnavmesh 不可用。无法启动。",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "lead-in ",
+        "Translated": "引导 ",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "this run will misbehave.",
+        "Translated": "此次运行将出现异常。",
+        "Context": "RouteManager.Start",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": " Gathering (you have ",
+        "Translated": " 采集力（您有 ",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": " for ",
+        "Translated": " 用于 ",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": " pts each) — ",
+        "Translated": " 分/条） — ",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "\". The match is exact and case-sensitive, and trailing spaces count — check the name in AutoHook, or rename the preset to something plain.",
+        "Translated": "”。匹配是精确且区分大小写的，末尾空格也计入 — 请在 AutoHook 中检查名称，或将预设重命名为简单的名称。",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "AutoHook preset \"",
+        "Translated": "AutoHook 预设 “",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] AutoHook has no preset named \"",
+        "Translated": "[DiademGatherer] AutoHook 没有名为 “",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] AutoHook isn't installed or isn't loaded. It drives the actual fishing, so there's nothing to start without it.",
+        "Translated": "[DiademGatherer] AutoHook 未安装或未加载。它负责实际的钓鱼操作，因此没有它就无法启动。",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] AutoHook's IPC isn't responding (update AutoHook, or turn off \"Use built-in AutoHook preset\" to use a saved preset by name).",
+        "Translated": "[DiademGatherer] AutoHook 的 IPC 无响应（请更新 AutoHook，或关闭“使用内置 AutoHook 预设”以按名称使用已保存的预设）。",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Fishing expects FISHER — switch jobs or this run will just stand in the hole unable to cast.",
+        "Translated": "[DiademGatherer] 钓鱼需要捕鱼人 — 请切换职业，否则此次运行只会站在洞内无法抛竿。",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] No AutoHook preset set — fill it in on the Fishing panel. Without it AutoHook would fish whatever preset happened to be selected.",
+        "Translated": "[DiademGatherer] 未设置 AutoHook 预设 — 请在“钓鱼”面板中填写。没有它，AutoHook 将会使用当前选中的任意预设。",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Not in the Diadem yet — fishing will begin automatically on zone-in.",
+        "Translated": "[DiademGatherer] 尚未进入云冠群岛 — 钓鱼将在进入区域时自动开始。",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Starting fishing at ",
+        "Translated": "[DiademGatherer] 正在开始钓鱼于 ",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] The built-in Sweatfish preset requires at least ",
+        "Translated": "[DiademGatherer] 内置汗鱼预设至少需要 ",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "built-in temporary preset",
+        "Translated": "内置临时预设",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "so Triple Hook lands 7 fish. Equip/meld/eat food to reach 3,450+ Gathering, or turn off \"Use built-in AutoHook preset\" to use your own preset.",
+        "Translated": "以使三重提钩捕获 7 条鱼。请装备/镶嵌/食用料理以达到 3450+ 采集力，或关闭“使用内置 AutoHook 预设”以使用您自己的预设。",
+        "Context": "RouteManager.StartFishingRun",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Stopped.",
+        "Translated": "[DiademGatherer] 已停止。",
+        "Context": "RouteManager.Stop",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Start the bot first — reinstance runs as part of the loop.",
+        "Translated": "[DiademGatherer] 请先启动机器人 — 重置实例是循环的一部分。",
+        "Context": "RouteManager.TriggerReinstance",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "manual",
+        "Translated": "手动",
+        "Context": "RouteManager.TriggerReinstance",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " (keep buying).",
+        "Translated": " (持续购买)。",
+        "Context": "ShopRunner.CommitBuy",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " left to buy.",
+        "Translated": " 剩余待购买。",
+        "Context": "ShopRunner.CommitBuy",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "[DiademGatherer] Bought ",
+        "Translated": "[DiademGatherer] 已购买 ",
+        "Context": "ShopRunner.CommitBuy",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "\" menu entry wasn't found — skipping that shop (its goals won't be bought).",
+        "Translated": "” 菜单项未找到 — 跳过该商店（其目标物品将不会被购买）。",
+        "Context": "ShopRunner.Tick",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Enie's \"",
+        "Translated": "[DiademGatherer] 艾妮的 “",
+        "Context": "ShopRunner.Tick",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": " each, have ",
+        "Translated": " 每个，已有 ",
+        "Context": "ShopRunner.TickShopOpen",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " needed, have ",
+        "Translated": " 需要，已有 ",
+        "Context": "ShopRunner.TickShopOpen",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "\" isn't listed in the open shop — skipping it.",
+        "Translated": "” 未列在当前打开的商店中 — 正在跳过。",
+        "Context": "ShopRunner.TickShopOpen",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "[DiademGatherer] Can't afford \"",
+        "Translated": "[DiademGatherer] 无法负担 “",
+        "Context": "ShopRunner.TickShopOpen",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "— skipping it this trip.",
+        "Translated": "— 本次行程跳过。",
+        "Context": "ShopRunner.TickShopOpen",
+        "Source": "user",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Repair",
+        "Translated": "修理",
+        "Context": "AutoLogoutManager.OnFrameworkUpdate",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Diadem Sweatfish",
+        "Translated": "云冠汗鱼",
+        "Context": "Configuration..ctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Sweatfish",
+        "Translated": "汗鱼",
+        "Context": "Configuration..ctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Lizbeth",
+        "Translated": "莉丝贝特",
+        "Context": "CraftingManager.OnFrameworkUpdate",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Potkin",
+        "Translated": "波特金",
+        "Context": "CraftingManager.OnFrameworkUpdate",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "! (light) — Precision Hookset",
+        "Translated": "!（轻）— 精准提钩",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "!! (medium) — Powerful Hookset",
+        "Translated": "!!（中）— 强力提钩",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "!! (medium), needs Fisher's Intuition",
+        "Translated": "!!（中），需要渔人的直感",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "!!! (heavy) — Powerful Hookset",
+        "Translated": "!!!（重）— 强力提钩",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "14-24s",
+        "Translated": "14-24秒",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "16s+ after Mooch",
+        "Translated": "以小钓大后 16秒+",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "18s+ after Mooch",
+        "Translated": "以小钓大后 18秒+",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "20s+",
+        "Translated": "20秒+",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Artisanal Crimson Namitaro (542 pts)",
+        "Translated": "第四期重建用的特供红波太郎 (542 分)",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Artisanal Griffin (982 pts)",
+        "Translated": "第四期重建用的特供狮鹫 (982 分)",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Artisanal Marrella (512 pts)",
+        "Translated": "第四期重建用的特供马尔三叶虫 (512 分)",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Artisanal Meganeura (1078 pts)",
+        "Translated": "第四期重建用的特供巨脉蜻蜓 (1078 分)",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Blustery Cloudtop",
+        "Translated": "狂风云海",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Calm Cloudtop",
+        "Translated": "无风云海",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Diadem Crane Fly",
+        "Translated": "云冠大蚊",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Diadem Hoverworm",
+        "Translated": "云冠浮游虫",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Diadem Icetrap",
+        "Translated": "云冠寒冰陷阱草",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Grade 4 Artisanal Skybuilders' Lightning Chaser",
+        "Translated": "第四期重建用的特供蓝色风暴",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Grade 4 Artisanal Skybuilders' Little Thalaos",
+        "Translated": "第四期重建用的特供小撒拉奥斯",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Grade 4 Artisanal Skybuilders' Sculptor",
+        "Translated": "第四期重建用的特供雕塑家",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Grade 4 Artisanal Skybuilders' Sweatfish",
+        "Translated": "第四期重建用的特供汗鱼",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Lightning Chaser",
+        "Translated": "蓝色风暴",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Little Thalaos",
+        "Translated": "小撒拉奥斯",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Sculptor",
+        "Translated": "雕塑家",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Swirling Cloudtop",
+        "Translated": "旋风云海",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Umbral Duststorms",
+        "Translated": "灵飘尘",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Umbral Flare",
+        "Translated": "灵烈火",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Umbral Levin",
+        "Translated": "灵飞电",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Umbral Tempest",
+        "Translated": "灵暴风",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Windswept Cloudtop",
+        "Translated": "摇风云海",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "any Diadem skyfishing bait (mooches a Ghost Faerie)",
+        "Translated": "任意云冠群岛空钓鱼饵（以小钓大影精灵）",
+        "Context": "DiademData..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Debug",
+        "Translated": "调试",
+        "Context": "DiagnosticsReport.LogLevelName",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Error",
+        "Translated": "错误",
+        "Context": "DiagnosticsReport.LogLevelName",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Fatal",
+        "Translated": "致命",
+        "Context": "DiagnosticsReport.LogLevelName",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Information",
+        "Translated": "信息",
+        "Context": "DiagnosticsReport.LogLevelName",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Verbose",
+        "Translated": "详细",
+        "Context": "DiagnosticsReport.LogLevelName",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Warning",
+        "Translated": "警告",
+        "Context": "DiagnosticsReport.LogLevelName",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "unknown",
+        "Translated": "未知",
+        "Context": "DiagnosticsReport.LogLevelName",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " (below ",
+        "Translated": " (低于 ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " (paused)",
+        "Translated": " (已暂停)",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " (preset ",
+        "Translated": " (预设 ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " (running)",
+        "Translated": " (运行中)",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " (spend at ",
+        "Translated": " (达到 ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " (verified)",
+        "Translated": " (已验证)",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " log lines ---",
+        "Translated": " 日志行 ---",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " min)",
+        "Translated": " 分钟)",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " min, ",
+        "Translated": " 分钟，",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " nodes",
+        "Translated": " 个采集点",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " ready=",
+        "Translated": " 就绪=",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " shuffle spots)",
+        "Translated": " 个备用钓点)",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " verified spots)",
+        "Translated": " 个已验证钓点)",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "\"",
+        "Translated": "”",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": ", rod=",
+        "Translated": "，鱼竿=",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "--- last ",
+        "Translated": "--- 最后 ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "artisan   : available=",
+        "Translated": "artisan   : 可用=",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "auto-face",
+        "Translated": "自动面向",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "auto-logout        : ",
+        "Translated": "自动登出        : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "auto-reinstance    : ",
+        "Translated": "自动重置实例    : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "autohook  : available=",
+        "Translated": "autohook  : 可用=",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "bountiful min GP   : ",
+        "Translated": "丰饶最低 GP   : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "built-in temporary",
+        "Translated": "内置临时",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "certification      : ",
+        "Translated": "鉴定      : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "crafting  : ",
+        "Translated": "制作  : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "facing ",
+        "Translated": "朝向 ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "fish reposition    : ",
+        "Translated": "鱼群换位    : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "fishing hole       : ",
+        "Translated": "钓洞       : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "fishing main spot  : learned <",
+        "Translated": "主钓点  : 已学习 <",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "fishing main spot  : override <",
+        "Translated": "主钓点  : 覆盖 <",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "fishing stands     : built-in (",
+        "Translated": "站位点     : 内置 (",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "fishing state      : stand ",
+        "Translated": "钓鱼状态      : 站位 ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "free bag slots     : ",
+        "Translated": "空闲背包格     : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "generated : ",
+        "Translated": "生成 : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "job       : ",
+        "Translated": "职业       : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "learned spots      : ",
+        "Translated": "已学习钓点      : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "loop route         : ",
+        "Translated": "循环路线         : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "node search radius : ",
+        "Translated": "采集点搜索半径 : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "playback  : ",
+        "Translated": "播放  : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "plugin    : ",
+        "Translated": "插件    : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "repair             : ",
+        "Translated": "修理             : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "route     : ",
+        "Translated": "路线     : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "score cap          : ",
+        "Translated": "分数上限          : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "shopping           : ",
+        "Translated": "购物           : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "territory : ",
+        "Translated": "区域 : ",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "vnavmesh  : available=",
+        "Translated": "vnavmesh  : 可用=",
+        "Context": "DiagnosticsReport.Write",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Diadem Balloon Bug",
+        "Translated": "云冠气球虫",
+        "Context": "ItemHelper..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Diadem Red Balloon",
+        "Translated": "云冠红气球虫",
+        "Context": "ItemHelper..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Skybuilders' Scrip",
+        "Translated": "重建票券",
+        "Context": "ItemHelper.ScripCount",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "ALC",
+        "Translated": "炼金术士",
+        "Context": "MainWindow..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "ARM",
+        "Translated": "雕金匠",
+        "Context": "MainWindow..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "BSM",
+        "Translated": "锻铁匠",
+        "Context": "MainWindow..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "CRP",
+        "Translated": "刻木匠",
+        "Context": "MainWindow..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "CUL",
+        "Translated": "烹调师",
+        "Context": "MainWindow..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "GSM",
+        "Translated": "铸甲匠",
+        "Context": "MainWindow..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "LTW",
+        "Translated": "制革匠",
+        "Context": "MainWindow..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "WVR",
+        "Translated": "裁衣匠",
+        "Context": "MainWindow..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Diadem Gatherer##main",
+        "Translated": "云冠群岛采集器##main",
+        "Context": "MainWindow..ctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Cancel Logout##clout",
+        "Translated": "取消登出##clout",
+        "Context": "MainWindow.DrawAutoLogoutBanner",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "cancelled by user",
+        "Translated": "已被用户取消",
+        "Context": "MainWindow.DrawAutoLogoutBanner",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Continue (skip kupo)##kupocont",
+        "Translated": "继续（跳过库啵抽奖）##kupocont",
+        "Context": "MainWindow.DrawCraftControls",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Play Kupo Now##kuponow",
+        "Translated": "立即进行库啵抽奖##kuponow",
+        "Context": "MainWindow.DrawCraftControls",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Start Crafting##craftstart",
+        "Translated": "开始制作##craftstart",
+        "Context": "MainWindow.DrawCraftControls",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Stop Crafting##craftstop",
+        "Translated": "停止制作##craftstop",
+        "Context": "MainWindow.DrawCraftControls",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "+ Add##addcraft",
+        "Translated": "+ 添加##addcraft",
+        "Context": "MainWindow.DrawCraftGoals",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Add All Classes##addall",
+        "Translated": "添加所有职业##addall",
+        "Context": "MainWindow.DrawCraftGoals",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": " total turn-ins",
+        "Translated": " 总交票数",
+        "Context": "MainWindow.DrawCraftingPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Top-to-bottom priority",
+        "Translated": "从上到下优先级",
+        "Context": "MainWindow.DrawCraftingPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " built-in",
+        "Translated": " 内置",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " built-in stands",
+        "Translated": " 内置站位点",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " preset into AutoHook as a temporary preset while fishing\n",
+        "Translated": " 预设作为临时预设导入 AutoHook 在钓鱼期间\n",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " recorded)##fspots",
+        "Translated": " 已记录)##fspots",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "+ Gathering.",
+        "Translated": "+ 采集力。",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Feeds the bundled ",
+        "Translated": "将捆绑的 ",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Rotate to the next stand point on a timer to reset fish wariness.",
+        "Translated": "定时轮换至下一个站位点以重置鱼群警戒。",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Sheet / manual stands",
+        "Translated": "表格 / 手动站位点",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Spots & Shuffle (",
+        "Translated": "钓点与轮换 (",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Start Fishing##startf",
+        "Translated": "开始钓鱼##startf",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Use built-in temporary preset",
+        "Translated": "使用内置临时预设",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "PreserveID": true,
+        "Role": "Ambiguous",
+        "RoleReason": "既当控件 ID 用又当普通文字显示：加 ###原文 会在文字处漏出后缀，不加可能撞控件 ID"
+      },
+      {
+        "Original": "and removes it on stop/exit. Requires ",
+        "Translated": "并在停止/退出时移除。需要 ",
+        "Context": "MainWindow.DrawFishingPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Waiting for navmesh — is vnavmesh loaded?",
+        "Translated": "等待导航网格 — vnavmesh 是否已加载？",
+        "Context": "MainWindow.DrawGatheringLiveCard",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "16 built-in nodes each",
+        "Translated": "各 16 个内置采集点",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "During each reinstance: Auto-submit + Request Inspection before shopping / re-entering.",
+        "Translated": "每次重置实例时：在购物/重新进入前自动提交 + 请求鉴定。",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Leave and re-enter the Diadem via Aurvael when the instance timer hits the limit.",
+        "Translated": "当实例计时器达到限制时，通过奥尔维勒离开并重新进入云冠群岛。",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Repeat the cycle indefinitely.",
+        "Translated": "无限循环该周期。",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Shoot the Aetheromatic Auger at priority monsters (Icetrap first) after gathers and on the R6 detour.",
+        "Translated": "在采集后以及 R6 绕路时，向优先怪物（优先冰陷阱）发射以太钻机。",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Start Gathering##startg",
+        "Translated": "开始采集##startg",
+        "Context": "MainWindow.DrawGatheringPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Shop Now##hdrsh",
+        "Translated": "立即购物##hdrsh",
+        "Context": "MainWindow.DrawHeaderStartButton",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Start Craft##hdrst",
+        "Translated": "开始制作##hdrst",
+        "Context": "MainWindow.DrawHeaderStartButton",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Start Fish##hdrf",
+        "Translated": "开始钓鱼##hdrf",
+        "Context": "MainWindow.DrawHeaderStartButton",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Start Route##hdrr",
+        "Translated": "开始路线##hdrr",
+        "Context": "MainWindow.DrawHeaderStartButton",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Clear##frecclr",
+        "Translated": "清除##frecclr",
+        "Context": "MainWindow.DrawManualFishingSpots",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Record main spot##frec",
+        "Translated": "记录主钓点##frec",
+        "Context": "MainWindow.DrawManualFishingSpots",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Pause##pau",
+        "Translated": "暂停##pau",
+        "Context": "MainWindow.DrawRunningActionRow",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Re-approach##skip",
+        "Translated": "重新接近##skip",
+        "Context": "MainWindow.DrawRunningActionRow",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Reinstance##fri",
+        "Translated": "重置实例##fri",
+        "Context": "MainWindow.DrawRunningActionRow",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Resume##res",
+        "Translated": "恢复##res",
+        "Context": "MainWindow.DrawRunningActionRow",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Skip Node##skip",
+        "Translated": "跳过采集点##skip",
+        "Context": "MainWindow.DrawRunningActionRow",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Stop##stop",
+        "Translated": "停止##stop",
+        "Context": "MainWindow.DrawRunningActionRow",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": " (Capped)",
+        "Translated": " (已达上限)",
+        "Context": "MainWindow.DrawScoreCard",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Not read yet",
+        "Translated": "尚未读取",
+        "Context": "MainWindow.DrawScoreCard",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "After ",
+        "Translated": "在 ",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Disabled",
+        "Translated": "已禁用",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Log level: ",
+        "Translated": "日志级别：",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Lowest: ",
+        "Translated": "最低：",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "On the way back into the Diadem, repair with dark matter if any equipped piece is worn.",
+        "Translated": "在返回云冠群岛的途中，如果任何已装备的物品有磨损，则使用暗物质进行修理。",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Open Folder##openlog",
+        "Translated": "打开文件夹##openlog",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Save Log Report##savelog",
+        "Translated": "保存日志报告##savelog",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Skip turn-ins and stop gathering for a class once its accumulated score reaches the cap below.",
+        "Translated": "当职业的累计分数达到下方上限时，跳过交票并停止该职业的采集。",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "When a run stops because bait ran out, the class hit its score cap, or no crafts remain,\nwait the delay below, leave the Diadem if inside, and log out to the title screen.",
+        "Translated": "当运行因鱼饵耗尽、职业达到分数上限或无剩余制作而停止时，\n等待以下延迟，如果在副本内则离开云冠群岛，并登出至标题画面。",
+        "Context": "MainWindow.DrawSettingsPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " needed for finite goals",
+        "Translated": " 有限目标所需",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "+ Add Goal##addgoal",
+        "Translated": "+ 添加目标##addgoal",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "After gathering turn-ins and crafting turn-ins, buy the goals below at Enie.",
+        "Translated": "在完成采集交票和制作交票后，在艾妮处购买以下目标物品。",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Done. Set a number to buy more.",
+        "Translated": "已完成。设置数量以购买更多。",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "No finite goals remaining",
+        "Translated": "无剩余有限目标",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Spend Scrips Now (Enie)##shopnow",
+        "Translated": "立即花费票券（艾妮）##shopnow",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Stop Shopping##shopstop",
+        "Translated": "停止购物##shopstop",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Top-to-bottom priority · sink runs last",
+        "Translated": "从上到下优先级 · 消耗品最后运行",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "price not recorded yet",
+        "Translated": "价格尚未记录",
+        "Context": "MainWindow.DrawShopPage",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Add shuffle spot##fshadd",
+        "Translated": "添加备用钓点##fshadd",
+        "Context": "MainWindow.DrawShuffleSpots",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Full##mini",
+        "Translated": "完整##mini",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Mini##mini",
+        "Translated": "迷你##mini",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Pause##hdrpau",
+        "Translated": "暂停##hdrpau",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Resume##hdrres",
+        "Translated": "恢复##hdrres",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Scrips: —",
+        "Translated": "票券：—",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Stop##hdrcstop",
+        "Translated": "停止##hdrcstop",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Stop##hdrstop",
+        "Translated": "停止##hdrstop",
+        "Context": "MainWindow.DrawTopHeader",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "双井号标签仍对完整文本计算身份；尚无保持原身份的改写合同"
+      },
+      {
+        "Original": "Grade 4 Skybuilders' ",
+        "Translated": "4级重建用 ",
+        "Context": "MainWindow.Short",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "DiademGatherer",
+        "Translated": "云冠群岛采集器",
+        "Context": "Plugin..ctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "stopped",
+        "Translated": "已停止",
+        "Context": "Plugin.OnCommand",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "tab ",
+        "Translated": "选项卡 ",
+        "Context": "RouteManager.CertTabName",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Flotpassant",
+        "Translated": "弗洛帕桑",
+        "Context": "RouteManager.HandleReinstanceCertifying",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " to cast",
+        "Translated": " 以抛竿",
+        "Context": "RouteManager.get_FishRodStatus",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": ", facing ",
+        "Translated": "，朝向 ",
+        "Context": "RouteManager.get_FishRodStatus",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "AutoHook is driving",
+        "Translated": "AutoHook 正在运行",
+        "Context": "RouteManager.get_FishRodStatus",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "approaching the hole",
+        "Translated": "正在接近钓洞",
+        "Context": "RouteManager.get_FishRodStatus",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "lining up cast (try ",
+        "Translated": "正在调整抛竿（尝试 ",
+        "Context": "RouteManager.get_FishRodStatus",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "moving to shuffle spot",
+        "Translated": "正在移至备用钓点",
+        "Context": "RouteManager.get_FishRodStatus",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "reeling in to move",
+        "Translated": "正在收线移动",
+        "Context": "RouteManager.get_FishRodStatus",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "stepping up to the edge",
+        "Translated": "正在走到边缘",
+        "Context": "RouteManager.get_FishRodStatus",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": " caught ",
+        "Translated": " 已捕获 ",
+        "Context": "RouteManager.get_PlaybackInfo",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Certifying loot at Flotpassant (",
+        "Translated": "正在弗洛帕桑处鉴定战利品 (",
+        "Context": "RouteManager.get_PlaybackInfo",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Cycle",
+        "Translated": "循环",
+        "Context": "RouteManager.get_PlaybackInfo",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Entering the Diadem…",
+        "Translated": "正在进入云冠群岛…",
+        "Context": "RouteManager.get_PlaybackInfo",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Firing Aetheromatic Auger (",
+        "Translated": "正在发射以太钻机 (",
+        "Context": "RouteManager.get_PlaybackInfo",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Lead-in",
+        "Translated": "引导",
+        "Context": "RouteManager.get_PlaybackInfo",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Leaving the Diadem…",
+        "Translated": "正在离开云冠群岛…",
+        "Context": "RouteManager.get_PlaybackInfo",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Re-entering via Aurvael",
+        "Translated": "正在通过奥尔维勒重新进入",
+        "Context": "RouteManager.get_PlaybackInfo",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Repairing gear",
+        "Translated": "正在修理装备",
+        "Context": "RouteManager.get_PlaybackInfo",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Waiting for the Firmament…",
+        "Translated": "正在等待苍穹街…",
+        "Context": "RouteManager.get_PlaybackInfo",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Waiting to enter the Diadem",
+        "Translated": "正在等待进入云冠群岛",
+        "Context": "RouteManager.get_PlaybackInfo",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "E",
+        "Translated": "东",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "ENE",
+        "Translated": "东北偏东",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "ESE",
+        "Translated": "东南偏东",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "N",
+        "Translated": "北",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "NE",
+        "Translated": "东北",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "NNE",
+        "Translated": "北北东",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "NNW",
+        "Translated": "北北西",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "NW",
+        "Translated": "西北",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "S",
+        "Translated": "南",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "SE",
+        "Translated": "东南",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "SSE",
+        "Translated": "南南东",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "SSW",
+        "Translated": "南南西",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "SW",
+        "Translated": "西南",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "W",
+        "Translated": "西",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "WNW",
+        "Translated": "西北偏西",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "WSW",
+        "Translated": "西南偏西",
+        "Context": "SavedVector3.CompassLabel",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Albino Karakul Horn",
+        "Translated": "白化黑羊号角",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Antelope Doe Horn",
+        "Translated": "雌羚羊角笛",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Apron Rack",
+        "Translated": "围裙架",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Azure Dragoon Portrait",
+        "Translated": "苍天龙骑士肖像画",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Baby Brachiosaur",
+        "Translated": "小雷龙",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Ballroom Etiquette - Concealing Meals",
+        "Translated": "演技教材·隐秘进餐",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Ballroom Etiquette - Emphatic Elucidation",
+        "Translated": "演技教材·热情解说",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Ballroom Etiquette - Intelligent Impressions",
+        "Translated": "演技教材·智慧印象",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Ballroom Etiquette - Next, Godliness",
+        "Translated": "演技教材·神圣接续",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Ballroom Etiquette - The Winsome Wallflower",
+        "Translated": "演技教材·迷人壁花",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Ballroom Etiquette - Uncouth Congratulations",
+        "Translated": "演技教材·粗鲁祝贺",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Ballroom Etiquette - Well Bread",
+        "Translated": "演技教材·吃面包",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Big Shell Whistle",
+        "Translated": "巨壳笛",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Boltfiend's Costume Coffer",
+        "Translated": "邪衣时尚装备箱",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Brass Sky Pirate Spoil",
+        "Translated": "空贼黄铜通货",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Calming Checkered Parasol",
+        "Translated": "沉静格纹阳伞",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Cauldronfiend's Costume Coffer",
+        "Translated": "炼魔时尚装备箱",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Cerberpup",
+        "Translated": "小刻耳柏洛斯",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Cheerful Checkered Parasol",
+        "Translated": "明快格纹阳伞",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Craftsman's Apron",
+        "Translated": "手艺围裙装",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Craftsman's Command Materia VII",
+        "Translated": "巨匠魔晶石柒型",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Craftsman's Command Materia VIII",
+        "Translated": "巨匠魔晶石捌型",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Craftsman's Competence Materia VII",
+        "Translated": "名匠魔晶石柒型",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Craftsman's Competence Materia VIII",
+        "Translated": "名匠魔晶石捌型",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Craftsman's Coverall Bottoms",
+        "Translated": "手艺工作裤",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Craftsman's Coverall Top",
+        "Translated": "手艺工作服",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Craftsman's Cunning Materia VII",
+        "Translated": "魔匠魔晶石柒型",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Craftsman's Cunning Materia VIII",
+        "Translated": "魔匠魔晶石捌型",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Craftsman's Leather Shoes",
+        "Translated": "手艺皮鞋",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Craftsman's Leather Trousers",
+        "Translated": "手艺皮裤",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Craftsman's Singlet",
+        "Translated": "手艺背心",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Dress-up Estinien",
+        "Translated": "新型迷你埃斯蒂尼安",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Ehll Tou Card",
+        "Translated": "埃伦·托尔幻卡",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Fealty Orchestrion Roll",
+        "Translated": "管弦乐琴乐谱：忠诚",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Fieldfiend's Costume Coffer",
+        "Translated": "犷野时尚装备箱",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Firmament Aetheryte Ticket",
+        "Translated": "苍穹街以太之光车票",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Forgefiend's Costume Coffer",
+        "Translated": "怪铁时尚装备箱",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Fortemps Sofa",
+        "Translated": "福尔唐沙发",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Freefall Orchestrion Roll",
+        "Translated": "管弦乐琴乐谱：自由落体",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Galleyfiend's Costume Coffer",
+        "Translated": "烹宰时尚装备箱",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Garment Rack",
+        "Translated": "衣架",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Gatherer's Grasp Materia VII",
+        "Translated": "器识魔晶石柒型",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Gatherer's Grasp Materia VIII",
+        "Translated": "器识魔晶石捌型",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Gatherer's Guerdon Materia VII",
+        "Translated": "达识魔晶石柒型",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Gatherer's Guerdon Materia VIII",
+        "Translated": "达识魔晶石捌型",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Gatherer's Guile Materia VII",
+        "Translated": "博识魔晶石柒型",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Gatherer's Guile Materia VIII",
+        "Translated": "博识魔晶石捌型",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Gemfiend's Costume Coffer",
+        "Translated": "恶金时尚装备箱",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Hammerfiend's Costume Coffer",
+        "Translated": "凶甲时尚装备箱",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Hearthward Orchestrion Roll",
+        "Translated": "管弦乐琴乐谱：炉边守望",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Hidefiend's Costume Coffer",
+        "Translated": "妖革时尚装备箱",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Huggable Gaelicat",
+        "Translated": "毛绒风筝猫",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Hunting Hawk",
+        "Translated": "狩猎猎鹰",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Imposing Ishgardian Shelf",
+        "Translated": "威严的伊修加德书架",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Ishgardian Display Stand",
+        "Translated": "伊修加德展示架",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Ishgardian Stove",
+        "Translated": "伊修加德火炉",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Jewel Orchestrion Roll",
+        "Translated": "管弦乐琴乐谱：宝石",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Lizbeth Card",
+        "Translated": "莉丝贝特幻卡",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Lord Commander Portrait",
+        "Translated": "总帅肖像画",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Machinist Barding",
+        "Translated": "机工士马铠",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Mandragora Table Chronometer",
+        "Translated": "曼德拉草桌钟",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Megalotragus Horn",
+        "Translated": "硕山羊角笛",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Millfiend's Costume Coffer",
+        "Translated": "异木时尚装备箱",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Minefiend's Costume Coffer",
+        "Translated": "鬼矿时尚装备箱",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Miniature White Knight",
+        "Translated": "微型白骑士",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Modern Aesthetics - Controlled Chaos",
+        "Translated": "现代美学：混沌掌控",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Modern Aesthetics - Modern Legend",
+        "Translated": "现代美学：现代传奇",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Modern Aesthetics - Saintly Style",
+        "Translated": "现代美学：圣洁风格",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Modern Mogseat",
+        "Translated": "现代莫古力座椅",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Moogle Round Table",
+        "Translated": "莫古力圆桌",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Delicate Gazelle Hide",
+        "Translated": "最终改良用瞪羚的粗皮",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Delicate Hammerhead Shark",
+        "Translated": "最终改良用双髻鲨",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Delicate Mistletoe",
+        "Translated": "最终改良用槲寄生",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Delicate Pine Log",
+        "Translated": "最终改良用松木原木",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Delicate Raw Celestine",
+        "Translated": "最终改良用苍天石",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Delicate Rhea",
+        "Translated": "最终改良用苎麻",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Delicate Scheelite",
+        "Translated": "最终改良用白钨矿",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Delicate Silvergrace Ore",
+        "Translated": "最终改良用银泪矿石",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Specific Aloe",
+        "Translated": "改良用芦荟",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Specific Cedar Log",
+        "Translated": "改良用雪松原木",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Specific Coerthan Iron Ore",
+        "Translated": "改良用库尔札斯铁矿石",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Specific Fleece",
+        "Translated": "改良用羊毛",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Specific Gagana Skin",
+        "Translated": "改良用迦迦纳怪鸟的粗皮",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Specific Mythrite Sand",
+        "Translated": "改良用灵银沙",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Specific Sap",
+        "Translated": "改良用树液",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Oddly Specific Silver Ore",
+        "Translated": "改良用银矿石",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Order Yet Undeciphered Orchestrion Roll",
+        "Translated": "管弦乐琴乐谱：未解之谜",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Paissa Brat",
+        "Translated": "培沙幼崽",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Paissa Rug",
+        "Translated": "培沙地毯",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Paradise Found Orchestrion Roll",
+        "Translated": "管弦乐琴乐谱：乐园寻获",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Parasol",
+        "Translated": "阳伞",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Pastoral Dot Parasol",
+        "Translated": "田园波点阳伞",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Pegasus Colt",
+        "Translated": "珀伽索斯幼驹",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Pegasus Whistle",
+        "Translated": "珀伽索斯笛",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Safety in Numbers Orchestrion Roll",
+        "Translated": "管弦乐琴乐谱：人多势众",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Sky Blue Parasol",
+        "Translated": "天蓝色阳伞",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Skyrise Orchestrion Roll",
+        "Translated": "管弦乐琴乐谱：冲天",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Skysteel Cloth",
+        "Translated": "天钢布",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Skysteel Ingot",
+        "Translated": "天钢锭",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Skysteel Leather",
+        "Translated": "天钢革",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Skyworker's Boots",
+        "Translated": "天穹工作靴",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Skyworker's Bottoms",
+        "Translated": "天穹工作打底裤",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Skyworker's Gloves",
+        "Translated": "天穹工作手套",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Skyworker's Helmet",
+        "Translated": "天穹工作安全盔",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Skyworker's Singlet",
+        "Translated": "天穹工作背心",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Steel Sky Pirate Spoil",
+        "Translated": "空贼白钢通货",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Stone and Steel Orchestrion Roll",
+        "Translated": "管弦乐琴乐谱：石与钢",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Stuffed Cait Sith",
+        "Translated": "凯特西毛绒玩偶",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Stuffed Estinien",
+        "Translated": "埃斯蒂尼安毛绒玩偶",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Stuffed Hraesvelgr",
+        "Translated": "赫拉斯瓦尔格毛绒玩偶",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Tacklefiend's Costume Coffer",
+        "Translated": "渔劫时尚装备箱",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "The Heavens' Ward Orchestrion Roll",
+        "Translated": "管弦乐琴乐谱：苍穹骑士",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "The Mendicant's Relish Orchestrion Roll",
+        "Translated": "管弦乐琴乐谱：乞丐的愉悦",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Ufiti Horn",
+        "Translated": "巫菲提角笛",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Unworthy Orchestrion Roll",
+        "Translated": "管弦乐琴乐谱：无价值之人",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "What Is Love? Orchestrion Roll",
+        "Translated": "管弦乐琴乐谱：何为爱？",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Wide Spectrum #1 Dye",
+        "Translated": "广谱1号染料",
+        "Context": "ShopCatalog..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Enie",
+        "Translated": "艾妮",
+        "Context": "ShopRunner.Tick",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Blessed Harvest II",
+        "Translated": "天赐收成II",
+        "Context": "SkillCaster..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "King's Yield II",
+        "Translated": "莫非王土II",
+        "Context": "SkillCaster..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Mountaineer's Gift I",
+        "Translated": "富矿的馈赠I",
+        "Context": "SkillCaster..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Mountaineer's Gift II",
+        "Translated": "富矿的馈赠II",
+        "Context": "SkillCaster..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Nald'thal's Tidings",
+        "Translated": "纳尔札尔福音",
+        "Context": "SkillCaster..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Nophica's Tidings",
+        "Translated": "诺菲卡福音",
+        "Context": "SkillCaster..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Pioneer's Gift I",
+        "Translated": "沃土的馈赠I",
+        "Context": "SkillCaster..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Pioneer's Gift II",
+        "Translated": "沃土的馈赠II",
+        "Context": "SkillCaster..cctor",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "invalid target",
+        "Translated": "无效目标",
+        "Context": "SkillCaster.ActionStatusText",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "no line of sight",
+        "Translated": "无视线",
+        "Context": "SkillCaster.ActionStatusText",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "not facing the target",
+        "Translated": "未面向目标",
+        "Context": "SkillCaster.ActionStatusText",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "target cannot be targeted",
+        "Translated": "目标无法被选中",
+        "Context": "SkillCaster.ActionStatusText",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "target out of range",
+        "Translated": "目标超出范围",
+        "Context": "SkillCaster.ActionStatusText",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "target too far away",
+        "Translated": "目标太远",
+        "Context": "SkillCaster.ActionStatusText",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "unnamed — look it up in the LogMessage sheet",
+        "Translated": "未命名 — 请在 LogMessage 表中查找",
+        "Context": "SkillCaster.ActionStatusText",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "ActionManager unavailable",
+        "Translated": "ActionManager 不可用",
+        "Context": "SkillCaster.TryUseActionOnTarget",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Bountiful Harvest II",
+        "Translated": "丰收II",
+        "Context": "SkillCaster.get_BountifulSkill",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Bountiful Yield II",
+        "Translated": "高产II",
+        "Context": "SkillCaster.get_BountifulSkill",
+        "Source": "user",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      }
+    ],
+    "resources": [],
+    "attributes": []
+  }
+}
