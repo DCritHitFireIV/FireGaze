@@ -1,0 +1,4102 @@
+{
+  "_meta": {
+    "format": 2,
+    "updatedAt": "2026-12-10",
+    "source": "user",
+    "label": "玩家包 · fe701f",
+    "kinds": [
+      "free",
+      "llm"
+    ]
+  },
+  "entries": [
+    {
+      "Original": "Entwine",
+      "Translated": "缠绕",
+      "Context": "SettingsWindow.DrawSidebar",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Opens or closes Entwine. Add settings, guide, changelog, on, off or toggle. Touch: pet and hold without holding a key, until you say it again. Hide: nothing of Entwine on screen, for pictures. Part and a part's name: switches it on or off. Climax, faster, slower, again: as in the intimate menu. Sync and lineup act on the one you're with, else the nearest within 3 m, or on a name you add. Add lineup reset to clear the nudges.",
+      "Translated": "打开或关闭 Entwine。添加设置、指南、更改日志、打开、关闭或切换。触摸：抚摸并按住而不按住某个键，直到您再次说出。隐藏：屏幕上没有任何缠绕的图片。部件和部件名称：打开或关闭它。高潮，更快，更慢，再次：就像在亲密的菜单中一样。同步和排列作用于与您在一起的人、3 m 内最近的人或您添加的名称。添加阵容重置以清除微移。",
+      "Context": "Plugin..ctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "off",
+      "Translated": "离开",
+      "Context": "Plugin.SetEnabled",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "on",
+      "Translated": "在",
+      "Context": "Plugin.SetEnabled",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "[Entwine] Switched off: ",
+      "Translated": "[缠绕] 关闭：",
+      "Context": "Plugin..ctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "[Entwine] ",
+      "Translated": "[缠绕]",
+      "Context": "Plugin.OnCommand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "[Entwine] No companion is out.",
+      "Translated": "[纠缠]没有同伴出去。",
+      "Context": "Plugin.OnCommand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "[Entwine] Toys stopped. The toy link is off.",
+      "Translated": "[缠绕] 玩具停止了。玩具链接已关闭。",
+      "Context": "Plugin.OnCommand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "[Entwine] Intimate mode will start again by itself.",
+      "Translated": "[缠绕]亲密模式将自行再次启动。",
+      "Context": "Plugin.OnCommand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "[Entwine] Intimate mode is not on.",
+      "Translated": "[Entwine] 亲密模式未开启。",
+      "Context": "Plugin.OnCommand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "[Entwine] Left intimate mode.",
+      "Translated": "[缠绕]离开亲密模式。",
+      "Context": "Plugin.OnCommand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "[Entwine] Switched ",
+      "Translated": "[缠绕]已切换",
+      "Context": "Plugin.SetEnabled",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "[Entwine] Showing again.",
+      "Translated": "[纠缠] 又出现了。",
+      "Context": "Plugin.FlipHidden",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "[Entwine] Hidden. /entwine hide again, or its key, to show it.",
+      "Translated": "【纠缠】隐藏。 /entwine 再次隐藏，或其键，以显示它。",
+      "Context": "Plugin.FlipHidden",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Parts",
+      "Translated": "部分",
+      "Context": "Plugin.FlipPart",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Log in to a character first.",
+      "Translated": "首先登录一个角色。",
+      "Context": "MainWindow.LocalName",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Touch off",
+      "Translated": "触发",
+      "Context": "Plugin.FlipTouch",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Touch on",
+      "Translated": "触摸",
+      "Context": "Plugin.FlipTouch",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Touch",
+      "Translated": "触碰",
+      "Context": "Plugin.FlipTouch",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Climax",
+      "Translated": "高潮",
+      "Context": "IntimateWindow.DrawMiddle",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "holding ",
+      "Translated": "保持",
+      "Context": "Words.Holding",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ": too far",
+      "Translated": ": 太远了",
+      "Context": "ActInput.Words",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "hold the button to hold",
+      "Translated": "按住按钮以保持",
+      "Context": "ActInput.Words",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "click to pet",
+      "Translated": "点击宠物",
+      "Context": "ActInput.Words",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "click to pet, hold the button to hold",
+      "Translated": "点击宠物，按住按钮即可按住",
+      "Context": "ActInput.Words",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ", with both hands",
+      "Translated": "，用双手",
+      "Context": "ActInput.Words",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "No key",
+      "Translated": "没有钥匙",
+      "Context": "ActInput..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Alt",
+      "Translated": "替代",
+      "Context": "ActInput..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Ctrl",
+      "Translated": "控制键",
+      "Context": "ActInput..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Shift",
+      "Translated": "转移",
+      "Context": "ActInput..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Off",
+      "Translated": "离开",
+      "Context": "ActInput..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Faint",
+      "Translated": "头晕的",
+      "Context": "ActInput..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Clear",
+      "Translated": "清除",
+      "Context": "ActInput..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Picking on ",
+      "Translated": "挑剔",
+      "Context": "BonePicker.DrawBanner",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "This character isn't on screen, so there's nothing to click.",
+      "Translated": "该角色不在屏幕上，因此无需单击。",
+      "Context": "BonePicker.DrawBanner",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The dots are its bones. Hover one to see its name. The camera works as usual.",
+      "Translated": "这些点是它的骨头。将鼠标悬停在其中一个即可查看其名称。相机照常工作。",
+      "Context": "BonePicker.DrawBanner",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Picked: ",
+      "Translated": "已选：",
+      "Context": "BonePicker.DrawBanner",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Chain: ",
+      "Translated": "链：",
+      "Context": "BonePicker.DrawBanner",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Show",
+      "Translated": "展示",
+      "Context": "BonePicker.DrawBanner",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Click to use this bone.",
+      "Translated": "单击以使用该骨骼。",
+      "Context": "BonePicker.DrawClickWindow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Click a hand to use its arm.",
+      "Translated": "单击一只手以使用其手臂。",
+      "Context": "BonePicker.DrawClickWindow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Click: start here instead. Shift-click: end the chain here.",
+      "Translated": "单击：从这里开始。按住 Shift 键并单击：在此处结束链。",
+      "Context": "BonePicker.DrawClickWindow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Click to start the chain here.",
+      "Translated": "单击此处启动链。",
+      "Context": "BonePicker.DrawClickWindow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Body",
+      "Translated": "身体",
+      "Context": "PartsEditor.DrawIntimateCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The list of changes couldn't be read. See github.com/Kyuwu/Entwine, under Releases.",
+      "Translated": "无法读取更改列表。请参阅 github.com/Kyuwu/Entwine 的“版本”下的内容。",
+      "Context": "ChangelogWindow.Draw",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "What's new",
+      "Translated": "什么是新的",
+      "Context": "ChangelogWindow.DrawHeader",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Find this again in Settings, About, or with /entwine changelog.",
+      "Translated": "在“设置”、“关于”或使用 /entwine 变更日志中再次找到此内容。",
+      "Context": "ChangelogWindow.DrawFooter",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine wheel###entwine-wheel",
+      "Translated": "缠轮",
+      "Context": "EmoteWheel..ctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "next",
+      "Translated": "下一个",
+      "Context": "EmoteWheel.Draw",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pet and hold",
+      "Translated": "抚摸并抱住",
+      "Context": "PartsEditor.DrawActRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "STEP ",
+      "Translated": "步",
+      "Context": "GuideWindow.DrawTitle",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " OF ",
+      "Translated": "的",
+      "Context": "GuideWindow.DrawTitle",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Opens what this step is about.",
+      "Translated": "打开此步骤的内容。",
+      "Context": "GuideWindow.DrawFooter",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Find it again in Settings, General.",
+      "Translated": "在“设置”、“常规”中再次找到它。",
+      "Context": "GuideWindow.DrawFooter",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " on ",
+      "Translated": "在",
+      "Context": "PartsEditor.PinLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " and ",
+      "Translated": "和",
+      "Context": "PartsEditor.WithoutPlacesLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine is on",
+      "Translated": "缠绕已开启",
+      "Context": "SettingsWindow.DrawSidebar",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine is off",
+      "Translated": "缠绕已关闭",
+      "Context": "SettingsWindow.DrawSidebar",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "no places",
+      "Translated": "没有地方",
+      "Context": "HandPlacer.DrawOverlay",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ": drag onto another blue ring to move it, or into empty space to lift it.",
+      "Translated": "：拖到另一个蓝色环上以移动它，或拖到空白处以将其抬起。",
+      "Context": "HandPlacer.DrawCatcher",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "None",
+      "Translated": "没有任何",
+      "Context": "PartsEditor.BuildFaceChoices",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine off",
+      "Translated": "缠绕关闭",
+      "Context": "Hotkeys.Do",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine on",
+      "Translated": "缠绕在",
+      "Context": "Hotkeys.Do",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Line up",
+      "Translated": "排队",
+      "Context": "Hotkeys.Do",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Sync",
+      "Translated": "同步",
+      "Context": "Hotkeys.Do",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Companions",
+      "Translated": "同伴",
+      "Context": "MainWindow.DrawCompanionList",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Again",
+      "Translated": "再次",
+      "Context": "IntimateWindow.DrawMiddle",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine intimate###entwine-intimate",
+      "Translated": "缠绕亲密",
+      "Context": "IntimateWindow..ctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "With",
+      "Translated": "和",
+      "Context": "IntimateWindow.DrawHeader",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Only on your screen",
+      "Translated": "仅在您的屏幕上",
+      "Context": "IntimateWindow.DrawHeader",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Same pace on both screens",
+      "Translated": "两个屏幕上的速度相同",
+      "Context": "IntimateWindow.DrawHeader",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pin: keeps the menu here.",
+      "Translated": "Pin：将菜单保留在这里。",
+      "Context": "IntimateWindow.DrawHeader",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pinned: it stays here. Click to let it go.",
+      "Translated": "固定：它留在这里。单击以释放它。",
+      "Context": "IntimateWindow.DrawHeader",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Hides the menu. /entwine intimate brings it back.",
+      "Translated": "隐藏菜单。 /entwine 亲密将它带回来。",
+      "Context": "IntimateWindow.DrawHeader",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A step slower, for both of you.",
+      "Translated": "对你们俩来说，慢一步。",
+      "Context": "IntimateWindow.DrawMiddle",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Holds back: no climax, and a step slower.",
+      "Translated": "退缩：没有高潮，而且速度慢了一步。",
+      "Context": "IntimateWindow.DrawMiddle",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A step faster, for both of you.",
+      "Translated": "对你们俩来说都快了一步。",
+      "Context": "IntimateWindow.DrawMiddle",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Starts again, for both of you.",
+      "Translated": "为了你们俩，重新开始。",
+      "Context": "IntimateWindow.DrawMiddle",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A short while faster, then the climax, for both of you at once.",
+      "Translated": "很快，你们俩就同时达到了高潮。",
+      "Context": "IntimateWindow.DrawMiddle",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Ready in a moment.",
+      "Translated": "一会儿就准备好了。",
+      "Context": "IntimateWindow.RoundButton",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "seconds",
+      "Translated": "秒",
+      "Context": "IntimateWindow.DrawCountdown",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "second",
+      "Translated": "第二",
+      "Context": "IntimateWindow.DrawCountdown",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Together",
+      "Translated": "一起",
+      "Context": "IntimateWindow.DrawClimax",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Into",
+      "Translated": "进入",
+      "Context": "IntimateWindow.DrawSockets",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "socket",
+      "Translated": "插座",
+      "Context": "PartsEditor.KindWord",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Goes over to this one.",
+      "Translated": "转到这个。",
+      "Context": "IntimateWindow.DrawSockets",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Goes over to this one.\nOnly on your screen: they need Entwine 1.0.",
+      "Translated": "转到这个。\n仅在您的屏幕上：他们需要 Entwine 1.0。",
+      "Context": "IntimateWindow.DrawSockets",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Out of reach right now.",
+      "Translated": "现在遥不可及。",
+      "Context": "IntimateWindow.DrawSockets",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Shows the nudges.",
+      "Translated": "显示轻推。",
+      "Context": "IntimateWindow.DrawTools",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Hides the nudges.",
+      "Translated": "隐藏轻推。",
+      "Context": "IntimateWindow.DrawTools",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Reset",
+      "Translated": "重置",
+      "Context": "LineUpNudges.Draw",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Both of you need to be drawn.",
+      "Translated": "你们两个都需要被吸引。",
+      "Context": "LineUpView.ButtonTip",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Lined up. Click to let go.\nTheir screen too, with Entwine 1.0 or newer.",
+      "Translated": "排队了。单击以放开。\n他们的屏幕也有 Entwine 1.0 或更新版本。",
+      "Context": "LineUpView.ButtonTip",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Lined up only on your screen. Click to let go.",
+      "Translated": "仅在屏幕上排列。单击以放开。",
+      "Context": "LineUpView.ButtonTip",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Lined up on both screens. Click to let go.",
+      "Translated": "两个屏幕上都排成一行。单击以放开。",
+      "Context": "LineUpView.ButtonTip",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Their screen too, with Entwine 1.0 or newer.",
+      "Translated": "他们的屏幕也有 Entwine 1.0 或更新版本。",
+      "Context": "LineUpView.ButtonTip",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Only on your screen.",
+      "Translated": "仅在您的屏幕上。",
+      "Context": "LineUpView.ButtonTip",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Their screen draws you on theirs.",
+      "Translated": "他们的屏幕将您吸引到他们的屏幕上。",
+      "Context": "LineUpView.ButtonTip",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Draws ",
+      "Translated": "抽奖",
+      "Context": "LineUpView.ButtonTip",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " on your spot, facing your way. Nobody really moves.\n",
+      "Translated": "在你的位置上，面向你的方式。没有人真正动起来。",
+      "Context": "LineUpView.ButtonTip",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "No companions yet",
+      "Translated": "还没有同伴",
+      "Context": "MainWindow.DrawNoCompanions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A character of your own, summoned beside you.",
+      "Translated": "你自己的角色，被召唤到你身边。",
+      "Context": "MainWindow.DrawNoCompanions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Only you and your pairs see it.",
+      "Translated": "只有您和您的同伴才能看到它。",
+      "Context": "MainWindow.DrawNoCompanions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "It starts out looking like you. You pick its name, look and what it does.",
+      "Translated": "它一开始看起来像你。您可以选择它的名称、外观和功能。",
+      "Context": "MainWindow.DrawNoCompanions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Characters of your own, summoned beside you. Only you see them, and your pairs if you let them (Settings, General). Up to four at once.",
+      "Translated": "你自己的角色，被召唤到你身边。只有您能看到它们，以及您的配对（如果您允许的话）（“设置”、“常规”）。一次最多四个。",
+      "Context": "MainWindow.DrawNoCompanions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " companions can be saved.",
+      "Translated": "同伴可以得救。",
+      "Context": "MainWindow.DrawCompanionList",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pairs' companions",
+      "Translated": "成双成对的同伴",
+      "Context": "MainWindow.DrawPairsCompanions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Companions your pairs nearby have out. Touch them where their owner allows; it stays on your screen. At most ",
+      "Translated": "你附近的同伴已经出去了。在主人允许的地方触摸它们；它保留在您的屏幕上。最多",
+      "Context": "MainWindow.DrawPairsCompanions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " show at once (Settings, General).",
+      "Translated": "立即显示（设置、常规）。",
+      "Context": "MainWindow.DrawPairsCompanions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "waiting",
+      "Translated": "等待",
+      "Context": "LinkEngine.Step",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "'s companion ",
+      "Translated": "的同伴",
+      "Context": "MainWindow.DrawPairCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ", called ",
+      "Translated": "，称为",
+      "Context": "MainWindow.DrawPairCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " here because its own name is taken here.",
+      "Translated": "这里是因为它自己的名字就取自这里。",
+      "Context": "MainWindow.DrawPairCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Hides it until Entwine restarts. ",
+      "Translated": "隐藏它直到 Entwine 重新启动。",
+      "Context": "MainWindow.DrawPairCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " is not told.",
+      "Translated": "没有告诉。",
+      "Context": "MainWindow.DrawPairCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Shows it again.",
+      "Translated": "再次显示它。",
+      "Context": "MainWindow.DrawPairCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "It comes back once you're in the world again.",
+      "Translated": "一旦你再次来到这个世界，它就会回来。",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The game is making it.",
+      "Translated": "游戏正在制作中。",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "It stands where you stand for your emote, then steps out.",
+      "Translated": "它站在你表达表情的地方，然后走出去。",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "It sits or lies here. Stop its pose or call it to make it follow.",
+      "Translated": "它坐落或躺在这里。停止它的姿势或呼叫它以使其跟随。",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Sends it away. It keeps its name, look and parts.",
+      "Translated": "送走。它保留了它的名称、外观和部件。",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Appears beside you. Only you see it.",
+      "Translated": "出现在你身边。只有你看到它。",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Appears beside you. Only you and your pairs see it.",
+      "Translated": "出现在你身边。只有您和您的同伴才能看到它。",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pick it",
+      "Translated": "选它",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ": it looks at you while picked.",
+      "Translated": "：它在被选中时会看着你。",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " Only Entwine knows; the game is not told.",
+      "Translated": "只有 Entwine 知道；游戏没有告诉。",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Picked. Click to let it go.",
+      "Translated": "采摘了。单击以释放它。",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Come here: it walks to you.",
+      "Translated": "到这里来：它向你走来。",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Come here: it gets up and walks to you.",
+      "Translated": "到这里来：它站起来并向你走来。",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " Then it follows you again.",
+      "Translated": "然后它又跟着你。",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Puts its look on again.",
+      "Translated": "再次展现它的样子。",
+      "Context": "MainWindow.DrawCompanionRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Name",
+      "Translated": "姓名",
+      "Context": "PartsEditor.OnAndName",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Dismiss it first to give it another name.",
+      "Translated": "首先将其关闭以给它另一个名称。",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Its look",
+      "Translated": "它的外观",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Look",
+      "Translated": "看",
+      "Context": "SettingsWindow.DrawGeneral",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Me, as I look now",
+      "Translated": "我，正如我现在的样子",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Glamourer's own choice",
+      "Translated": "魅力者自己的选择",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Same collection as mine",
+      "Translated": "和我的同一个收藏",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Penumbra's own choice",
+      "Translated": "半影自己的选择",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Customize+'s own choice",
+      "Translated": "定制+自己的选择",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Same profile as mine",
+      "Translated": "和我的资料一样",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "With me",
+      "Translated": "与我一起",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Emotes",
+      "Translated": "表情",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pick an emote or a pose first.",
+      "Translated": "首先选择一个表情或姿势。",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Play ",
+      "Translated": "玩",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Stop what it is playing.",
+      "Translated": "停止正在播放的内容。",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Stand up.",
+      "Translated": "起来。",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Summon it first.",
+      "Translated": "先召唤它。",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Its hands and the places it may be touched, in the settings.",
+      "Translated": "在设置中，它的手和它可能触摸的地方。",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Deletes this companion. Its parts stay saved.",
+      "Translated": "删除该同伴。它的部分保持保存。",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Click again to delete it for good.",
+      "Translated": "再次单击即可将其永久删除。",
+      "Context": "MainWindow.DrawCompanionDetails",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "search",
+      "Translated": "搜索",
+      "Context": "MainWindow.PickFrom",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The emotes could not be read.",
+      "Translated": "无法读取表情。",
+      "Context": "MainWindow.PickEmote",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "search, e.g. wave or ground",
+      "Translated": "搜索，例如波浪或地面",
+      "Context": "MainWindow.PickEmote",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nothing by that name.",
+      "Translated": "没有任何叫这个名字的东西。",
+      "Context": "MainWindow.PickEmote",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "From a file (MCDF)",
+      "Translated": "来自文件 (MCDF)",
+      "Context": "MainWindow.LookFileChoice",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "\nClick to type or paste another path.",
+      "Translated": "单击以键入或粘贴另一个路径。",
+      "Context": "MainWindow.DrawLookFileRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "path to a .mcdf file",
+      "Translated": ".mcdf 文件的路径",
+      "Context": "MainWindow.DrawLookFileRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pick a file.",
+      "Translated": "选择一个文件。",
+      "Context": "MainWindow.DrawLookFileRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pick an emote or a pose to pin it to the wheel.",
+      "Translated": "选择一个表情或姿势将其固定到方向盘上。",
+      "Context": "MainWindow.DrawWheelPin",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pin it to the emote wheel. Its key is in Settings, Keys.",
+      "Translated": "将其固定到表情轮上。它的关键在“设置”、“按键”中。",
+      "Context": "MainWindow.DrawWheelPin",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "On the emote wheel. Click to take it off.",
+      "Translated": "在表情轮上。单击将其取下。",
+      "Context": "MainWindow.DrawWheelPin",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Wheel full",
+      "Translated": "轮满",
+      "Context": "MainWindow.DrawWheelPin",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine is switched off",
+      "Translated": "缠绕已关闭",
+      "Context": "MainWindow.DrawProblems",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Most likely the game was updated and Entwine needs an update too. Until then it changes nothing.",
+      "Translated": "最有可能的是游戏已更新，Entwine 也需要更新。在那之前它什么也改变不了。",
+      "Context": "MainWindow.DrawProblems",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Bone changes stopped after an error",
+      "Translated": "骨骼变化在错误后停止",
+      "Context": "MainWindow.DrawProblems",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Reload the plugin to try again.",
+      "Translated": "重新加载插件以重试。",
+      "Context": "MainWindow.DrawProblems",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine users with pairing on right now, you included.",
+      "Translated": "现在就通过配对来吸引用户，包括您在内。",
+      "Context": "MainWindow.DrawHeader",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Settings",
+      "Translated": "设置",
+      "Context": "MainWindow.DrawHeader",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Off: Entwine changes nothing. In chat: /entwine off.",
+      "Translated": "关闭：缠绕不会改变任何内容。在聊天中：/entwine off。",
+      "Context": "MainWindow.DrawHeader",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " online",
+      "Translated": "在线的",
+      "Context": "SettingsWindow.DrawOnline",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Not logged in",
+      "Translated": "未登录",
+      "Context": "MainWindow.LocalName",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "You are not in the scene yet.",
+      "Translated": "你还没有在场景中。",
+      "Context": "MainWindow.DrawAbsentCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The scene is full (",
+      "Translated": "场面爆满（",
+      "Context": "MainWindow.DrawAbsentCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "). Take someone out on the Scene tab.",
+      "Translated": "）。在“场景”选项卡上带某人出去。",
+      "Context": "MainWindow.DrawAbsentCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Not shared with anyone",
+      "Translated": "不与任何人分享",
+      "Context": "MainWindow.DrawSharingCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pair with a friend, or share through a sync plugin.",
+      "Translated": "与朋友配对，或通过同步插件分享。",
+      "Context": "MainWindow.DrawSharingCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Shared with",
+      "Translated": "共享于",
+      "Context": "MainWindow.DrawSharingCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Your setup goes to ",
+      "Translated": "您的设置将转到",
+      "Context": "MainWindow.DrawSharingCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " nearby ",
+      "Translated": "附近",
+      "Context": "MainWindow.DrawSharingCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "get",
+      "Translated": "得到",
+      "Context": "MainWindow.DrawSharingCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "gets",
+      "Translated": "得到",
+      "Context": "MainWindow.DrawSharingCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " changes right away.",
+      "Translated": "立即改变。",
+      "Context": "MainWindow.DrawSharingCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "No sync plugin has asked for your setup yet.",
+      "Translated": "还没有同步插件要求您进行设置。",
+      "Context": "MainWindow.DrawSharingCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A sync plugin picked up your setup ",
+      "Translated": "同步插件拾取了您的设置",
+      "Context": "MainWindow.DrawSharingCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Who gets your setup.",
+      "Translated": "谁得到你的设置。",
+      "Context": "MainWindow.DrawSharingCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Add one more character: links form between two.",
+      "Translated": "再添加一个字符：两个字符之间形成链接。",
+      "Context": "MainWindow.DrawSceneTab",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Left out because you removed them: ",
+      "Translated": "之所以被排除，是因为您删除了它们：",
+      "Context": "MainWindow.DrawSceneTab",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Your target, yourself, or anyone nearby. Up to eight.",
+      "Translated": "您的目标，您自己或附近的任何人。最多八个。",
+      "Context": "MainWindow.DrawSceneBar",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nobody here yet",
+      "Translated": "这里还没人",
+      "Context": "MainWindow.DrawEmptyScene",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Add yourself and someone else with the button above.",
+      "Translated": "使用上面的按钮添加您自己和其他人。",
+      "Context": "MainWindow.DrawEmptyScene",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Then switch Entwine on at the top.",
+      "Translated": "然后在顶部打开 Entwine。",
+      "Context": "MainWindow.DrawEmptyScene",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Your character, with the parts from My character.",
+      "Translated": "你的角色，以及我角色的部分。",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "'s companion. It uses ",
+      "Translated": "的同伴。它使用",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "'s places and has no plug or socket. What you do to it stays on your screen.",
+      "Translated": "的地方，没有插头或插座。您对其所做的操作都会保留在屏幕上。",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Uses the parts its player chose.",
+      "Translated": "使用玩家选择的零件。",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Their setup just arrived: ",
+      "Translated": "他们的设置刚刚到达：",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Your companion. Only you see it.",
+      "Translated": "你的同伴。只有你看到它。",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Your companion. Your pairs nearby see it too.",
+      "Translated": "你的同伴。你附近的人也会看到它。",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Uses a setup you made on this computer.",
+      "Translated": "使用您在此计算机上所做的设置。",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Sends a setup, but you use the one you made instead.",
+      "Translated": "发送设置，但您使用自己制作的设置。",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Sends no setup, so it takes no part.",
+      "Translated": "不发送任何设置，因此不参与。",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Added with your party: Add my party automatically, in Settings.",
+      "Translated": "添加到您的派对：在“设置”中自动添加我的派对。",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Set it up by hand.",
+      "Translated": "手动设置。",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Choose your parts.",
+      "Translated": "选择你的零件。",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Take out of the scene.",
+      "Translated": "带出现场。",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Dismiss this companion.",
+      "Translated": "解雇这个同伴。",
+      "Context": "MainWindow.DrawMemberCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Not here right now",
+      "Translated": "现在不在这里",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "It rejoins when it appears.",
+      "Translated": "当它出现时它会重新加入。",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "No setup from its player",
+      "Translated": "没有来自播放器的设置",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Its player needs Entwine and must be paired with you. To set it up yourself: Settings, Tools, Set up other characters by hand.",
+      "Translated": "它的玩家需要 Entwine 并且必须与你配对。自己设置：设置、工具、手动设置其他角色。",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Ready with ",
+      "Translated": "准备好",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "hugging ",
+      "Translated": "拥抱",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Hug",
+      "Translated": "拥抱",
+      "Context": "PartsEditor.DrawHugRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "leaning in with ",
+      "Translated": "靠在",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " (hands placed)",
+      "Translated": "（双手放置）",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "on ",
+      "Translated": "在",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "free",
+      "Translated": "自由的",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "No parts in use",
+      "Translated": "没有正在使用的零件",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Its player switched every part off, or this body lacks their bones.",
+      "Translated": "它的玩家关闭了所有部件，或者这个身体缺少了骨头。",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nothing to link on this body",
+      "Translated": "此正文上没有任何可链接的内容",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "No part that is on fits this body. Use the sliders button to pick others.",
+      "Translated": "身上没有任何部分适合这个身体。使用滑块按钮选择其他。",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Only hands, and Hands is off",
+      "Translated": "只有双手，并且双手已关闭",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Its hands can hold once Hands is switched on above.",
+      "Translated": "一旦上面的“手”打开，它的手就可以握住。",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "This body has no plug or socket bones. Its hands can hold once Hands is switched on above.",
+      "Translated": "这个身体没有插头或插座骨头。一旦上面的“手”打开，它的手就可以握住。",
+      "Context": "MainWindow.DrawMemberBody",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ", fully bent",
+      "Translated": "，完全弯曲",
+      "Context": "MainWindow.DrawPlugLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " cm deep",
+      "Translated": "厘米深",
+      "Context": "MainWindow.DrawPlugLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "no socket on another character",
+      "Translated": "另一个角色上没有套接字",
+      "Context": "MainWindow.DrawPlugLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "too far from ",
+      "Translated": "离太远",
+      "Context": "MainWindow.DrawPlugLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " cm away, reaches ",
+      "Translated": "厘米远，达到",
+      "Context": "MainWindow.DrawPlugLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " cm)",
+      "Translated": "厘米）",
+      "Context": "MainWindow.DrawPlugLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "not pointing at ",
+      "Translated": "不指着",
+      "Context": "MainWindow.DrawPlugLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " degrees off, at most ",
+      "Translated": "最多降低几度",
+      "Context": "MainWindow.DrawPlugLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " is turned away from it",
+      "Translated": "被拒绝了",
+      "Context": "MainWindow.DrawPlugLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "ready",
+      "Translated": "准备好",
+      "Context": "MainWindow.DrawSocketLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Never",
+      "Translated": "绝不",
+      "Context": "MainWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "When I pick it",
+      "Translated": "当我挑选它的时候",
+      "Context": "MainWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Always",
+      "Translated": "总是",
+      "Context": "MainWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nothing",
+      "Translated": "没有什么",
+      "Context": "MainWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Leans in",
+      "Translated": "倾斜",
+      "Context": "MainWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Leans in, emotes",
+      "Translated": "倾身，表情",
+      "Context": "MainWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Guide: pairing, touch and hugs",
+      "Translated": "指南：配对、触摸和拥抱",
+      "Context": ".ctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Paired",
+      "Translated": "配对",
+      "Context": "PairPrompts.Tick",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "You and ",
+      "Translated": "你和",
+      "Context": "SettingsWindow.DrawFound",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " are paired.",
+      "Translated": "已配对。",
+      "Context": "SettingsWindow.DrawFound",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pairing did not work",
+      "Translated": "配对失败",
+      "Context": "PairPrompts.Tick",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pair request",
+      "Translated": "配对请求",
+      "Context": "PairPrompts.Show",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Auto-pair",
+      "Translated": "自动配对",
+      "Context": "PairPrompts.Show",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Could not pair",
+      "Translated": "无法配对",
+      "Context": "PairPrompts.Accept",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pair request sent",
+      "Translated": "已发送配对请求",
+      "Context": "PairPrompts.Ask",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Asked ",
+      "Translated": "问",
+      "Context": "SettingsWindow.DrawPairWithSomeone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Could not ask",
+      "Translated": "无法询问",
+      "Context": "PairPrompts.Ask",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Intimate",
+      "Translated": "亲密的",
+      "Context": "PartsEditor.DrawIntimateCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Every setting",
+      "Translated": "每个设置",
+      "Context": "PartsEditor.DrawEverySetting",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Parts this body can't use stay idle. No need to remove them.",
+      "Translated": "该身体无法使用的部件保持闲置。无需删除它们。",
+      "Context": "PartsEditor.DrawEverySetting",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "plug",
+      "Translated": "插头",
+      "Context": "PartsEditor.KindWord",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "hand",
+      "Translated": "手",
+      "Context": "PartsEditor.KindWord",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Chain bones from base to tip, separated by commas.",
+      "Translated": "从底部到尖端链状骨骼，用逗号分隔。",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Found on this body: ",
+      "Translated": "在这具尸体上发现：",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " bones.",
+      "Translated": "骨头。",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "This body lacks the first bone, so the plug stays idle.",
+      "Translated": "该主体缺少第一根骨头，因此插头保持闲置状态。",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Reacts from",
+      "Translated": "反应来自",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "%.2f x its length",
+      "Translated": "%.2f x 其长度",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "How close a socket must be before the plug reacts, in chain lengths from its base.",
+      "Translated": "插头反应之前插座必须有多近，以距底座的链长表示。",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Widest angle",
+      "Translated": "最广角",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "How far to the side of where the chain points a socket may be.",
+      "Translated": "链指向插座的一侧可能有多远。",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Softness",
+      "Translated": "柔软度",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "0 follows exactly. Higher trails behind, which reads as weight.",
+      "Translated": "0 完全遵循。后面有更高的轨迹，读作重量。",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Bend per joint",
+      "Translated": "每个关节的弯曲",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The most each joint may bend. Lower keeps the chain from folding sharply.",
+      "Translated": "每个关节可能弯曲的最大程度。较低的高度可以防止链条急剧折叠。",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Cling on the way out",
+      "Translated": "坚持走好出路",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "How far the chain stretches before it lets go. 1: never.",
+      "Translated": "链条在松开之前会伸展多远。 1：从来没有。",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Tip length",
+      "Translated": "尖端长度",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "%.2f x last segment",
+      "Translated": "%.2f x 最后一段",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "How far the tip reaches past the last bone. Raise it if the tip pokes through, lower it if it stops short.",
+      "Translated": "尖端到达最后一根骨头的距离。如果尖端刺入，则将其升起；如果刺得太短，则将其降低。",
+      "Context": "PartsEditor.DrawPlug",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Found on this body.",
+      "Translated": "在这具尸体上发现的。",
+      "Context": "PartsEditor.DrawSocket",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "This body lacks that bone, so the socket stays idle.",
+      "Translated": "这个身体缺少那根骨头，所以插座保持闲置状态。",
+      "Context": "PartsEditor.DrawSocket",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Kind",
+      "Translated": "种类",
+      "Context": "PartsEditor.DrawSocket",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "passes through",
+      "Translated": "经过",
+      "Context": "PartsEditor.DrawSocket",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "has a depth",
+      "Translated": "有深度",
+      "Context": "PartsEditor.DrawSocket",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Has a depth: bones react more the deeper it goes. Passes through: they react fully while anything is in it.",
+      "Translated": "有深度：深度越深，骨骼反应越强烈。通过：当其中有任何东西时，它们会充分反应。",
+      "Context": "PartsEditor.DrawSocket",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Way in",
+      "Translated": "进来的方式",
+      "Context": "PartsEditor.DrawSocket",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Which way is into the socket. Automatic works for most. The bone axes are for sockets that need an exact direction.",
+      "Translated": "哪条路插入插座。自动适用于大多数情况。骨轴用于需要精确方向的插槽。",
+      "Context": "PartsEditor.DrawSocket",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Fully in at",
+      "Translated": "完全投入于",
+      "Context": "PartsEditor.DrawSocket",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "%.2f of the plug",
+      "Translated": "插头的%.2f",
+      "Context": "PartsEditor.DrawSocket",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "How much of the plug must be in for the bones to react fully.",
+      "Translated": "必须插入多少塞子才能使骨骼充分反应。",
+      "Context": "PartsEditor.DrawSocket",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Moves the point plugs aim for, in metres along the bone's X, Y and Z. It shows on the body while the mouse is here.",
+      "Translated": "沿着骨骼的 X、Y 和 Z 方向移动点塞的目标（以米为单位）。当鼠标位于此处时，它会显示在主体上。",
+      "Context": "PartsEditor.DrawSocket",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Holding hands is off.",
+      "Translated": "牵手就断了。",
+      "Context": "PartsEditor.DrawHand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The hand bone sits at the wrist.",
+      "Translated": "手骨位于手腕处。",
+      "Context": "PartsEditor.DrawHand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A bone further in, like the middle finger's first. Hands meet halfway between it and the wrist. Empty: at the wrist.",
+      "Translated": "更深处的一根骨头，就像中指的第一根骨头。双手在它和手腕之间相遇。空：在手腕处。",
+      "Context": "PartsEditor.DrawHand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "This body lacks that upper arm bone, so the hand stays idle.",
+      "Translated": "这个身体缺少上臂骨，所以手闲着。",
+      "Context": "PartsEditor.DrawHand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Takes hold within",
+      "Translated": "牢牢掌握在里面",
+      "Context": "PartsEditor.DrawHand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "How close two hands must come to take hold.",
+      "Translated": "两只手必须靠得有多近才能握住。",
+      "Context": "PartsEditor.DrawHand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Fingers close",
+      "Translated": "手指靠近",
+      "Context": "PartsEditor.DrawHand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "How far the fingers close. 0 leaves them as animated.",
+      "Translated": "手指靠近多远。 0 使它们保持动画状态。",
+      "Context": "PartsEditor.DrawHand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Palms touch while holding. Both hands need this on.",
+      "Translated": "握持时手掌相触。双手都需要这个。",
+      "Context": "PartsEditor.DrawHand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Moves where this hand meets the other, in metres along the hand bone's X, Y and Z. It shows on the body while the mouse is here.",
+      "Translated": "沿着手骨的 X、Y 和 Z 移动这只手与另一只手相遇的位置（以米为单位）。当鼠标位于此处时，它会显示在身体上。",
+      "Context": "PartsEditor.DrawHand",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Hitbox shift (m)",
+      "Translated": "碰撞箱位移 (m)",
+      "Context": "PartsEditor.SpotField",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pick...",
+      "Translated": "挑选...",
+      "Context": "PartsEditor.BoneField",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Remove this bone from the reaction.",
+      "Translated": "从反应中取出这根骨头。",
+      "Context": "PartsEditor.DrawReactions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Size",
+      "Translated": "尺寸",
+      "Context": "PartsEditor.DrawReactions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The bone's size at full effect, along its X, Y and Z. 1: unchanged.",
+      "Translated": "骨骼沿 X、Y 和 Z 的大小处于完全效果状态。1：不变。",
+      "Context": "PartsEditor.DrawReactions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Shift (m)",
+      "Translated": "位移（米）",
+      "Context": "PartsEditor.DrawReactions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "How far the bone moves at full effect, in metres along its X, Y and Z.",
+      "Translated": "骨骼在完全有效的情况下沿 X、Y 和 Z 移动的距离（以米为单位）。",
+      "Context": "PartsEditor.DrawReactions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Depth range",
+      "Translated": "深度范围",
+      "Context": "PartsEditor.DrawReactions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "from %.2f",
+      "Translated": "来自 %.2f",
+      "Context": "PartsEditor.DrawReactions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Where along the depth this bone reacts: 0 is the entrance, 1 fully in. Ranges that follow each other make an effect that travels inward.",
+      "Translated": "该骨骼沿深度的反应位置：0 为入口，1 为完全进入。彼此跟随的范围会产生向内传播的效果。",
+      "Context": "PartsEditor.DrawReactions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Shape",
+      "Translated": "形状",
+      "Context": "PartsEditor.DrawReactions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "comes and goes",
+      "Translated": "来来去去",
+      "Context": "PartsEditor.DrawReactions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "grows and stays",
+      "Translated": "成长并停留",
+      "Context": "PartsEditor.DrawReactions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Grows and stays: builds up and remains. Comes and goes: peaks mid-range, for a bulge that moves along.",
+      "Translated": "生长并保持：建立并保持。来来去去：中间的峰值，随着凸起的移动。",
+      "Context": "PartsEditor.DrawReactions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A thicker plug (scaled with Customize+, say) opens the socket further.",
+      "Translated": "较厚的插头（例如通过自定义+缩放）会进一步打开插座。",
+      "Context": "PartsEditor.DrawReactions",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Changes only what you see, not what ",
+      "Translated": "只改变你所看到的，而不改变什么",
+      "Context": "PartsEditor.Draw",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " sees.",
+      "Translated": "看到了。",
+      "Context": "PartsEditor.Draw",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " is your companion: its parts and where it may be touched.",
+      "Translated": "是您的伴侣：它的各个部分以及可能接触到的地方。",
+      "Context": "PartsEditor.Draw",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Everything",
+      "Translated": "一切",
+      "Context": "SettingsWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "'s parts",
+      "Translated": "的零件",
+      "Context": "PartsEditor.DrawPartsCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "My parts",
+      "Translated": "我的零件",
+      "Context": "SettingsWindow.DrawKeys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Abcdef...",
+      "Translated": "ABCD...",
+      "Context": "PartsEditor.DrawPartsCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Every ready-made part. Parts this body can't use stay idle.",
+      "Translated": "每个现成的零件。该身体无法使用的部件保持闲置。",
+      "Context": "PartsEditor.DrawPartsCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Just the two hands, for holding hands.",
+      "Translated": "就两只手，用来牵手的。",
+      "Context": "PartsEditor.DrawPartsCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Every part off. This character then links with nothing.",
+      "Translated": "每个部分都关闭。然后这个角色就没有任何联系。",
+      "Context": "PartsEditor.DrawPartsCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Not here right now, so its body can't be checked.",
+      "Translated": "现在不在这里，所以无法检查它的身体。",
+      "Context": "PartsEditor.DrawPartsCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Your own parts",
+      "Translated": "你自己的零件",
+      "Context": "PartsEditor.DrawOwnParts",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Adjust",
+      "Translated": "调整",
+      "Context": "PartsEditor.DrawRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Close",
+      "Translated": "关闭",
+      "Context": "PartsEditor.DrawRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "%.1f x its length",
+      "Translated": "%.1f x 其长度",
+      "Context": "PartsEditor.DrawAdjustPanel",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "How close a socket must be before the plug reacts.",
+      "Translated": "插头反应之前插座必须有多近。",
+      "Context": "PartsEditor.DrawAdjustPanel",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Widens",
+      "Translated": "加宽",
+      "Context": "PartsEditor.DrawAdjustPanel",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "%.0f %% wider",
+      "Translated": "%.0f %% 更宽",
+      "Context": "PartsEditor.DrawAdjustPanel",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "How much wider the socket gets with the plug fully in.",
+      "Translated": "插头完全插入后插座会变宽多少。",
+      "Context": "PartsEditor.DrawAdjustPanel",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "How much of the plug must be in for the socket to open fully.",
+      "Translated": "插头必须插入多少才能使插座完全打开。",
+      "Context": "PartsEditor.DrawAdjustPanel",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Moves the point plugs aim for, if the opening sits beside the bone.",
+      "Translated": "如果开口位于骨骼旁边，则移动点塞的目标。",
+      "Context": "PartsEditor.DrawAdjustPanel",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "the bone's own three directions",
+      "Translated": "骨骼自身的三个方向",
+      "Context": "PartsEditor.DrawAdjustPanel",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Hitbox position",
+      "Translated": "碰撞箱位置",
+      "Context": "PartsEditor.DrawAdjustPanel",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Moves where this hand meets the other, if they meet too high, too low or beside each other.",
+      "Translated": "如果两只手接触太高、太低或彼此相邻，则移动这只手与另一只手接触的位置。",
+      "Context": "PartsEditor.DrawAdjustPanel",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " The pink ring shows where; red, green and blue are X, Y and Z, ",
+      "Translated": "粉色环表示位置；红、绿、蓝分别是X、Y、Z，",
+      "Context": "PartsEditor.DrawSpotSliders",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ". Ctrl-click a slider to type a number.",
+      "Translated": "。按住 Ctrl 键单击滑块以键入数字。",
+      "Context": "PartsEditor.DrawSpotSliders",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "All three back to 0.",
+      "Translated": "三者均归0。",
+      "Context": "PartsEditor.DrawSpotSliders",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Switch Entwine on to see it on the body.",
+      "Translated": "打开 Entwine 以查看它在身体上的情况。",
+      "Context": "PartsEditor.DrawSpotSliders",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Add the character to the scene to see it on the body.",
+      "Translated": "将角色添加到场景中以在身体上看到它。",
+      "Context": "PartsEditor.DrawSpotSliders",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Shows the skeleton. Click a bone instead of typing its name.",
+      "Translated": "显示骨架。单击骨骼而不是输入其名称。",
+      "Context": "PartsEditor.PickButton",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The character must be in the scene and on screen.",
+      "Translated": "角色必须出现在场景和屏幕上。",
+      "Context": "PartsEditor.PickButton",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Something else? Add it by clicking on the body",
+      "Translated": "还有别的事吗？单击正文添加它",
+      "Context": "PartsEditor.DrawAddCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Click the bone where things go in, like a mouth or a hand.",
+      "Translated": "单击物体进入的骨骼，例如嘴或手。",
+      "Context": "PartsEditor.DrawAddCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Click the first bone of a chain, like a tail. Shift-click to end it early.",
+      "Translated": "单击链的第一根骨头，如尾巴。按住 Shift 键并单击可提前结束它。",
+      "Context": "PartsEditor.DrawAddCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Click a hand. The two bones above it become its arm.",
+      "Translated": "单击一只手。它上面的两块骨头变成了它的手臂。",
+      "Context": "PartsEditor.DrawAddCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Copies this setup as one line of text. A friend can paste it to see the same.",
+      "Translated": "将此设置复制为一行文本。有朋友可以贴一下看看。",
+      "Context": "PartsEditor.DrawFooter",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Replaces this setup with the code on the clipboard. Values are kept in safe limits.",
+      "Translated": "使用剪贴板上的代码替换此设置。值保持在安全范围内。",
+      "Context": "PartsEditor.DrawFooter",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Back to the parts every new character starts with.",
+      "Translated": "回到每个新角色开始的部分。",
+      "Context": "PartsEditor.DrawFooter",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Every setting of every part, bone names too. Rarely needed.",
+      "Translated": "每个部位的每个设置，骨骼名称也是如此。很少需要。",
+      "Context": "PartsEditor.DrawFooter",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "What this body does by itself while something is in it. Seen the same by pairs who have adult content on.",
+      "Translated": "当有东西在其中时，这个身体会自行做什么。观看成人内容的情侣也会看到同样的情况。",
+      "Context": "PartsEditor.DrawIntimateCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Intimate mode, and what this body does by itself while something is in it. Seen the same by pairs who have adult content on.",
+      "Translated": "亲密模式，以及这个身体在有东西在里面时自己所做的事情。观看成人内容的情侣也会看到同样的情况。",
+      "Context": "PartsEditor.DrawIntimateCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Plug",
+      "Translated": "插头",
+      "Context": "PartsEditor.DrawIntimateCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Opening",
+      "Translated": "开幕",
+      "Context": "PartsEditor.DrawIntimateCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Switch on a socket under My character first.",
+      "Translated": "首先打开我的角色下的插座。",
+      "Context": "PartsEditor.DrawIntimateCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Its look and what your partner gets: Settings, Intimate.",
+      "Translated": "它的外观和您的伴侣所获得的：设置、亲密。",
+      "Context": "PartsEditor.DrawModeRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Sync puts ",
+      "Translated": "同步看跌期权",
+      "Context": "PartsEditor.DrawInStepRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "'s animation in step with yours. Yours never jumps. Line up draws them on your spot, facing your way. Nobody really moves.",
+      "Translated": "的动画与您的动画同步。你的永远不会跳。排队将他们吸引到您的位置，面朝您的方向。没有人真正动起来。",
+      "Context": "PartsEditor.DrawInStepRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Sync puts their animation in step with yours. Yours never jumps. Line up draws them on your spot, facing your way. Nobody really moves.\nFor the one you're with, else the nearest within 3 m. Also /entwine sync and /entwine lineup.",
+      "Translated": "同步使他们的动画与您的动画同步。你的永远不会跳。排队将他们吸引到您的位置，面朝您的方向。没有人真正动起来。\n对于与您在一起的人，或者距离最近的 3 m 以内的人。还有 /entwine 同步和 /entwine 阵容。",
+      "Context": "PartsEditor.DrawInStepRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "In step",
+      "Translated": "步调一致",
+      "Context": "PartsEditor.DrawInStepRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ", your companion",
+      "Translated": "，你的同伴",
+      "Context": "PartsEditor.DrawInStepRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine is off.",
+      "Translated": "缠绕已关闭。",
+      "Context": "PartsEditor.DrawInStepRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "What ",
+      "Translated": "什么",
+      "Context": "PartsEditor.DrawTouchCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "'s hands do",
+      "Translated": "的手做",
+      "Context": "PartsEditor.DrawTouchCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "What my hands do",
+      "Translated": "我的手做什么",
+      "Context": "PartsEditor.DrawTouchCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand does one thing at a time. The highest row that wants it gets it, and keeps it until done. Petting and holding take it at once.",
+      "Translated": "一只手一次只做一件事。想要它的最高行得到它，并保留它直到完成。抚摸和抱住它立刻就可以了。",
+      "Context": "PartsEditor.DrawTouchCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Where other hands may rest, pet and hold ",
+      "Translated": "在其他手可以休息的地方，抚摸和握住",
+      "Context": "PartsEditor.DrawTouchCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ". A place lights up while a hand is on it.",
+      "Translated": "。当手放在某个地方时，它就会亮起来。",
+      "Context": "PartsEditor.DrawTouchCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Where other hands may rest, pet and hold you: theirs reach out to these places by themselves when close. A place lights up while a hand is on it.",
+      "Translated": "其他人的手可以休息、抚摸和拥抱你：当你靠近时，他们的手会自己伸向这些地方。当手放在某个地方时，它就会亮起来。",
+      "Context": "PartsEditor.DrawTouchCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Move a place, if hands rest too high, too low or inside the body.",
+      "Translated": "如果双手放置得太高、太低或位于身体内部，请移动一个位置。",
+      "Context": "PartsEditor.DrawTouchCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Shoulders, upper arms, waist, back and head. Places for adults stay as they are.",
+      "Translated": "肩膀、上臂、腰部、背部和头部。成人的地方保持原样。",
+      "Context": "PartsEditor.DrawTouchCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "No place at all: no other hand rests on, pets or holds this body. Places for adults too.",
+      "Translated": "No place at all: no other hand rests on, pets or holds this body.也是成人的地方。",
+      "Context": "PartsEditor.DrawTouchCard",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "All set with ",
+      "Translated": "全部设置为",
+      "Context": "PartsEditor.DrawReachCheck",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ": your free hands reach out when you stand close.",
+      "Translated": "：当您站得很近时，您空闲的手会伸出。",
+      "Context": "PartsEditor.DrawReachCheck",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Why your hands don't reach out to ",
+      "Translated": "为什么你的手伸不出去",
+      "Context": "PartsEditor.DrawReachCheck",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " is not here",
+      "Translated": "不在这里",
+      "Context": "LinkEngine.ApplyTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " allows no places yet",
+      "Translated": "还没有允许的地方",
+      "Context": "PartsEditor.WithoutPlacesLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " allow no places yet",
+      "Translated": "尚未允许任何位置",
+      "Context": "PartsEditor.WithoutPlacesLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "No places yet: ",
+      "Translated": "还没有地方：",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " more allow no places yet",
+      "Translated": "还没有更多允许的地方",
+      "Context": "PartsEditor.WithoutPlacesLine",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Hold ",
+      "Translated": "抓住",
+      "Context": "PartsEditor.DrawActRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " and click someone to pet, where they allow it. Keep the mouse button down to hold, and drag to move your hand.\n",
+      "Translated": "然后在他们允许的情况下点击某人来抚摸。按住鼠标按钮并拖动以移动您的手。",
+      "Context": "PartsEditor.DrawActRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Left button: left hand. Right button: right hand. ",
+      "Translated": "左键：左手。右键：右手。",
+      "Context": "PartsEditor.DrawActRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ": both hands. Keys: Settings, Keys.",
+      "Translated": ": 双手。按键：设置、按键。",
+      "Context": "PartsEditor.DrawActRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Keep on: use the mouse on others without holding a key, until you press it again. It stays on with this window shut.\nAlso /entwine touch, a key (Settings, Keys), or shift-click Entwine in the server info bar.",
+      "Translated": "继续：在不按住某个键的情况下对其他人使用鼠标，直到再次按下为止。关闭此窗口后，它会保持打开状态。\n还可以触摸 /entwine、一个键（设置、键）或按住 Shift 键并单击服务器信息栏中的 Entwine。",
+      "Context": "PartsEditor.DrawActRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Keep on: press again to give the mouse back to the game.",
+      "Translated": "继续：再按一次即可将鼠标返回游戏。",
+      "Context": "PartsEditor.DrawActRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Your pairs don't see this: your mailbox is too old for it. It still works on your screen.",
+      "Translated": "你们的同伴看不到这一点：您的邮箱太旧了。它仍然可以在您的屏幕上运行。",
+      "Context": "PartsEditor.DrawActRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "\n\nSaved for when you switch this on.",
+      "Translated": "当您打开此功能时保存。",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "\n\nNot there now: ",
+      "Translated": "现在不存在：",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "They go",
+      "Translated": "他们去",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "It goes",
+      "Translated": "它去",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " back when it can.",
+      "Translated": "可以的时候回来。",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ". It goes back when it can.",
+      "Translated": "。它会尽可能地返回。",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "waiting: ",
+      "Translated": "等待：",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Placed hand",
+      "Translated": "放置的手",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand ",
+      "Translated": "一只手",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "'s player dragged onto someone. Off: not used.",
+      "Translated": "的玩家被拖到某人身上。关闭：未使用。",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand you dragged onto someone. It stays while you are close, also in a hug, until you lift it. Your pairs see it too. Off: kept, but not used.",
+      "Translated": "你拖到某人身上的手。当您靠近或拥抱时，它会一直停留，直到您抬起它。你们的配对也看到了这一点。关闭：保留，但不使用。",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Place: shows your hands as pink handles. Drag one onto a blue ring on someone.",
+      "Translated": "地点：将您的手显示为粉红色手柄。将其中一个拖动到某人的蓝色环上。",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Place: press again to stop placing hands.",
+      "Translated": "放置：再次按下可停止放置手。",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The penis has no ring: hands aren't placed there. Pet or hold it with the mouse instead (Pet and hold, above).",
+      "Translated": "阴茎没有环：手不能放在那里。而是用鼠标抚摸或按住它（抚摸并按住，上面）。",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ".\n\nHands only go where the other person allows. They pick places on their Touch card, under \"Where others may touch me\".",
+      "Translated": "。\n\n手只能伸到对方允许的地方。他们在触摸卡上的“其他人可以触摸我的地方”下选择位置。",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Hands only go where the other person allows. They pick places on their Touch card, under \"Where others may touch me\".",
+      "Translated": "手只能伸到对方允许的地方。他们在触摸卡上的“其他人可以触摸我的地方”下选择位置。",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Not there now: ",
+      "Translated": "现在不存在：",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Lift this hand. Dragging it into empty space does the same.",
+      "Translated": "举起这只手。将其拖到空白处也能起到同样的作用。",
+      "Context": "PartsEditor.DrawPlacedRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Both need this on. Stand close, face to face, for a moment to hug. Step back to end it.",
+      "Translated": "两者都需要这个。站得很近，面对面，拥抱一会儿。退一步结束它。",
+      "Context": "PartsEditor.DrawHugRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " cm",
+      "Translated": "厘米",
+      "Context": "LinkEngine.ApplyTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Holding hands",
+      "Translated": "牵手",
+      "Context": "PartsEditor.DrawHoldingRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Hands that come close take hold. Off: ",
+      "Translated": "靠近的手握住了。离开：",
+      "Context": "PartsEditor.DrawHoldingRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "'s hands hold nobody's.",
+      "Translated": "的手没有握住任何人的手。",
+      "Context": "PartsEditor.DrawHoldingRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Hands that come close take hold, and let go when they drift apart. Off: no holding hands.",
+      "Translated": "靠近的双手紧握，分开的双手放开。关：不牵手。",
+      "Context": "PartsEditor.DrawHoldingRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Reaching out",
+      "Translated": "伸出援手",
+      "Context": "PartsEditor.DrawReachRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "'s free hands rest on places others allow, when close.",
+      "Translated": "当靠近时，空闲的手可以放在其他人允许的地方。",
+      "Context": "PartsEditor.DrawReachRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A free hand rests on a place the other allows when you stand close, by itself. It lets go when you move apart.\nThey pick their places under Where others may touch me; you pick yours in the card below.",
+      "Translated": "当你站得很近时，一只空着的手可以放在另一只手允许的地方。当你们分开时它就会放手。\n他们在其他人可以触摸我的地方选择自己的位置；您可以在下面的卡片中选择您的。",
+      "Context": "PartsEditor.DrawReachRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Place",
+      "Translated": "地方",
+      "Context": "PartsEditor.DrawPlaceAdjust",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Moving one side moves the other, mirrored.",
+      "Translated": "移动一侧也会移动另一侧，形成镜像。",
+      "Context": "PartsEditor.DrawPlaceAdjust",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Moves where a hand rests on this place.",
+      "Translated": "移动手放在该位置的位置。",
+      "Context": "PartsEditor.DrawPlaceAdjust",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "the character's own left, up and front",
+      "Translated": "角色自己的左侧、上方和前方",
+      "Context": "PartsEditor.DrawPlaceAdjust",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Where a hand rests",
+      "Translated": "手休息的地方",
+      "Context": "PartsEditor.DrawPlaceAdjust",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " This body lacks the bones for it.",
+      "Translated": "这个身体缺乏骨骼。",
+      "Context": "PartsEditor.DrawSpotChips",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "By height",
+      "Translated": "按身高",
+      "Context": "PartsEditor..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Over the shoulders",
+      "Translated": "越过肩膀",
+      "Context": "PartsEditor..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Round the waist",
+      "Translated": "绕腰",
+      "Context": "PartsEditor..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Off: Entwine changes nothing.",
+      "Translated": "关闭：缠绕不会改变任何内容。",
+      "Context": "SettingsWindow.DrawSidebar",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Guide",
+      "Translated": "指导",
+      "Context": "SettingsWindow.DrawGeneral",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pairing, touch and hugs, in eight steps",
+      "Translated": "配对、触摸和拥抱，只需八个步骤",
+      "Context": "SettingsWindow.DrawGeneral",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Who joins in",
+      "Translated": "谁加入",
+      "Context": "SettingsWindow.DrawGeneral",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Quick access",
+      "Translated": "快速访问",
+      "Context": "SettingsWindow.DrawGeneral",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "vnavmesh is not installed.",
+      "Translated": "vnavmesh 未安装。",
+      "Context": "SettingsWindow.DrawGeneral",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "How many of your pairs' companions show at once.",
+      "Translated": "有多少对同伴同时显示。",
+      "Context": "SettingsWindow.DrawPairsCompanionsRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "No sync plugin has asked for it yet.",
+      "Translated": "还没有同步插件要求它。",
+      "Context": "SettingsWindow.DrawSharing",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Picked up ",
+      "Translated": "已接",
+      "Context": "SettingsWindow.DrawSharing",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "the default parts",
+      "Translated": "默认零件",
+      "Context": "SettingsWindow.DrawSharing",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Sent, but not used",
+      "Translated": "已发送，但未使用",
+      "Context": "SettingsWindow.DrawSharing",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "No pair nearby sends a setup.",
+      "Translated": "附近没有配对发送建立信号。",
+      "Context": "SettingsWindow.DrawSharing",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "what",
+      "Translated": "什么",
+      "Context": "ToolsPanel.DrawMeasure",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Only the parts you switched on.",
+      "Translated": "仅您打开的部分。",
+      "Context": "SettingsWindow.DrawSharing",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nothing about what your character does.",
+      "Translated": "与你的角色所做的事情无关。",
+      "Context": "SettingsWindow.DrawSharing",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine connects to nothing unless pairing is on. Through a sync plugin, that plugin passes it on.",
+      "Translated": "除非启用配对，否则 Entwine 不会连接任何东西。通过同步插件，该插件将其传递。",
+      "Context": "SettingsWindow.DrawSharing",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A pair's setup is only used for their character, and never saved.",
+      "Translated": "一对的设置仅用于他们的角色，并且不会保存。",
+      "Context": "SettingsWindow.DrawSharing",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Setting up by hand is on",
+      "Translated": "手动设置已开启",
+      "Context": "SettingsWindow.DrawOthers",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Characters that send no setup use one you make here, saved on this computer. Only you see it.",
+      "Translated": "不发送设置的角色使用您在此处制作并保存在这台计算机上的角色。只有你看到它。",
+      "Context": "SettingsWindow.DrawOthers",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Add a character on the Scene tab first.",
+      "Translated": "首先在“场景”选项卡上添加一个角色。",
+      "Context": "SettingsWindow.DrawOthers",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Character",
+      "Translated": "特点",
+      "Context": "SettingsWindow.DrawOthers",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Not in the scene. Add it on the Scene tab.",
+      "Translated": "不在现场。将其添加到“场景”选项卡上。",
+      "Context": "SettingsWindow.DrawOthers",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " sends their own setup, but using pairs' setups is off (Sharing page). You see this instead.",
+      "Translated": "发送他们自己的设置，但使用配对的设置已关闭（共享页面）。你会看到这个。",
+      "Context": "SettingsWindow.DrawOthers",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " sends their own setup, but you set it aside. You see this instead.",
+      "Translated": "发送他们自己的设置，但你将其放在一边。你会看到这个。",
+      "Context": "SettingsWindow.DrawOthers",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Only on your screen. For testing: what they sent is what they chose.",
+      "Translated": "仅在您的屏幕上。用于测试：他们发送的就是他们选择的。",
+      "Context": "SettingsWindow.DrawOthers",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "What each version brought.",
+      "Translated": "每个版本带来了什么。",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Characters that touch: hands that hold, hugs, parts that fit. It all runs on your computer.",
+      "Translated": "接触的角色：握住的手、拥抱、合适的部件。这一切都在您的计算机上运行。",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Other plugins",
+      "Translated": "其他插件",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine needs none of these. Each adds something.",
+      "Translated": "Entwine 不需要这些。每一个都增加了一些东西。",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Toys. An app on your computer, not a plugin.",
+      "Translated": "玩具。您计算机上的应用程序，而不是插件。",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "not started",
+      "Translated": "未开始",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "In chat",
+      "Translated": "聊天中",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "opens or closes the main window",
+      "Translated": "打开或关闭主窗口",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "opens this window",
+      "Translated": "打开这个窗口",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "starts the guide",
+      "Translated": "开始指南",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "shows what's new",
+      "Translated": "显示新内容",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "opens the companion emote wheel",
+      "Translated": "打开同伴表情轮",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "pet and hold without a key, or stop",
+      "Translated": "无需钥匙即可抚摸并握住，或停止",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "nothing of Entwine on screen, or back",
+      "Translated": "屏幕上或背面没有任何缠绕的东西",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "switches one of your parts on or off",
+      "Translated": "打开或关闭其中一个部件",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "puts their animation in step with yours",
+      "Translated": "让他们的动画与你的同步",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "draws them on your spot, or lets go",
+      "Translated": "将它们画在你的位置上，或者放开",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "clears the nudges",
+      "Translated": "清除轻推",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "For the one you're with, else the nearest within 3 m.",
+      "Translated": "对于与您在一起的人，或者距离最近的 3 m 以内的人。",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " Add a name for someone else.",
+      "Translated": "为其他人添加一个名字。",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "brings the intimate menu back",
+      "Translated": "带来贴心的菜单",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "leaves intimate mode",
+      "Translated": "离开亲密模式",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "as the button; also faster, slower, again",
+      "Translated": "作为按钮；也更快，更慢，再次",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "switches Entwine on",
+      "Translated": "打开缠绕开关",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "switches it off at once",
+      "Translated": "立即将其关闭",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "on or off, for a macro",
+      "Translated": "打开或关闭，对于宏",
+      "Context": "SettingsWindow.DrawAbout",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Intimate mode is off. Switch it on in the Touch tab.",
+      "Translated": "亲密模式已关闭。在“触摸”选项卡中将其打开。",
+      "Context": "SettingsWindow.DrawIntimate",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The climax",
+      "Translated": "高潮",
+      "Context": "SettingsWindow.DrawIntimate",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "never",
+      "Translated": "绝不",
+      "Context": "SettingsWindow.DrawIntimate",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The menu",
+      "Translated": "菜单",
+      "Context": "SettingsWindow.DrawIntimate",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "shows or hides it",
+      "Translated": "显示或隐藏它",
+      "Context": "SettingsWindow.DrawIntimate",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "brings it back",
+      "Translated": "把它带回来",
+      "Context": "SettingsWindow.DrawIntimate",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A key that shows or hides the menu. On the Keys page.",
+      "Translated": "显示或隐藏菜单的键。在“按键”页面上。",
+      "Context": "SettingsWindow.DrawIntimate",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pet and hold (off: switch it on in the Touch tab)",
+      "Translated": "抚摸并按住（关闭：在“触摸”选项卡中将其打开）",
+      "Context": "SettingsWindow.DrawKeys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Click a button, then press the key, with Ctrl, Alt or Shift if you like. Esc or a click stops. The game gets the key too.",
+      "Translated": "单击一个按钮，然后按下某个键，如果您愿意，可以使用 Ctrl、Alt 或 Shift。 Esc 或单击停止。游戏也获得了钥匙。",
+      "Context": "SettingsWindow.DrawKeys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " (off: switch it on in the Touch tab)",
+      "Translated": "（关闭：在“触摸”选项卡中将其打开）",
+      "Context": "SettingsWindow.DrawKeys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Always the same",
+      "Translated": "总是一样的",
+      "Context": "SettingsWindow.DrawKeys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Esc, right-click",
+      "Translated": "退出，右键单击",
+      "Context": "SettingsWindow.DrawKeys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "closes the emote wheel",
+      "Translated": "关闭表情轮",
+      "Context": "SettingsWindow.DrawKeys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Ctrl-click",
+      "Translated": "按住 Ctrl 键并单击",
+      "Context": "SettingsWindow.DrawKeys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "types a number into a slider",
+      "Translated": "在滑块中输入一个数字",
+      "Context": "SettingsWindow.DrawKeys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Shift-click",
+      "Translated": "按住 Shift 键并单击",
+      "Context": "SettingsWindow.DrawKeys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "ends a plug's chain early when picking bones",
+      "Translated": "拾取骨头时提前结束插头的链条",
+      "Context": "SettingsWindow.DrawKeys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Click, then press the key you want.",
+      "Translated": "单击，然后按所需的键。",
+      "Context": "SettingsWindow.KeyRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Press the key now. Esc or a click stops.",
+      "Translated": "现在按 键。 Esc 或单击停止。",
+      "Context": "SettingsWindow.KeyRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " has the same key: it does both.",
+      "Translated": "有相同的密钥：两者都可以。",
+      "Context": "SettingsWindow.KeyRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The mailbox address must start with https://.",
+      "Translated": "邮箱地址必须以 https:// 开头。",
+      "Context": "SettingsWindow.DrawPairs",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Looking for the mailbox.",
+      "Translated": "正在寻找邮箱。",
+      "Context": "SettingsWindow.DrawPairs",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Log in with a character to pair.",
+      "Translated": "使用要配对的角色登录。",
+      "Context": "SettingsWindow.DrawPairs",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Changes reach your pairs right away.",
+      "Translated": "更改会立即到达您的配对。",
+      "Context": "SettingsWindow.DrawPairs",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Can't reach the mailbox. Entwine keeps trying.",
+      "Translated": "无法到达邮箱。恩图恩一直在努力。",
+      "Context": "SettingsWindow.DrawPairs",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine users with pairing on right now, you included. Counted without names.",
+      "Translated": "现在就通过配对来吸引用户，包括您在内。没有名字就数了。",
+      "Context": "SettingsWindow.DrawOnline",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Ways to pair",
+      "Translated": "配对方式",
+      "Context": "SettingsWindow.DrawRequests",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "No sync plugin found: auto-pair needs Lightless, Snowcloak or PlayerSync.",
+      "Translated": "未找到同步插件：自动配对需要 Lightless、Snowcloak 或 PlayerSync。",
+      "Context": "SettingsWindow.DrawAutoPairSwitch",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Through ",
+      "Translated": "通过",
+      "Context": "SettingsWindow.DrawAutoPairSwitch",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " near you.",
+      "Translated": "在你附近。",
+      "Context": "SettingsWindow.DrawAutoPairSwitch",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nearby with Entwine",
+      "Translated": "附近有 Entwine",
+      "Context": "SettingsWindow.DrawFound",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nobody near you lets themselves be found right now.",
+      "Translated": "现在你附近没有人会让自己被发现。",
+      "Context": "SettingsWindow.DrawFound",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Log in with a character first.",
+      "Translated": "先用角色登录。",
+      "Context": "SettingsWindow.DrawFound",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " has pair requests switched off.",
+      "Translated": "配对请求已关闭。",
+      "Context": "SettingsWindow.DrawFound",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Send ",
+      "Translated": "发送",
+      "Context": "SettingsWindow.DrawFound",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " a pair request.",
+      "Translated": "一对请求。",
+      "Context": "SettingsWindow.DrawFound",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pair with someone",
+      "Translated": "与某人配对",
+      "Context": "SettingsWindow.DrawPairWithSomeone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Right-click someone nearby and choose Send Entwine Pair Request, or target them and press Pair.",
+      "Translated": "右键单击附近的某人并选择“发送缠绕配对请求”，或定位他们并按“配对”。",
+      "Context": "SettingsWindow.DrawPairWithSomeone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pairing with ",
+      "Translated": "配对",
+      "Context": "SettingsWindow.DrawPairWithSomeone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " did not work",
+      "Translated": "没用",
+      "Context": "SettingsWindow.DrawPairWithSomeone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Auto-pairing with ",
+      "Translated": "自动配对",
+      "Context": "SettingsWindow.DrawPairWithSomeone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "You both accepted. One moment.",
+      "Translated": "你们都接受了。一会儿。",
+      "Context": "SettingsWindow.DrawPairWithSomeone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "You accepted. Waiting for ",
+      "Translated": "你接受了。等待",
+      "Context": "SettingsWindow.DrawPairWithSomeone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ", up to three minutes.",
+      "Translated": "，最多三分钟。",
+      "Context": "SettingsWindow.DrawPairWithSomeone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Found each other. One moment.",
+      "Translated": "找到了彼此。一会儿。",
+      "Context": "SettingsWindow.DrawPairWithSomeone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ". Waiting for them to accept, up to three minutes.",
+      "Translated": "。等待他们接受，最多三分钟。",
+      "Context": "SettingsWindow.DrawPairWithSomeone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Your pairs (",
+      "Translated": "你的对（",
+      "Context": "SettingsWindow.DrawPairList",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Your pairs",
+      "Translated": "你的配对",
+      "Context": "SettingsWindow.DrawPairList",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nobody yet. Turn on pairing above first.",
+      "Translated": "还没人。首先打开上面的配对。",
+      "Context": "SettingsWindow.DrawPairList",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nobody yet.",
+      "Translated": "还没人。",
+      "Context": "SettingsWindow.DrawPairList",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pairing is off: nothing goes to or comes from them. They stay on the list.",
+      "Translated": "配对已关闭：没有任何东西进出它们。他们留在名单上。",
+      "Context": "SettingsWindow.DrawPairList",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Paired through your sync plugin.",
+      "Translated": "通过您的同步插件配对。",
+      "Context": "SettingsWindow.DrawAutoPairs",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Paired because your sync plugin syncs you and you both accepted. The switch pauses one. A removed one stays away until you turn auto-pair off and on.",
+      "Translated": "配对是因为您的同步插件同步了您并且您都接受了。开关暂停一。已移除的设备将一直处于远离状态，直到您关闭并打开自动配对。",
+      "Context": "SettingsWindow.DrawAutoPairs",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pairing is switched off.",
+      "Translated": "配对已关闭。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Paired as ",
+      "Translated": "配对为",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ". It counts while you play that character.",
+      "Translated": "。当你扮演这个角色时它很重要。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Log in to carry on with this pair.",
+      "Translated": "登录以继续使用这对产品。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nearby, but using pairs' setups is off (Sharing page).",
+      "Translated": "附近，但使用配对设置已关闭（共享页面）。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nearby. Their parts are in use.",
+      "Translated": "附近。他们的零件正在使用中。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nearby. They share nothing with you.",
+      "Translated": "附近。他们与你没有任何分享。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nearby. Their setup is on its way.",
+      "Translated": "附近。他们的设置正在进行中。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nearby. Using pairs' setups is off (Sharing page).",
+      "Translated": "附近。使用配对设置已关闭（共享页面）。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Not nearby.",
+      "Translated": "不在附近。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Not nearby. Your setup waits for when you meet.",
+      "Translated": "不在附近。你的设置等待你见面的时候。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Their setup just arrived.",
+      "Translated": "他们的设置刚刚到达。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "They were just told you share nothing.",
+      "Translated": "他们只是被告知你什么也不分享。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Your setup just went to them.",
+      "Translated": "你的设置就交给了他们。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Paused: they get nothing from you.",
+      "Translated": "暂停：他们从你那里什么也得不到。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "They get your setup. Off pauses it; you still get theirs.",
+      "Translated": "他们得到你的设置。 Off 暂停它；你仍然得到他们的。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Click again to remove this pair.",
+      "Translated": "再次单击可删除该对。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Click again to remove. It stays away until you turn auto-pair off and on.",
+      "Translated": "再次单击即可删除。它会一直消失，直到您关闭和打开自动配对。",
+      "Context": "SettingsWindow.DrawPairRow",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A small server that holds locked setups until your pair picks them up. Leave the address as it is.",
+      "Translated": "一个小型服务器，可以保存锁定的设置，直到您的搭档拿起它们。保留地址不变。",
+      "Context": "SettingsWindow.DrawMailbox",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Back to Entwine's own mailbox.",
+      "Translated": "回到Entwine自己的邮箱。",
+      "Context": "SettingsWindow.DrawMailbox",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Ask the mailbox whether it is there.",
+      "Translated": "询问邮箱是否有。",
+      "Context": "SettingsWindow.DrawMailbox",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "That address won't work. It must start with https://.",
+      "Translated": "那个地址不行。它必须以 https:// 开头。",
+      "Context": "SettingsWindow.DrawMailbox",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "What the mailbox gets to see",
+      "Translated": "邮箱看到的内容",
+      "Context": "SettingsWindow.DrawMailbox",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Locked boxes it can't open. It is never told a name.",
+      "Translated": "上锁的箱子打不开。从来没有告诉过它名字。",
+      "Context": "SettingsWindow.DrawMailbox",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Your IP address, as any website does, and when you read or write.",
+      "Translated": "您的 IP 地址，就像任何网站一样，以及您读取或写入时的 IP 地址。",
+      "Context": "SettingsWindow.DrawMailbox",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "With pair requests, being found or auto-pair on: lookups for players near you. These come from names, so whoever runs the mailbox and has a list of names could tell who is near you.",
+      "Translated": "通过配对请求、被发现或自动配对：查找您附近的玩家。这些来自姓名，因此无论谁运行邮箱并拥有姓名列表，都可以知道谁在您附近。",
+      "Context": "SettingsWindow.DrawMailbox",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "While pairing is on: a random number about once a minute, to count who is online. Kept a few minutes, in memory.",
+      "Translated": "配对开启时：大约每分钟一次的随机数，用于计算谁在线。留了几分钟，记在心里。",
+      "Context": "SettingsWindow.DrawMailbox",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nothing at all while pairing is off.",
+      "Translated": "配对关闭时什么也没有。",
+      "Context": "SettingsWindow.DrawMailbox",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Looking for Intiface Central.",
+      "Translated": "寻找 Intiface 中心。",
+      "Context": "SettingsWindow.DrawToys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "No toy yet",
+      "Translated": "还没有玩具",
+      "Context": "SettingsWindow.DrawToys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Every toy is still: ",
+      "Translated": "每个玩具依然是：",
+      "Context": "SettingsWindow.DrawToys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Start Intiface Central and press Start Server.",
+      "Translated": "启动 Intiface Central 并按启动服务器。",
+      "Context": "SettingsWindow.DrawToys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Stops every toy and switches the link off. In chat: /entwine toys stop.",
+      "Translated": "停止所有玩具并关闭链接。在聊天中：/entwine 玩具停止。",
+      "Context": "SettingsWindow.DrawToys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Switch your toy on. It shows here once Intiface Central finds it.",
+      "Translated": "打开你的玩具。 It shows here once Intiface Central finds it.",
+      "Context": "SettingsWindow.DrawToys",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Runs it gently for a second, to see which toy it is.",
+      "Translated": "轻轻地运行它一秒钟，看看它是哪个玩具。",
+      "Context": "SettingsWindow.DrawToy",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Where Intiface Central listens. Only change it if you changed its port.",
+      "Translated": "Intiface Central 聆听的地方。仅当您更改了端口时才更改它。",
+      "Context": "SettingsWindow.DrawToyAddress",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Back to ws://127.0.0.1:12345.",
+      "Translated": "返回 ws://127.0.0.1:12345。",
+      "Context": "SettingsWindow.DrawToyAddress",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "That is not an address on this computer. It has to look like ws://127.0.0.1:12345.",
+      "Translated": "那不是这台计算机上的地址。它必须类似于 ws://127.0.0.1:12345。",
+      "Context": "SettingsWindow.DrawToyAddress",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Everyone in my scene",
+      "Translated": "我的场景里的每个人",
+      "Context": "SettingsWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "My pairs and party",
+      "Translated": "我的配对和派对",
+      "Context": "SettingsWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Only my pairs",
+      "Translated": "只有我的双",
+      "Context": "SettingsWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine ",
+      "Translated": "缠绕",
+      "Context": "SettingsWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Being entered",
+      "Translated": "正在进入",
+      "Context": "SettingsWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entering",
+      "Translated": "进入",
+      "Context": "SettingsWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Being touched",
+      "Translated": "被感动",
+      "Context": "SettingsWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Being hugged",
+      "Translated": "被拥抱",
+      "Context": "SettingsWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Being held",
+      "Translated": "被关押",
+      "Context": "SettingsWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Being petted",
+      "Translated": "被宠爱",
+      "Context": "SettingsWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Gently",
+      "Translated": "轻轻地",
+      "Context": "SettingsWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Evenly",
+      "Translated": "均匀地",
+      "Context": "SettingsWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Quickly",
+      "Translated": "迅速地",
+      "Context": "SettingsWindow..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "just now",
+      "Translated": "现在",
+      "Context": "Words.Ago",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " seconds ago",
+      "Translated": "几秒钟前",
+      "Context": "Words.Ago",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " ago",
+      "Translated": "前",
+      "Context": "Words.Ago",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "reaching for ",
+      "Translated": "达到",
+      "Context": "Words.Linked",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "in ",
+      "Translated": "在",
+      "Context": "Words.Linked",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "reacting to ",
+      "Translated": "做出反应",
+      "Context": "Words.ReactingTo",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Myself",
+      "Translated": "我",
+      "Context": "Pick.Menu",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Nearby",
+      "Translated": "附近",
+      "Context": "Pick.Menu",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "nobody with a name is in sight",
+      "Translated": "看不见任何有名字的人",
+      "Context": "Pick.Menu",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "search, e.g. head, hand or kao",
+      "Translated": "搜索，例如头、手或花王",
+      "Context": "BoneCombo.Draw",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "This character is not here right now.",
+      "Translated": "该角色现在不在这里。",
+      "Context": "BoneCombo.Draw",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "no bone matches",
+      "Translated": "没有骨骼匹配",
+      "Context": "BoneCombo.Draw",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Slides one character toward its partner and back, to watch a link without posing. Only bones move.",
+      "Translated": "将一个角色滑向其伙伴并返回，无需摆姿势即可观看链接。只有骨头会动。",
+      "Context": "ToolsPanel.DrawTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "moves",
+      "Translated": "动作",
+      "Context": "ToolsPanel.DrawTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "choose who",
+      "Translated": "选择谁",
+      "Context": "ToolsPanel.DrawTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "choose who moves",
+      "Translated": "选择谁移动",
+      "Context": "ToolsPanel.DrawTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "switch Entwine on first",
+      "Translated": "首先打开 Entwinine",
+      "Context": "ToolsPanel.DrawTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Travel",
+      "Translated": "旅行",
+      "Context": "ToolsPanel.DrawTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "One cycle",
+      "Translated": "一个周期",
+      "Context": "ToolsPanel.DrawTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Bone that is moved",
+      "Translated": "移动的骨头",
+      "Context": "ToolsPanel.DrawTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "n_hara moves the whole body. Any other bone moves only what hangs below it.",
+      "Translated": "n_hara 移动整个身体。任何其他骨骼仅移动悬挂在其下方的骨骼。",
+      "Context": "ToolsPanel.DrawTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Makes the calls a sync plugin makes, with your target standing in for a pair.",
+      "Translated": "进行同步插件的调用，您的目标代表一对。",
+      "Context": "ToolsPanel.DrawPairTest",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Target another character to stand in for a pair.",
+      "Translated": "瞄准另一个角色来代替一对。",
+      "Context": "ToolsPanel.DrawPairTest",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Calls Entwine.SetSetup for your target with the code of your own setup.",
+      "Translated": "使用您自己的设置代码为您的目标调用 Entwine.SetSetup。",
+      "Context": "ToolsPanel.DrawPairTest",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Calls Entwine.SetSetup for your target with the clipboard. Anything but a setup code is refused.",
+      "Translated": "使用剪贴板为您的目标调用 Entwine.SetSetup。除了设置代码之外的任何内容都会被拒绝。",
+      "Context": "ToolsPanel.DrawPairTest",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Calls Entwine.ClearSetup for your target.",
+      "Translated": "为您的目标调用 Entwine.ClearSetup。",
+      "Context": "ToolsPanel.DrawPairTest",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "What the calls answer right now",
+      "Translated": "电话现在接听什么",
+      "Context": "ToolsPanel.DrawPairTest",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine.ApiVersion: ",
+      "Translated": "Entwine.Api版本：",
+      "Context": "ToolsPanel.DrawPairTest",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Entwine.ApiVersion failed: ",
+      "Translated": "Entwine.ApiVersion 失败：",
+      "Context": "ToolsPanel.DrawPairTest",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Counts as a sync plugin picking up your setup.",
+      "Translated": "算作同步插件来获取您的设置。",
+      "Context": "ToolsPanel.DrawPairTest",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Setups held for other characters: ",
+      "Translated": "其他角色的设置：",
+      "Context": "ToolsPanel.DrawPairTest",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The last setup handed over was refused: ",
+      "Translated": "最后移交的设置被拒绝：",
+      "Context": "ToolsPanel.DrawPairTest",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Held besides, from pairs made in Entwine itself: ",
+      "Translated": "此外，从 Entwine 本身制作的对中举行：",
+      "Context": "ToolsPanel.DrawPairTest",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Pick a character and a bone on both sides to see the measurements.",
+      "Translated": "在两侧选取一个角色和一根骨头以查看尺寸。",
+      "Context": "ToolsPanel.DrawMeasure",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "value",
+      "Translated": "价值",
+      "Context": "ToolsPanel.DrawMeasure",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Distance",
+      "Translated": "距离",
+      "Context": "ToolsPanel.DrawMeasure",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Angle, A's ",
+      "Translated": "角度，A",
+      "Context": "ToolsPanel.DrawMeasure",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " axis to the line",
+      "Translated": "轴到线",
+      "Context": "ToolsPanel.DrawMeasure",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " axis to B's ",
+      "Translated": "轴到 B 的",
+      "Context": "ToolsPanel.DrawMeasure",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " axis",
+      "Translated": "轴",
+      "Context": "ToolsPanel.DrawMeasure",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Rotation difference, A to B",
+      "Translated": "A 到 B 的旋转差",
+      "Context": "ToolsPanel.DrawMeasure",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Axes: red X, green Y, blue Z. Yellow: the line from A to B.",
+      "Translated": "轴：红色 X、绿色 Y、蓝色 Z。黄色：从 A 到 B 的线。",
+      "Context": "ToolsPanel.DrawMeasure",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Axis length",
+      "Translated": "轴长",
+      "Context": "ToolsPanel.DrawMeasure",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Read the measuring bones",
+      "Translated": "读取测量骨骼",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "after pose edits, before drawing (render hook)",
+      "Translated": "姿势编辑之后，绘图之前（渲染挂钩）",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "at the framework update (one frame late, for comparison)",
+      "Translated": "在框架更新时（晚一帧，用于比较）",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Last second, peak values",
+      "Translated": "最后一秒，峰值",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Bone movement per frame",
+      "Translated": "每帧骨骼运动",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Snapshot error vs the drawn pose",
+      "Translated": "快照错误与绘制姿势",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A correct read keeps the error at 0 while a bone moves. A read a frame late shows an error as large as the movement.",
+      "Translated": "当骨骼移动时，正确的读取会将误差保持在 0。延迟读取一帧会显示与运动一样大的错误。",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Frames: ",
+      "Translated": "框架：",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ", without a read: ",
+      "Translated": "，无需阅读：",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "For comparing the two ways of reading over a longer time.",
+      "Translated": "用于比较两种较长时间的阅读方式。",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Leave this off. Only try it if bends don't show or lag a frame. Customize+ may then overwrite them.",
+      "Translated": "把这个关掉吧。仅当弯曲不显示或滞后于框架时才尝试。然后，Customize+ 可能会覆盖它们。",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Render hook: ffxiv_dx11.exe+",
+      "Translated": "渲染挂钩：ffxiv_dx11.exe+",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " times",
+      "Translated": "次",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "In GPose: ",
+      "Translated": "在 GPose 中：",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "no",
+      "Translated": "不",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "yes",
+      "Translated": "是的",
+      "Context": "ToolsPanel.DrawDiagnostics",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ": object #",
+      "Translated": "： 目的 ＃",
+      "Context": "ToolsPanel.DescribeBone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ", partial skeleton ",
+      "Translated": ", 部分骨架",
+      "Context": "ToolsPanel.DescribeBone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": ", bone ",
+      "Translated": ", 骨",
+      "Context": "ToolsPanel.DescribeBone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "    model  ",
+      "Translated": "模型",
+      "Context": "ToolsPanel.DescribeBone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "    world  ",
+      "Translated": "世界",
+      "Context": "ToolsPanel.DescribeBone",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " deg",
+      "Translated": "度",
+      "Context": "ToolsPanel.Degrees",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "needs adult content",
+      "Translated": "需要成人内容",
+      "Context": "LinkEngine.Step",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "pose not ready",
+      "Translated": "姿势未准备好",
+      "Context": "BoneMath.Describe",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "needs a plug on one character and a socket on another",
+      "Translated": "一个角色需要插头，另一个角色需要插座",
+      "Context": "LinkEngine.ApplyTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "bone ",
+      "Translated": "骨",
+      "Context": "LinkEngine.ApplyTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": " not found on ",
+      "Translated": "未找到于",
+      "Context": "LinkEngine.ApplyTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "moving ",
+      "Translated": "移动",
+      "Context": "LinkEngine.ApplyTestMotion",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Bends toward a socket on another character and goes in. Needs IVCS bones.",
+      "Translated": "向另一个角色的插槽弯曲并进入。需要 IVCS 骨骼。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The soft, hanging one. Only one of the two can be on.",
+      "Translated": "柔软的、悬挂的。两者中只能有一个可以打开。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Opens as a plug goes in. Needs IVCS bones.",
+      "Translated": "当插头插入时打开。需要 IVCS 骨头。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Takes hold of another hand that comes close.",
+      "Translated": "握住另一只靠近的手。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "Just behind the lips. The jaw opens by itself as something goes in.",
+      "Translated": "Just behind the lips.当有东西进入时，下巴会自动打开。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "The tongue as a short plug, for a socket a few centimetres away.",
+      "Translated": "舌头就像一个短插头，用于几厘米外的插座。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand on top of either shoulder.",
+      "Translated": "一只手放在任一肩膀上。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand on the outside of the upper arm, as when walking arm in arm.",
+      "Translated": "一只手放在上臂外侧，就像挽着手走路时一样。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand on either side of the waist.",
+      "Translated": "一只手放在腰的两侧。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand on either hip.",
+      "Translated": "一只手放在任一臀部。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand on the back, either side of the spine.",
+      "Translated": "一只手放在背部，脊柱两侧。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand on top of the head: a pat.",
+      "Translated": "一只手放在头顶上：拍拍。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand against either cheek.",
+      "Translated": "一只手抵住两侧脸颊。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand on the outside of either thigh.",
+      "Translated": "一只手放在大腿外侧。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand on the belly.",
+      "Translated": "一只手放在肚子上。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand on either ear.",
+      "Translated": "一只手放在两只耳朵上。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand on the tail, about halfway along.",
+      "Translated": "一只手放在尾巴上，大约一半。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A finger on the tip of the nose.",
+      "Translated": "一根手指放在鼻尖上。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand on the top of either foot.",
+      "Translated": "一只手放在任一脚的顶部。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand on either side of the chest.",
+      "Translated": "一只手放在胸部两侧。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand on either buttock.",
+      "Translated": "一只手放在任一臀部。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand between the legs, from the front.",
+      "Translated": "一只手放在两腿之间，从前面看。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand on the inside of either thigh, high up.",
+      "Translated": "一只手放在大腿内侧，高处。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "A hand round the penis, to stroke or hold it with the mouse (Pet and hold). It follows the penis as it bends. Hands aren't placed here and don't rest here by themselves. Needs the penis part on.",
+      "Translated": "一只手围绕阴茎，用鼠标抚摸或握住它（抚摸并按住）。当阴茎弯曲时，它会跟随阴茎。手不放在这里，也不自己休息在这里。需要阴茎部分。",
+      "Context": "PartTemplates..cctor",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "ok",
+      "Translated": "好的",
+      "Context": "BoneMath.Describe",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "no character picked",
+      "Translated": "没有选择角色",
+      "Context": "BoneMath.Describe",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "character is gone",
+      "Translated": "角色消失了",
+      "Context": "BoneMath.Describe",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "character has no model loaded",
+      "Translated": "角色没有加载模型",
+      "Context": "BoneMath.Describe",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "not a character model",
+      "Translated": "不是角色模型",
+      "Context": "BoneMath.Describe",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "skeleton not loaded",
+      "Translated": "骨架未加载",
+      "Context": "BoneMath.Describe",
+      "Source": "ai:google"
+    },
+    {
+      "Original": "bone not found on this character",
+      "Translated": "在此角色上未找到骨头",
+      "Context": "BoneMath.Describe",
+      "Source": "ai:google"
+    }
+  ],
+  "resources": [],
+  "attributes": []
+}
