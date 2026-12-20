@@ -1,0 +1,1224 @@
+{
+  "_meta": {
+    "format": 2,
+    "updatedAt": "2026-12-20",
+    "source": "user",
+    "label": "玩家包 · 7f646d",
+    "kinds": [
+      "free"
+    ]
+  },
+  "entries": [
+    {
+      "Original": "!!property is null!!",
+      "Translated": "!!属性为空!!",
+      "Context": "Components.AutoField",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "!!cannot find attribute on ",
+      "Translated": "!!在以下位置找不到属性：",
+      "Context": "Components.AutoField",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "!!cannot find ColorPicker attribute!!",
+      "Translated": "!!找不到ColorPicker属性!!",
+      "Context": "Components.ShowField",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "!!unknown field type ",
+      "Translated": "未知字符",
+      "Context": "Components.ShowField",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "left",
+      "Translated": "离开",
+      "Context": "Components.LeftRight",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "spacer",
+      "Translated": "间隔",
+      "Context": "Components.LeftRight",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "EngageTimer Countdown",
+      "Translated": "EngageTimer 倒计时",
+      "Context": "CountDown.FirstDraw",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "EngageTimer stopwatch",
+      "Translated": "EngageTimer 秒表",
+      "Context": "FloatingWindow.DrawWindow",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "Settings",
+      "Translated": "设置",
+      "Context": "Settings..ctor",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "Sound effect finder",
+      "Translated": "音效查找器",
+      "Context": "SfxDebug..ctor",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "ID",
+      "Translated": "CN",
+      "Context": "SfxDebug.Draw",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "Hi there! I'm Xorus.",
+      "Translated": "大家好！我是Xorus。",
+      "Context": "AboutTab.Draw",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "If you have any suggestions or bugs to report, the best way is to leave it in theissues section of my GitHub repository.",
+      "Translated": "如果您有任何建议或要报告的漏洞，最好的方式是在我的 GitHub 仓库的“问题”版块中留言。",
+      "Context": "AboutTab.Draw",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "If you don't want to/can't use GitHub, just use the feedback button in the pluginlist. I don't get notifications for those, but I try to keep up with them as much as I can.",
+      "Translated": "如果您不想/不能使用 GitHub，只需使用插件列表中的反馈按钮即可。我不会收到这些反馈的通知，但我会尽量跟进。",
+      "Context": "AboutTab.Draw",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "Please note that if you leave a discord username as contact info, I may not be able to DM you back if you are not on the Dalamud Discord server because of discord privacy settings.I might try to DM you / add you as a friend in those cases.",
+      "Translated": "请注意，如果您将Discord用户名作为联系信息，如果由于Discord隐私设置的原因您不在Dalamud Discord服务器上，我可能无法向您发送私信。在这些情况下，我可能会尝试向您发送私信/将您添加为好友。",
+      "Context": "AboutTab.Draw",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "Not a big red ko-fi button",
+      "Translated": "不是一个大大的红色Ko-fi按钮",
+      "Context": "AboutTab.Draw",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Original": "Type",
+      "Translated": "类型",
+      "Context": "AlarmsTab.AlarmElement",
+      "Source": "ai:public-caiyun"
+    }
+  ],
+  "resources": [
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_IgnoreOriginalCountDown",
+      "Original": "Draw even if original countdown is visible",
+      "Translated": "即使原始倒计时可见，仍可抽取",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_MultiMonitorWarning",
+      "Original": "When using the multi monitor windows option, positioning the countdown outside of the game (even a little bit) will create a background. As rendering transparent windows is impossible outside of the game, this cannot be fixed for now. Please use the border as a guide.",
+      "Translated": "使用多显示器窗口选项时，将倒计时放置在游戏之外（哪怕只是一点点）也会创建一个背景。由于在游戏之外无法渲染透明窗口，因此目前无法解决此问题。请以边框为准。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Text_Test",
+      "Original": "Test",
+      "Translated": "检验",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Text_Text",
+      "Original": "Text",
+      "Translated": "文本",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Text_Type",
+      "Original": "Type",
+      "Translated": "类型",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_AccurateCountdown",
+      "Original": "Enable accurate countdown in floating window",
+      "Translated": "在浮动窗口中启用精确倒计时",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Texture",
+      "Original": "Number style",
+      "Translated": "号码样式",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_Web_HelpSize",
+      "Original": "Recommended window size is 300x100.",
+      "Translated": "建议的窗口大小为 300x100。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Modal_Cancel",
+      "Original": "Cancel",
+      "Translated": "取消",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_PrePullOffset_Help",
+      "Original": "Leave at 0 unless you have very consistent lag or some specific reason.",
+      "Translated": "除非您有非常稳定的延迟或某些特殊原因，否则请保留为 0。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_DtrCombatTimer_Prefix",
+      "Original": "Prefix",
+      "Translated": "前缀",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Export_Tooltip",
+      "Original": "Exports the active alarms to a file",
+      "Translated": "将活动警报导出到文件",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Test_Start",
+      "Original": "Enable test mode",
+      "Translated": "启用测试模式",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_CountdownDisplayThreshold_Help",
+      "Original": "This setting determines at what point during the countdown the timer will become visible. For example, if the value is set to 7, the countdown timer will not be shown until 7 seconds have passed, and will then be displayed until the end of the countdown.",
+      "Translated": "此设置确定计时器在倒计时期间的哪个时间点变为可见。例如，如果将该值设置为 7，则倒计时计时器将在 7 秒后才显示，然后将一直显示到倒计时结束。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_Styling",
+      "Original": "Styling",
+      "Translated": "样式",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_Display",
+      "Original": "Enable floating window",
+      "Translated": "启用浮动窗口",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Active_Tooltip",
+      "Original": "Enables / disables this alarm",
+      "Translated": "启用/禁用此警报",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_AboutTab_Title",
+      "Original": "About",
+      "Translated": "软件简介",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Animate",
+      "Original": "Enable animation",
+      "Translated": "启用动画",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_NumberHue",
+      "Original": "hue",
+      "Translated": "色调",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_Title",
+      "Original": "Floating window",
+      "Translated": "悬浮窗口",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_BackgroundColor",
+      "Original": "Background color and opacity",
+      "Translated": "背景颜色透明度",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Export",
+      "Original": "Export",
+      "Translated": "导出",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_StopwatchPrecision_Left",
+      "Original": "Display combat timer",
+      "Translated": "显示战斗计时器",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_StopwatchPrecision_Help",
+      "Original": "Shows the current combat duration",
+      "Translated": "显示当前战斗时长",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_DtrCombatTimer_DecimalPrecision",
+      "Original": "Milliseconds to show",
+      "Translated": "显示毫秒数",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Type_ChatLog",
+      "Original": "Chat log",
+      "Translated": "聊天记录",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_AnimateOpacity",
+      "Original": "Light effect",
+      "Translated": "光影效果",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_DtrCombatTimer_Enable",
+      "Original": "Enable Server Info Bar integration",
+      "Translated": "启用服务器信息栏集成",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Text",
+      "Original": "Text",
+      "Translated": "文本",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_AccurateMode",
+      "Original": "Enable accurate countdown mode (countdown - 1)",
+      "Translated": "启用精确倒计时模式（倒计时 - 1）",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_NumberSaturation",
+      "Original": "saturation",
+      "Translated": "饱和",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_StartTime",
+      "Original": "Start time",
+      "Translated": "开始时间",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Import",
+      "Original": "Import",
+      "Translated": "进口",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_TickFrom_Help",
+      "Original": "This setting will make it so the sound plays from numbers 5 to the selected value. Note: this plugin cannot remove the tick sound for numbers 1-5.",
+      "Translated": "此设置将使声音从数字 5 开始播放到所选值。注意：此插件无法移除数字 1-5 的滴答声。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "CombatAlarm_ReadGeneric",
+      "Original": "An error occured while trying to read the alarms in {0}: {1}.",
+      "Translated": "尝试读取{0}中的报警时发生错误：{1}。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "CombatAlarm_ImportedEmpty",
+      "Original": "An empty or invalid alarm list was imported",
+      "Translated": "导入了空的或无效的报警列表",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Audio_LegacyVolume",
+      "Original": "Sound volume",
+      "Translated": "音量",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_DtrCombatTimer_HideAfter",
+      "Original": "Hide",
+      "Translated": "隱藏",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_NumberStyle_CustomNegativeMargin",
+      "Original": "pixels",
+      "Translated": "像素",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Text_Clear",
+      "Original": "Clear",
+      "Translated": "清空",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_AutoHide_Right",
+      "Original": "seconds after combat end",
+      "Translated": "战斗结束后几秒",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Monospaced",
+      "Original": "Fixed width",
+      "Translated": "固定宽度",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_CountdownScale",
+      "Original": "Scale",
+      "Translated": "设备规模",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_DefaultOriginalCountDown",
+      "Original": "Don't overlap with game countdown (default)",
+      "Translated": "不与游戏倒计时重叠（默认）",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_CountdownAlign",
+      "Original": "Alignment",
+      "Translated": "校准",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_Web_Title",
+      "Original": "Web Server (OBS)",
+      "Translated": "Web 服务器 (OBS)",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_Web_Hide_Right",
+      "Original": "seconds after combat ends",
+      "Translated": "战斗结束后  秒",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_Lock_Help",
+      "Original": "Disables clicking and moving the window.",
+      "Translated": "禁用点击和移动窗口。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_IgnoreOriginalCountDown_Help",
+      "Original": "Allows you to have the vanilla countdown showing on your game but still use the custom one in a corner or overlaping if you like chaos. Useful if you setup your OBS to not capture addons and want to look unmodified.",
+      "Translated": "允许您在游戏中显示原版倒计时，但如果您喜欢混乱，仍可以在角落或重叠处使用自定义倒计时。如果您将 OBS 设置为不捕获插件，并且希望看起来没有被修改，则此功能非常有用。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Test_Stop",
+      "Original": "Disable test mode",
+      "Translated": "不，禁用测试模式",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_Lock",
+      "Original": "Lock floating window",
+      "Translated": "悬浮窗口",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_Help",
+      "Original": "The floating window is a movable window that can display the countdown and the current combat duration.",
+      "Translated": "浮动窗口是一个可移动的窗口，可以显示倒计时和当前战斗时长。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Add",
+      "Original": "Create new",
+      "Translated": "新建",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_NumberStyle_Advanced",
+      "Original": "More options",
+      "Translated": "更多选项",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Sound_Tooltip",
+      "Original": "Plays a game sound effect at the alarm time",
+      "Translated": "在闹钟时间播放游戏音效",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Audio_Enable",
+      "Original": "Play a ticking sound for all numbers",
+      "Translated": "为所有数字播放滴答声",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "MainCommand_Help_Dtr",
+      "Original": "enable or disable the server info bar (toggles by default)",
+      "Translated": "启用或禁用服务器信息栏（默认为切换）",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_Title",
+      "Original": "EngageTimer settings",
+      "Translated": "EngageTimer 设置",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Info1",
+      "Original": "The \"big countdown\" feature adds the missing numbers to the in-game timer !",
+      "Translated": "“大倒计时”功能将缺少的数字添加到游戏内计时器中！",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Title",
+      "Original": "Big countdown",
+      "Translated": "大促销倒计时",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Sound_None",
+      "Original": "None",
+      "Translated": "无",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_Close",
+      "Original": "Close",
+      "Translated": "关闭",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Audio_LegacyAudio",
+      "Original": "Use legacy audio (breaks linux)",
+      "Translated": "使用旧版音频（不适用于 Linux）",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Texture_custom",
+      "Original": "Custom",
+      "Translated": "自定义",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_CountdownPrecision_Left",
+      "Original": "Display countdown",
+      "Translated": "显示倒计时",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_CountdownPrecision_Help",
+      "Original": "Shows the current countdown value (e.g. -13)",
+      "Translated": "显示当前倒计时值（例如 -13）",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_NumberStyle_LeadingZero",
+      "Original": "Add a leading 0",
+      "Translated": "添加前导 0",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Duration_Tooltip",
+      "Original": "Stops the color/blink after this amount of time",
+      "Translated": "在此时间段后停止颜色/闪烁",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "CombatAlarm_SaveGeneric",
+      "Original": "An error occured while trying to save the alarms to {0}: {1}.",
+      "Translated": "尝试将闹钟保存到{0}时发生错误：{1}。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_ShowPrePulling_Help",
+      "Original": "Changes the countdown color when casting a spell that would result in a pre-pull.",
+      "Translated": "施放可能导致提前开怪的法术时，更改倒计时颜色。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_DtrCombatTimer_HideAfterRight",
+      "Original": "seconds after combat end",
+      "Translated": "战斗结束后几秒",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_DisplayStopwatchOnlyInDuty",
+      "Original": "Hide combat time when not bound by duty",
+      "Translated": "未受职责约束时隐藏战斗时间",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "MainCommand_Help_Countdown_Success",
+      "Original": "Countdown is now {0}",
+      "Translated": "倒计时现为{0}",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Duration",
+      "Original": "Duration",
+      "Translated": "课时",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "MainCommand_Help_Settings",
+      "Original": "open the settings menu",
+      "Translated": "打开设置菜单",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Blink_Tooltip",
+      "Original": "Makes the floating window stopwatch blink during the alarm",
+      "Translated": "使浮动窗口秒表在闹钟响起时闪烁",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_DisplayStopwatchOnlyInDuty_Help",
+      "Original": "Basically hides the stopwatch when you are in the overworld",
+      "Translated": "当您处于主世界时，基本上会隐藏秒表。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_PositionWarning",
+      "Original": "Warning : when not hiding the original countdown, changing values in this section might create incoherent results",
+      "Translated": "警告：如果不隐藏原始倒计时，更改此部分的值可能会导致结果不一致",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_CountdownDecimals_Left",
+      "Original": "Display",
+      "Translated": "显示屏",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Enable",
+      "Original": "Enable big countdown",
+      "Translated": "启用大号倒计时",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Type_GameToast",
+      "Original": "Game toast",
+      "Translated": "游戏提示",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_OffsetText",
+      "Original": "Countdown offset",
+      "Translated": "倒计时偏移",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_HideOriginalCountDown",
+      "Original": "Hide original countdown",
+      "Translated": "隐藏原倒计时",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_CountdownPrecision_Right",
+      "Original": "decimals",
+      "Translated": "小数",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "MainCommand_Help_Dtr_Success",
+      "Original": "Server info bar is now {0}",
+      "Translated": "服务器信息栏现为{0}",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Text_Tooltip",
+      "Original": "Allows you to display a text notification at the alarm time",
+      "Translated": "允许您在闹钟时间显示文本通知",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_FontSize",
+      "Original": "Font size",
+      "Translated": "字体大小",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_AlarmsTab_Title",
+      "Original": "Alarms",
+      "Translated": "报警",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_AlarmsTab_Line1",
+      "Original": "This page allows you to set alarms based on elapsed combat time.",
+      "Translated": "您可以在此页面根据战斗已用时间设置闹钟。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_AlarmsTab_Line2",
+      "Original": "A common use is to notify you of the potion window.",
+      "Translated": "一种常见用途是通知您药水窗口。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_StartTime_Tooltip",
+      "Original": "The alarm will start at this specified combat time",
+      "Translated": "闹钟将在指定的战斗时间开始",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "MainCommand_Status_On",
+      "Original": "enabled",
+      "Translated": "启用",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "CombatAlarm_IncorrectFormat",
+      "Original": "The alarms file format is incompatible or incorrect",
+      "Translated": "警报文件格式不兼容或不正确",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_HideWhileOccupiedInCombat_Help",
+      "Original": "Hides the floating window during transition cutscenes that occur mid-combat (\"Occupied38\" flag)",
+      "Translated": "在战斗中出现的过渡过场动画期间隐藏浮动窗口（“Occupied38”标记）",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_TextColor",
+      "Original": "Text color",
+      "Translated": "文字颜色",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_CountdownPrecision_With_Left",
+      "Original": "Display countdown with",
+      "Translated": "显示倒计时",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "CombatAlarm_AccessDenied",
+      "Original": "Could not save the file in this directory (access denied). Please try again with another directory.",
+      "Translated": "无法将文件保存到此目录（访问被拒绝）。请使用其他目录重试。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_TextAlign",
+      "Original": "Text align",
+      "Translated": "文本对齐",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_CountdownNegativeSign",
+      "Original": "Display the \"-\" sign",
+      "Translated": "显示“-”符号",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_HideInCutscenes",
+      "Original": "Hide in cutscenes",
+      "Translated": "在过场动画中隐藏",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_AccurateCountdown_Help",
+      "Original": "See the Big countdown tab for an explanation",
+      "Translated": "请参阅“大倒计时”选项卡，了解具体说明",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Export_File",
+      "Original": "Select file to export",
+      "Translated": "选择要导出的文件",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Sound",
+      "Original": "Sound",
+      "Translated": "音效设置",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Blink",
+      "Original": "Blink",
+      "Translated": "闪光",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Clear",
+      "Original": "Clear all",
+      "Translated": "清除所有",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Color_Tooltip",
+      "Original": "Applies the color to the floating window stopwatch during the alarm",
+      "Translated": "在闹钟响起期间，将颜色应用于浮动窗口秒表",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Import_File",
+      "Original": "Select file to import",
+      "Translated": "选择要导入的文件",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_NumberStyle_EnableCustomNegativeMargin",
+      "Original": "Enable custom negative margin",
+      "Translated": "启用自定义负边距",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Text_NoText",
+      "Original": "No text",
+      "Translated": "没有文本",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_CountdownDecimals_Right",
+      "Original": "decimals in countdown",
+      "Translated": "倒计时中的小数",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "MainCommand_Error_InvalidSubcommand",
+      "Original": "Unrecognized subcommand: {0}",
+      "Translated": "无法识别的子命令：{0}",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Texture_yellow",
+      "Original": "Readable",
+      "Translated": "只读",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "MainCommand_Help_Countdown",
+      "Original": "enable or disable the big countdown (toggles by default)",
+      "Translated": "启用或禁用大号倒计时（默认为切换）",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_NumberRecolor",
+      "Original": "Recolor instead of shifting hue",
+      "Translated": "重新着色而非色相偏移",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Modal_Ok",
+      "Original": "OK",
+      "Translated": "确认",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Audio_UseAlternativeSound",
+      "Original": "Use duty pop timer sound",
+      "Translated": "使用任务弹出计时器声音",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_AccurateMode_Help",
+      "Original": "Uses the actual and precise countdown value instead of the rounded-up value the game originally shows.\nI strongly recommend enabling this option when using decimals as they would not make sense otherwise.\nHowever, I recommend disabling this if you don't use decimals so that the numbers will match what is displayed for your party members.\n        \nNote: this setting only works when the original countdown is hidden (otherwise it would display 6 - 5 - 5 - 4...)",
+      "Translated": "使用实际且精确的倒计时值，而非游戏最初显示的四舍五入值。\n我强烈建议在使用小数时启用此选项，否则小数将毫无意义。\n不过，如果您不使用小数，我建议禁用此选项，这样数字就能与队伍成员看到的数字相匹配。\n        \n注意：此设置仅在原始倒计时被隐藏时有效（否则将显示 6 - 5 - 5 - 4……）",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Text_Type_Colon",
+      "Original": "Type:",
+      "Translated": "问题类型：",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "MainCommand_Status_Off",
+      "Original": "disabled",
+      "Translated": "禁用",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_PrePullOffset",
+      "Original": "Offset in seconds",
+      "Translated": "偏移秒数",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_Web_Hide_Left",
+      "Original": "Hide overlay",
+      "Translated": "隐藏叠加",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_Web_Help",
+      "Original": "This feature allows you to add a countdown and stopwatch overlay into your OBS (or other software) streams and recordings via a browser source.",
+      "Translated": "通过此功能，您可以使用浏览器源将倒计时和秒表叠加层添加到 OBS（或其他软件）的直播和录制中。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "MainCommand_Error_InvalidArgument",
+      "Original": "Unrecognized argument for {0}: {1}",
+      "Translated": "{0} 的参数未被识别：{1}",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_HideWhileOccupiedInCombat",
+      "Original": "Hide in combat cutscenes",
+      "Translated": "在战斗过场动画中隐藏",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_DtrCombatTimer_AlwaysDisableOutsideDuty",
+      "Original": "Always hide when not bound by duty",
+      "Translated": "在非职责范围内时始终隐藏",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_PositioningTitle",
+      "Original": "Position and size",
+      "Translated": "位置和大小",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Clear_Confirm",
+      "Original": "Do you really want to remove all the alarms?",
+      "Translated": "您确定要移除所有闹钟吗？",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_NumberLuminance",
+      "Original": "brightness",
+      "Translated": "光芒四射",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_AnimateScale",
+      "Original": "Scaling effect",
+      "Translated": "缩放效果",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Texture_wow",
+      "Original": "WoW",
+      "Translated": "周增率",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_Web_HelpAdd",
+      "Original": "To add it to your scene, enable the webserver then create a browser source in your scene and add the following URL : ",
+      "Translated": "要将其添加到您的场景中，请启用 Web 服务器，然后在您的场景中创建一个浏览器源，并添加以下网址：",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_TextAlign_Center",
+      "Original": "Center",
+      "Translated": "居中",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_CountdownWindowCentered",
+      "Original": "Center countdown window",
+      "Translated": "居中倒计时窗口",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_StopwatchAsSeconds",
+      "Original": "Display combat time in seconds instead of time format",
+      "Translated": "以秒为单位显示战斗时间，而非时间格式",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_Web_EnablePort",
+      "Original": "Enable webserver on port",
+      "Translated": "在端口上启用 Web 服务器",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_FloatingWindowScale",
+      "Original": "Scale",
+      "Translated": "设备规模",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_AutoHide_Left",
+      "Original": "Hide",
+      "Translated": "隱藏",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "MainCommand_Help_FW_Success",
+      "Original": "Floating window is now {0}",
+      "Translated": "浮动窗口现在为{0}",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Texture_Custom_Load",
+      "Original": "Load",
+      "Translated": "载入",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Texture_Custom_Path",
+      "Original": "Texture Folder",
+      "Translated": "纹理文件夹",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_ShowPrePulling",
+      "Original": "Enable pre-pull warning",
+      "Translated": "启用提前拉取警告",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_Audio_LegacyAudio_Help",
+      "Original": "Will be removed, please contact me if you use it. Crashes on non-Windows systems.",
+      "Translated": "即将移除，如果您在使用，请联系我。在非Windows系统上崩溃。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_CountdownDisplayThreshold",
+      "Original": "Display threshold",
+      "Translated": "显示阈值",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_DefaultOriginalCountDown_Help",
+      "Original": "Hides the custom countdown under 5 to prevent overlapping with the vanilla one.",
+      "Translated": "隐藏 5 秒以下的自定义倒计时，以避免与原版倒计时重叠。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_DtrCombatTimer_Defaults",
+      "Original": "Reset to default",
+      "Translated": "重置为默认",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "AlarmEdit_Type_DalamudNotification",
+      "Original": "Dalamud Notification",
+      "Translated": "达拉姆德通知",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_DtrTab_Info",
+      "Original": "This option will display the current combat time in the Server Info Bar (right next to the world & time). Please note that you can reorder all integrations in Dalamud Settings.",
+      "Translated": "此选项将在服务器信息栏（位于世界和时间旁边）中显示当前战斗时间。请注意，您可以在 Dalamud 设置中重新排列所有集成。",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "MainCommand_Help_FW",
+      "Original": "enable or disable the floating window (toggles by default)",
+      "Translated": "启用或禁用浮动窗口（默认为切换）",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_StopwatchPrecision_Right",
+      "Original": "decimals",
+      "Translated": "小数",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_StopwatchPrecision_With_Left",
+      "Original": "Display combat timer with",
+      "Translated": "显示战斗计时器，显示方式为",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_TickFrom",
+      "Original": "Start playing from",
+      "Translated": "开始播放",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_CountdownTab_HideOriginalCountDown_Help",
+      "Original": "Also replace numbers before 5",
+      "Translated": "还将 5 前面的数字替换掉",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_TextAlign_Right",
+      "Original": "Right",
+      "Translated": "右边",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_FWTab_ForceHideWindowBorder",
+      "Original": "Hide window border",
+      "Translated": "隐藏窗口边框",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_DtrTab_Title",
+      "Original": "Server Info Bar",
+      "Translated": "服务器信息",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Modal_Confirm",
+      "Original": "Confirm",
+      "Translated": "確認",
+      "Source": "ai:public-caiyun"
+    },
+    {
+      "Container": "EngageTimer.Properties.Strings.resources",
+      "Key": "Settings_DtrCombatTimer_Suffix",
+      "Original": "Suffix",
+      "Translated": "后缀",
+      "Source": "ai:public-caiyun"
+    }
+  ],
+  "attributes": []
+}
