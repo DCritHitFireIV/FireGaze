@@ -1,0 +1,3205 @@
+{
+  "issue": "direct-2026-12-20T17-17-39-965Z-8e57da8c",
+  "receivedAt": "2026-12-20 17:18:07",
+  "author": "匿名直传",
+  "plugin": "Altoholic",
+  "fingerprint": "3d0e40465e0d2090",
+  "packFile": "Altoholic@user-3d0e40.json",
+  "accepted": 396,
+  "filled": 396,
+  "overwritten": 0,
+  "kept": 0,
+  "rejected": [],
+  "payload": {
+    "type": "uit-contribution",
+    "plugin": "Altoholic",
+    "kinds": [
+      "free"
+    ],
+    "entries": [
+      {
+        "Original": "Altoholic",
+        "Translated": "酒精狂",
+        "Context": "Plugin.DrawMainUI",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Show/hide ",
+        "Translated": "显示/隐藏",
+        "Context": "Plugin..ctor",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ CommandInfo.HelpMessage"
+      },
+      {
+        "Original": ". Use ",
+        "Translated": "。使用",
+        "Context": "Plugin..ctor",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ CommandInfo.HelpMessage"
+      },
+      {
+        "Original": " help for more options",
+        "Translated": "帮助获得更多选择",
+        "Context": "Plugin..ctor",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ CommandInfo.HelpMessage"
+      },
+      {
+        "Original": "Starting altoholic autosave timer",
+        "Translated": "启动酒精自动保存计时器",
+        "Context": "Plugin.OnCharacterLogin",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Character not found in the blacklist",
+        "Translated": "黑名单中未找到字符",
+        "Context": "Plugin.OnUnblacklistCommand",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Character removed from blacklist",
+        "Translated": "角色已从黑名单中删除",
+        "Context": "Plugin.OnUnblacklistCommand",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "This plugin need a character to be logged in",
+        "Translated": "该插件需要一个角色才能登录",
+        "Context": "Plugin.DrawMainUI",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ Notification.set_Content"
+      },
+      {
+        "Original": "More than",
+        "Translated": "多于",
+        "Context": "Plugin.DrawMainUI",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "days since the last update, consider using the /playtime command",
+        "Translated": "自上次更新以来的天数，考虑使用 /playtime 命令",
+        "Context": "Plugin.DrawMainUI",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "No playtime found, use /playtime",
+        "Translated": "找不到游戏时间，请使用 /playtime",
+        "Context": "Plugin.DrawMainUI",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Character has been saved",
+        "Translated": "角色已保存",
+        "Context": "Plugin.UpdateCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Barding",
+        "Translated": "马丁",
+        "Context": "CollectionWindow.DrawCompanionTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Facepaint",
+        "Translated": "面部彩绘",
+        "Context": "CollectionWindow.DrawCustomizationTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Framer's kit",
+        "Translated": "成帧器套件",
+        "Context": "CollectionWindow.DrawCustomizationTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Hairstyle",
+        "Translated": "发型",
+        "Context": "CollectionWindow.DrawCustomizationTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "DC",
+        "Translated": "直流",
+        "Context": "Utils.GetDCString",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "[Altoholic] ",
+        "Translated": "[酒精]",
+        "Context": "Utils.ChatMessage",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "1. Licht",
+        "Translated": "1. 光亮",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "1. Schatten",
+        "Translated": "1. 影子",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "2. Licht",
+        "Translated": "2. 光亮",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "2. Schatten",
+        "Translated": "2. 影子",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "3. Licht",
+        "Translated": "3. 光亮",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "3. Schatten",
+        "Translated": "3. 影子",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "4. Licht",
+        "Translated": "4. 光亮",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "4. Schatten",
+        "Translated": "4. 影子",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "5. Licht",
+        "Translated": "5. 光亮",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "5. Schatten",
+        "Translated": "5. 影子",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "6. Licht",
+        "Translated": "6. 光亮",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "6. Schatten",
+        "Translated": "6. 阴影",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": ". Sonne im ",
+        "Translated": "。太阳在",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "mond",
+        "Translated": "蒙德",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "1st",
+        "Translated": "第一名",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "2nd",
+        "Translated": "第二名",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "3rd",
+        "Translated": "第三名",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "4th",
+        "Translated": "第四名",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "5th",
+        "Translated": "第五名",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "6th",
+        "Translated": "第六名",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "7th",
+        "Translated": "7号",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "8th",
+        "Translated": "8号",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "9th",
+        "Translated": "9号",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "10th",
+        "Translated": "10号",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "11th",
+        "Translated": "11号",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "12th",
+        "Translated": "12号",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "13th",
+        "Translated": "13号",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "14th",
+        "Translated": "14号",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "15th",
+        "Translated": "15号",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "16th",
+        "Translated": "16号",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "17th",
+        "Translated": "17日",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "18th",
+        "Translated": "18号",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "19th",
+        "Translated": "19日",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "20th",
+        "Translated": "20日",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "21st",
+        "Translated": "21日",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "22nd",
+        "Translated": "22日",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "23rd",
+        "Translated": "23日",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "24th",
+        "Translated": "24日",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "25th",
+        "Translated": "25日",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "26th",
+        "Translated": "26日",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "27th",
+        "Translated": "27日",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "28th",
+        "Translated": "28日",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "29th",
+        "Translated": "29日",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "30th",
+        "Translated": "30号",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "31st",
+        "Translated": "31号",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "32nd",
+        "Translated": "32号",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "1st Astral",
+        "Translated": "第一星界",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "1st Umbral",
+        "Translated": "第一影",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "2nd Astral",
+        "Translated": "第二星体",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "2nd Umbral",
+        "Translated": "第二本影",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "3rd Astral",
+        "Translated": "第三星体",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "3rd Umbral",
+        "Translated": "第三影",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "4th Astral",
+        "Translated": "第四星界",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "4th Umbral",
+        "Translated": "第四影",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "5th Astral",
+        "Translated": "第五星界",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "5th Umbral",
+        "Translated": "第五影",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "6th Astral",
+        "Translated": "第六星界",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "6th Umbral",
+        "Translated": "第六影",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " Sun of the ",
+        "Translated": "的太阳",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " Moon",
+        "Translated": "月亮",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "1re lune astrale",
+        "Translated": "第一星体月亮",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "1re lune ombrale",
+        "Translated": "第一暗影月",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "2e lune astrale",
+        "Translated": "第二颗星月",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "2e lune ombrale",
+        "Translated": "第二影月",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "3e lune astrale",
+        "Translated": "3e 星月月",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "3e lune ombrale",
+        "Translated": "3e 月影",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "4e lune astrale",
+        "Translated": "4e 星月月",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "4e lune ombrale",
+        "Translated": "4e 月影",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "5e lune astrale",
+        "Translated": "第五颗星月",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "5e lune ombrale",
+        "Translated": "第五把遮阳伞",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "6e lune astrale",
+        "Translated": "6e 星月月",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "6e lune ombrale",
+        "Translated": "6e 月影",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "er",
+        "Translated": "是",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " soleil de la ",
+        "Translated": "的太阳",
+        "Context": "Utils.GetNameday",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "#Unique",
+        "Translated": "＃独特的",
+        "Context": "Utils.DrawGearTooltip",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.Table"
+      },
+      {
+        "Original": "#Defense",
+        "Translated": "＃防御",
+        "Context": "Utils.DrawGearTooltip",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.Table"
+      },
+      {
+        "Original": "#Bonuses",
+        "Translated": "#奖金",
+        "Context": "Utils.DrawGearTooltip",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.Table"
+      },
+      {
+        "Original": "Crafted",
+        "Translated": "精雕细琢",
+        "Context": "Utils.DrawGearTooltip",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "#NameIcon",
+        "Translated": "#名称图标",
+        "Context": "Utils.DrawItemTooltip",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.Table"
+      },
+      {
+        "Original": "#Category",
+        "Translated": "＃类别",
+        "Context": "Utils.DrawInventoryItemTooltip",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.Table"
+      },
+      {
+        "Original": " (Total: ",
+        "Translated": "（全部的：",
+        "Context": "Utils.DrawInventoryItemTooltip",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Savage",
+        "Translated": "野蛮的",
+        "Context": "ProgressWindow.DrawDuties",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Wanderin",
+        "Translated": "徒步旅行者",
+        "Context": "Utils.GetFCTag",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Wanderer",
+        "Translated": "流浪者",
+        "Context": "Utils.GetFCTag",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Baroudeuse",
+        "Translated": "冒险家",
+        "Context": "Utils.GetFCTag",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Baroudeur",
+        "Translated": "背包客",
+        "Context": "Utils.GetFCTag",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Reisende",
+        "Translated": "游客",
+        "Context": "Utils.GetFCTag",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Reisender",
+        "Translated": "游客",
+        "Context": "Utils.GetFCTag",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Exploratrice",
+        "Translated": "探险家",
+        "Context": "Utils.GetFCTag",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Explorateur",
+        "Translated": "探险家",
+        "Context": "Utils.GetFCTag",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Voyageurin",
+        "Translated": "游客",
+        "Context": "Utils.GetFCTag",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Voyageur",
+        "Translated": "游客",
+        "Context": "Utils.GetFCTag",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Voyageuse",
+        "Translated": "游客",
+        "Context": "Utils.GetFCTag",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "now",
+        "Translated": "现在",
+        "Context": "Utils.GetLastOnlineFormatted",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Over a year ago",
+        "Translated": "一年多前",
+        "Context": "Utils.GetLastOnlineFormatted",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " months ago",
+        "Translated": "几个月前",
+        "Context": "Utils.GetLastOnlineFormatted",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " days ago",
+        "Translated": "几天前",
+        "Context": "Utils.GetLastOnlineFormatted",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "A day ago",
+        "Translated": "一天前",
+        "Context": "Utils.GetLastOnlineFormatted",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " hours ago",
+        "Translated": "几小时前",
+        "Context": "Utils.GetLastOnlineFormatted",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "One hour ago",
+        "Translated": "一小时前",
+        "Context": "Utils.GetLastOnlineFormatted",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " minutes ago",
+        "Translated": "分钟前",
+        "Context": "Utils.GetLastOnlineFormatted",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "One minutes ago",
+        "Translated": "一分钟前",
+        "Context": "Utils.GetLastOnlineFormatted",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "A few seconds ago",
+        "Translated": "几秒钟前",
+        "Context": "Utils.GetLastOnlineFormatted",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Unknown",
+        "Translated": "未知",
+        "Context": "Utils.GetLastOnlineFormatted",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " Seconds",
+        "Translated": "秒数",
+        "Context": "Utils.GeneratePlaytime",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " Minutes",
+        "Translated": "分钟",
+        "Context": "Utils.GeneratePlaytime",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " Hours",
+        "Translated": "时间",
+        "Context": "Utils.GeneratePlaytime",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " Days",
+        "Translated": "天",
+        "Context": "Utils.GeneratePlaytime",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Last online",
+        "Translated": "最后在线时间",
+        "Context": "CharactersWindow.Draw",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Characters: ",
+        "Translated": "人物：",
+        "Context": "CharactersWindow.Draw",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": ", Worlds: ",
+        "Translated": ", 世界：",
+        "Context": "CharactersWindow.Draw",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "ungelesener Brief",
+        "Translated": "未读信",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "ungelesene Briefe",
+        "Translated": "未读信件",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " unread letter",
+        "Translated": "未读信",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " non lue",
+        "Translated": "不是他",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "未読の手紙 ",
+        "Translated": "未读信",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Last visit: ",
+        "Translated": "上次访问：",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Last updated on:",
+        "Translated": "最后更新时间：",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Blacklist ",
+        "Translated": "黑名单",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": ", preventing their tracking",
+        "Translated": "，阻止他们的追踪",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Are you sure you want to blacklist this character?",
+        "Translated": "您确定要将此角色列入黑名单吗？",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "This will delete this character and prevent it from being added in the future",
+        "Translated": "这将删除该字符并防止将来添加它",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "OK",
+        "Translated": "好的",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": " has been blacklisted.",
+        "Translated": "已被列入黑名单。",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Use /altoholic unblacklist or unbl on this character to remove it from the blacklist",
+        "Translated": "对此角色使用 /altoholic unblacklist 或 unbl 将其从黑名单中删除",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Close and re-open the window to refresh list",
+        "Translated": "关闭并重新打开窗口以刷新列表",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Cancel",
+        "Translated": "取消",
+        "Context": "CharactersWindow.DrawCharacter",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Abenteuer",
+        "Translated": "冒险",
+        "Context": "CollectionWindow.DrawTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Adventure",
+        "Translated": "冒险",
+        "Context": "CollectionWindow.DrawTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Aventure",
+        "Translated": "冒险",
+        "Context": "CollectionWindow.DrawTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Personalisierung",
+        "Translated": "个性化",
+        "Context": "CollectionWindow.DrawTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Customization",
+        "Translated": "定制化",
+        "Context": "CollectionWindow.DrawTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Customisation",
+        "Translated": "定制化",
+        "Context": "CollectionWindow.DrawTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "カスタマイズシーン",
+        "Translated": "定制场景",
+        "Context": "CollectionWindow.DrawTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Orchestrions###CollectionWindow#Tabs#LifestyleTabs#Orchestrion",
+        "Translated": "管弦乐团",
+        "Context": "CollectionWindow.DrawLifestyleTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Tomes###CollectionWindow#Tabs#LifestyleTabs#Tomes",
+        "Translated": "托梅斯",
+        "Context": "CollectionWindow.DrawLifestyleTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Vista###CollectionWindow#Tabs#LifestyleTabs#Vista",
+        "Translated": "维斯塔",
+        "Context": "CollectionWindow.DrawLifestyleTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": " obtained",
+        "Translated": "获得",
+        "Context": "CollectionWindow.DrawMinions",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "No purchasable hairstyle unlocked",
+        "Translated": "未解锁可购买发型",
+        "Context": "CollectionWindow.DrawHairstyles",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "No purchasable facepaint unlocked",
+        "Translated": "未解锁可购买的脸部彩绘",
+        "Context": "CollectionWindow.DrawFacepaints",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "This character was not scanned yet",
+        "Translated": "该字符尚未被扫描",
+        "Context": "CollectionWindow.DrawVistas",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Sightseeing Log not unlocked",
+        "Translated": "观光日志未解锁",
+        "Context": "CollectionWindow.DrawVistas",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Timers",
+        "Translated": "定时器",
+        "Context": "ConfigWindow.Draw",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Credits",
+        "Translated": "制作人员",
+        "Context": "ConfigWindow.Draw",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "German",
+        "Translated": "德语",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "English",
+        "Translated": "英语",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "French",
+        "Translated": "法语",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Obtained Only###ObtainedOnly",
+        "Translated": "仅获得",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "If checked, will only display collected items in collections",
+        "Translated": "如果选中，将仅显示集合中收集的项目",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Display unobtained icons instead of non spoilery placeholder",
+        "Translated": "显示未获得的图标而不是不剧透的占位符",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Display a notification in chat when /playtime hasn't been used for more than chosen days",
+        "Translated": "当 /playtime 超过所选天数未使用时，在聊天中显示通知",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Days (default 7)###PlaytimeNotificationDays",
+        "Translated": "天（默认 7）",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": "Number of days before showing the playtime notification",
+        "Translated": "显示播放时间通知之前的天数",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Display a chat message when the character is (auto) saved",
+        "Translated": "（自动）保存角色时显示聊天消息",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Auto save Timer (default 5 mins)###AutoSaveTimer",
+        "Translated": "自动保存定时器（默认5分钟）",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": " Datumsformat",
+        "Translated": "日期格式",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Date format",
+        "Translated": "日期格式",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Format date",
+        "Translated": "设置日期格式",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "日付形式（にっぷしき）",
+        "Translated": "日期格式 (Nipushiki)",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Display an icon in character list if a character has a house that hasn't been entered for more than selected number of days",
+        "Translated": "如果角色的房屋超过所选天数未进入，则在角色列表中显示图标",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Days (default 35)###HousingLastEntryNotificationDays",
+        "Translated": "天（默认 35）",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": "Number of days before showing the housing notification",
+        "Translated": "显示住房通知之前的天数",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Enable debug messages",
+        "Translated": "启用调试消息",
+        "Context": "ConfigWindow.DrawConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Feedback/Support:",
+        "Translated": "反馈/支持：",
+        "Context": "ConfigWindow.DrawFeedback",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Dalamud discord thread",
+        "Translated": "达拉姆德不和谐线程",
+        "Context": "ConfigWindow.DrawFeedback",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Github issues",
+        "Translated": "Github 问题",
+        "Context": "ConfigWindow.DrawFeedback",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Special Thanks:",
+        "Translated": "特别鸣谢：",
+        "Context": "ConfigWindow.DrawCredits",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "NebulousByte",
+        "Translated": "模糊字节",
+        "Context": "ConfigWindow.DrawCredits",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Better Playtime's Infiziert90",
+        "Translated": "更好的游戏时间已感染 90",
+        "Context": "ConfigWindow.DrawCredits",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Daily duty's MidoriKami",
+        "Translated": "日常值班绿上",
+        "Context": "ConfigWindow.DrawCredits",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Dalamud's discord server",
+        "Translated": "Dalamud 的 Discord 服务器",
+        "Context": "ConfigWindow.DrawCredits",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Enabled Timers",
+        "Translated": "启用定时器",
+        "Context": "ConfigWindow.DrawTimerConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Completion Mode",
+        "Translated": "完成模式",
+        "Context": "ConfigWindow.DrawTimerConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.Combo"
+      },
+      {
+        "Original": "Timer Standalone Icon (/altoholic timers)",
+        "Translated": "计时器独立图标（/altoholic 计时器）",
+        "Context": "ConfigWindow.DrawTimerConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Size (default 48)###TimerIconSize",
+        "Translated": "大小（默认 48）",
+        "Context": "ConfigWindow.DrawTimerConfig",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": "Transparency (default 0.5)###TimerIconAlpha",
+        "Translated": "透明度（默认 0.5）",
+        "Context": "ConfigWindow.DrawTimerConfig",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderFloat"
+      },
+      {
+        "Original": "Due to limitation on roulette unlocking state, you need to do each roulette at least once on a character for it to show as unlocked ",
+        "Translated": "由于轮盘赌解锁状态的限制，您需要对角色至少进行一次轮盘赌才能显示为已解锁",
+        "Context": "ConfigWindow.DrawTimerRoulettesConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "in chat reminders",
+        "Translated": "在聊天提醒中",
+        "Context": "ConfigWindow.DrawTimerRoulettesConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " or ",
+        "Translated": "或者",
+        "Context": "ConfigWindow.DrawTimerRoulettesConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "for crossmark in columns to disappear",
+        "Translated": "使列中的十字标记消失",
+        "Context": "ConfigWindow.DrawTimerRoulettesConfig",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Zurücksetzung: ",
+        "Translated": "重置：",
+        "Context": "CurrenciesWindow.GetTurnIn",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " Std. ",
+        "Translated": "标准。",
+        "Context": "CurrenciesWindow.GetTurnIn",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " Min. (",
+        "Translated": "分钟。 （",
+        "Context": "CurrenciesWindow.GetTurnIn",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " Uhr)",
+        "Translated": "钟）",
+        "Context": "CurrenciesWindow.GetTurnIn",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Reset in ",
+        "Translated": "重置于",
+        "Context": "CurrenciesWindow.GetTurnIn",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Remise à zéro   : ",
+        "Translated": "重置：",
+        "Context": "CurrenciesWindow.GetTurnIn",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "heure",
+        "Translated": "小时",
+        "Context": "CurrenciesWindow.GetTurnIn",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "heures",
+        "Translated": "小时",
+        "Context": "CurrenciesWindow.GetTurnIn",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "minute",
+        "Translated": "分钟",
+        "Context": "CurrenciesWindow.GetTurnIn",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "minutes",
+        "Translated": "分钟",
+        "Context": "CurrenciesWindow.GetTurnIn",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "#Profile",
+        "Translated": "＃轮廓",
+        "Context": "DetailsWindow.DrawDetails",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "#Housing",
+        "Translated": "＃住房",
+        "Context": "DetailsWindow.DrawDetails",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "HP      ",
+        "Translated": "惠普",
+        "Context": "DetailsWindow.DrawAttributes",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "MP      ",
+        "Translated": "国会议员",
+        "Context": "DetailsWindow.DrawAttributes",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Attributes",
+        "Translated": "属性",
+        "Context": "DetailsWindow.DrawAttributes",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Strength",
+        "Translated": "力量",
+        "Context": "DetailsWindow.DrawAttributes",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Dexterity",
+        "Translated": "灵巧",
+        "Context": "DetailsWindow.DrawAttributes",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Vitality",
+        "Translated": "活力",
+        "Context": "DetailsWindow.DrawAttributes",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Intelligence",
+        "Translated": "智力",
+        "Context": "DetailsWindow.DrawAttributes",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Mind",
+        "Translated": "头脑",
+        "Context": "DetailsWindow.DrawAttributes",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Room",
+        "Translated": "房间",
+        "Context": "DetailsWindow.DrawHousing",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Chambre",
+        "Translated": "卧室",
+        "Context": "DetailsWindow.DrawHousing",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Remove",
+        "Translated": "消除",
+        "Context": "DetailsWindow.DrawHousing",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Are you sure you want to remove this housing?",
+        "Translated": "您确定要拆除该房屋吗？",
+        "Context": "DetailsWindow.DrawHousing",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "This will not prevent this housing to be added in the future if you own it",
+        "Translated": "如果您拥有该房屋，这不会阻止您将来添加该房屋",
+        "Context": "DetailsWindow.DrawHousing",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Housing removed",
+        "Translated": "外壳已拆除",
+        "Context": "DetailsWindow.DrawHousing",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Glamour plate ",
+        "Translated": "魅力盘",
+        "Context": "GearSetWindow.DrawGearSetList",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " is linked to this gearset",
+        "Translated": "链接到该齿轮组",
+        "Context": "GearSetWindow.DrawGearSetList",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Search in all inventories",
+        "Translated": "在所有库存中搜索",
+        "Context": "InventoriesWindow.DrawAll",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Item not found on any characters.\r\nCheck if inventories are available and updated.",
+        "Translated": "在任何角色上均未找到物品。\n检查库存是否可用并更新。",
+        "Context": "InventoriesWindow.DrawAll",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "#TabBar",
+        "Translated": "#标签栏",
+        "Context": "InventoriesWindow.DrawInventories",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabBar"
+      },
+      {
+        "Original": "#Amount",
+        "Translated": "＃数量",
+        "Context": "InventoriesWindow.DrawMainInventories",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.Table"
+      },
+      {
+        "Original": "The Saddlebag may be empty or open to update",
+        "Translated": "边箱可能是空的或打开以更新",
+        "Context": "InventoriesWindow.DrawMainInventories",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "The premium saddle bag is currently not available but items were put in before deactivation",
+        "Translated": "高级马鞍包目前不可用，但物品已在停用前放入",
+        "Context": "InventoriesWindow.DrawMainInventories",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Table",
+        "Translated": "桌子",
+        "Context": "InventoriesWindow.DrawInventory",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.Table"
+      },
+      {
+        "Original": "No item found. You might need open the armoire to update",
+        "Translated": "未找到任何项目。您可能需要打开衣橱才能更新",
+        "Context": "InventoriesWindow.DrawArmoire",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "No item found. You might need open the glamour dresser",
+        "Translated": "未找到任何项目。你可能需要打开魅力梳妆台",
+        "Context": "InventoriesWindow.DrawGlamourDresser",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Progress",
+        "Translated": "进步",
+        "Context": "MainWindow.Draw",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Hildibrand",
+        "Translated": "希尔德布兰德",
+        "Context": "ProgressWindow.DrawQuests",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "ヒルディブランド",
+        "Translated": "希尔迪布兰德",
+        "Context": "ProgressWindow.DrawQuests",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Rollenauftrag",
+        "Translated": "角色顺序",
+        "Context": "ProgressWindow.DrawQuests",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Role quest",
+        "Translated": "角色任务",
+        "Context": "ProgressWindow.DrawQuests",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Quête de rôle",
+        "Translated": "角色任务",
+        "Context": "ProgressWindow.DrawQuests",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "ロールクエスト",
+        "Translated": "角色任务",
+        "Context": "ProgressWindow.DrawQuests",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "episch",
+        "Translated": "史诗",
+        "Context": "ProgressWindow.DrawDuties",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "sadique",
+        "Translated": "虐待狂的",
+        "Context": "ProgressWindow.DrawDuties",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Fatal",
+        "Translated": "致命的",
+        "Context": "ProgressWindow.DrawDuties",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Ultimate",
+        "Translated": "最终的",
+        "Context": "ProgressWindow.DrawDuties",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "絶レイド",
+        "Translated": "绝袭",
+        "Context": "ProgressWindow.DrawDuties",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Chaotisch",
+        "Translated": "混乱",
+        "Context": "ProgressWindow.DrawDuties",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Chaotic",
+        "Translated": "混乱",
+        "Context": "ProgressWindow.DrawDuties",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Chaotique",
+        "Translated": "混乱",
+        "Context": "ProgressWindow.DrawDuties",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "#Table",
+        "Translated": "＃桌子",
+        "Context": "ProgressWindow.DrawDuty",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.Table"
+      },
+      {
+        "Original": "Vollendet",
+        "Translated": "完全的",
+        "Context": "ProgressWindow.DrawAllDutyLine",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Completed",
+        "Translated": "完全的",
+        "Context": "ProgressWindow.DrawAllDutyLine",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Complété",
+        "Translated": "完全的",
+        "Context": "ProgressWindow.DrawAllDutyLine",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Entsperrt",
+        "Translated": "解锁",
+        "Context": "ProgressWindow.DrawAllDutyLine",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Unlocked",
+        "Translated": "解锁",
+        "Context": "ProgressWindow.DrawAllDutyLine",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Débloqué",
+        "Translated": "畅通",
+        "Context": "ProgressWindow.DrawAllDutyLine",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Allied not completed",
+        "Translated": "联军未完成",
+        "Context": "ProgressWindow.DrawAllTribes",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "#TabBar#Tabs#Reputation",
+        "Translated": "#TabBar#标签#声誉",
+        "Context": "ProgressWindow.DrawTabs",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "#Reward#Table",
+        "Translated": "#奖励#表",
+        "Context": "ProgressWindow.DrawReward",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.Table"
+      },
+      {
+        "Original": "This character doesn't have PvP unlocked",
+        "Translated": "该角色没有解锁 PvP",
+        "Context": "PvPWindow.DrawPvP",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "This character PvP profile wasn't loaded",
+        "Translated": "该角色 PvP 资料未加载",
+        "Context": "PvPWindow.DrawPvP",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Item not found on any retainers.\r\nCheck if inventories are available and updated.",
+        "Translated": "在任何固定器上均未发现物品。\n检查库存是否可用并更新。",
+        "Context": "RetainersWindow.DrawAll",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Click on the retainer you want to unblacklist",
+        "Translated": "单击您要取消黑名单的保留人",
+        "Context": "RetainersWindow.DrawRetainerBlacklist",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " has been removed from the blacklist.",
+        "Translated": "已被移出黑名单。",
+        "Context": "RetainersWindow.DrawRetainerBlacklist",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Are you sure you want to blacklist retainer?",
+        "Translated": "您确定要将保留人列入黑名单吗？",
+        "Context": "RetainersWindow.DrawRetainers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "This will prevent this retainer to be added in the future",
+        "Translated": "这将防止将来添加此保留器",
+        "Context": "RetainersWindow.DrawRetainers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "No retainer found, please visit the retainer bell",
+        "Translated": "未找到保持器，请访问保持器铃",
+        "Context": "RetainersWindow.DrawRetainers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "#Venture",
+        "Translated": "#冒险",
+        "Context": "RetainersWindow.DrawRetainerDetails",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.Table"
+      },
+      {
+        "Original": "#Gear",
+        "Translated": "＃齿轮",
+        "Context": "RetainersWindow.DrawRetainerDetails",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.Table"
+      },
+      {
+        "Original": "Open the retainer to update the gear",
+        "Translated": "打开固定器以更新齿轮",
+        "Context": "RetainersWindow.DrawRetainerDetails",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Open the retainer to update",
+        "Translated": "打开保持器进行更新",
+        "Context": "RetainersWindow.DrawInventories",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "On the market until: ",
+        "Translated": "投放市场直至：",
+        "Context": "RetainersWindow.DrawMarket",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "#MarketTable",
+        "Translated": "#市场表",
+        "Context": "RetainersWindow.DrawMarket",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.Table"
+      },
+      {
+        "Original": "Gegenstände",
+        "Translated": "项目",
+        "Context": "RetainersWindow.DrawMarket",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Gegenstand",
+        "Translated": "目的",
+        "Context": "RetainersWindow.DrawMarket",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Selling ",
+        "Translated": "销售",
+        "Context": "RetainersWindow.DrawMarket",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "items",
+        "Translated": "项目",
+        "Context": "RetainersWindow.DrawMarket",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "item",
+        "Translated": "物品",
+        "Context": "RetainersWindow.DrawMarket",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " objet",
+        "Translated": "对象",
+        "Context": "RetainersWindow.DrawMarket",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " en vente",
+        "Translated": "出售",
+        "Context": "RetainersWindow.DrawMarket",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " found. ",
+        "Translated": "成立。",
+        "Context": "RetainersWindow.DrawMarket",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Open the retainer to update market item list",
+        "Translated": "打开保留器以更新市场项目列表",
+        "Context": "RetainersWindow.DrawMarket",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Domanischen Enklave",
+        "Translated": "多曼飞地",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Doman Enclave",
+        "Translated": "多曼飞地",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Quartier Enclavé",
+        "Translated": "飞地社区",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "ドマ町人地復興",
+        "Translated": "多玛镇民重建",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Große Maskerade",
+        "Translated": "大型化装舞会",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Masked Carnivale",
+        "Translated": "蒙面嘉年华",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Grande Mascarade",
+        "Translated": "伟大的假面舞会",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "マスクカーニバル",
+        "Translated": "面具嘉年华",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "\nTribes",
+        "Translated": "部落",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "\nTribus",
+        "Translated": "部落",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Tribes",
+        "Translated": "部落",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Last check:",
+        "Translated": "最后一次检查：",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Remaining tickets :",
+        "Translated": "剩余门票：",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Tickets :",
+        "Translated": "门票：",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Remaining attempts :",
+        "Translated": "剩余尝试：",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Die Bewertungsphase hat noch nicht begonnen.",
+        "Translated": "评估阶段尚未开始。",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Judging period has yet to begin.",
+        "Translated": "评审期尚未开始。",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "La période d'application n'a pas encore commencé.",
+        "Translated": "申请期尚未开始。",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "ファッションコンテストの応募期間はまだ始まっていません。",
+        "Translated": "时装大赛的报名期尚未开始。",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Ablaufdatum",
+        "Translated": "到期日",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Expiration date",
+        "Translated": "截止日期",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Date d'expiration",
+        "Translated": "到期日期",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Verfügbar",
+        "Translated": "可用的",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Available",
+        "Translated": "可用的",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Disponible",
+        "Translated": "可用的",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Roulette not unlocked or unlocked state unknown (do specific roulette once to update)",
+        "Translated": "轮盘未解锁或解锁状态未知（执行特定轮盘一次以更新）",
+        "Context": "TimerWindow.DrawTimers",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "No Custom Deliveries has been unlocked",
+        "Translated": "尚未解锁任何自定义交付",
+        "Context": "CustomDelivery.Draw",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "#CustomDelivery",
+        "Translated": "#定制送货",
+        "Context": "CustomDelivery.Draw",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.Table"
+      },
+      {
+        "Original": "You have not unlocked this NPC",
+        "Translated": "您还没有解锁该NPC",
+        "Context": "CustomDelivery.Draw",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Click to display rewards",
+        "Translated": "点击显示奖励",
+        "Context": "Event.DrawRewardsModal",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "As certain event do not change when reoccuring, completing them once will mark all of them done.",
+        "Translated": "由于某些事件重复发生时不会改变，因此完成一次将标记所有事件已完成。",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "For the Blunderville event, the introduction quest is used for completion.",
+        "Translated": "对于 Blunderville 事件，介绍任务用于完成。",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "2026###progressEvent#Tabs#2026",
+        "Translated": "2026年",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Heavensturn",
+        "Translated": "天逆",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Valentione's Day",
+        "Translated": "情人节",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Little Ladies' Day",
+        "Translated": "小女士节",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Hatching-tide",
+        "Translated": "孵化潮",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "The Make It Rain Campaign",
+        "Translated": "下雨活动",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Breaking Brick Mountains",
+        "Translated": "破砖山",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Yo-kai Watch: Gather One, Gather All!",
+        "Translated": "妖怪手表：集一集，集全！",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Moonfire Faire",
+        "Translated": "月火马戏团",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "The Rising",
+        "Translated": "崛起者",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "A Nocturne for Heroes",
+        "Translated": "英雄夜曲",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Blunderville",
+        "Translated": "布伦德维尔",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "All Saints' Wake",
+        "Translated": "所有圣徒的觉醒",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Keybound Brawler",
+        "Translated": "键控斗士",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "The Path Infernal",
+        "Translated": "地狱之路",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "2025###progressEvent#Tabs#2025",
+        "Translated": "2025年",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Starlight Celebration",
+        "Translated": "星光庆典",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "2024###progressEvent#Tabs#2024",
+        "Translated": "2024年",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "The Maiden's Rhapsody",
+        "Translated": "少女狂想曲",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Little Ladies' Day & Hatching-tide",
+        "Translated": "小女士节和孵化潮",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "2023###progressEvent#Tabs#2023",
+        "Translated": "2023年",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "2022###progressEvent#Tabs#2022",
+        "Translated": "2022年",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": " (2021 delayed)",
+        "Translated": "（2021 年延迟）",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "2021###progressEvent#Tabs#2021",
+        "Translated": "2021年",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Valentione's and Little Ladies' Day",
+        "Translated": "情人节和小女士节",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "2020###progressEvent#Tabs#2020",
+        "Translated": "2020年",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "2018###progressEvent#Tabs#2018",
+        "Translated": "2018年",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "The Hunt For Rathalos",
+        "Translated": "追捕火龙",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "2017###progressEvent#Tabs#2017",
+        "Translated": "2017年",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Lightning Strikes",
+        "Translated": "雷击",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Burgeoning Dread",
+        "Translated": "新兴的恐惧",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "That Old Black Magic",
+        "Translated": "古老的黑魔法",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Lightning Returns",
+        "Translated": "闪电归来",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Mog Mog-Kollektion",
+        "Translated": "莫格莫格收藏",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Moogle Treasure Trove",
+        "Translated": "莫古利宝库",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Collection Mog Mog",
+        "Translated": "莫格莫格系列",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "モグモグ★コレクション",
+        "Translated": "莫古莫古★收藏",
+        "Context": "Event.DrawQuest",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Bozja###CharactersProgressTable#All#FieldOperations#Bozja",
+        "Translated": "上帝",
+        "Context": "FieldOperations.Draw",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Current level",
+        "Translated": "当前级别",
+        "Context": "FieldOperations.DrawEureka",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Max level attained",
+        "Translated": "达到最高等级",
+        "Context": "FieldOperations.DrawEureka",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Progression###CharactersProgressTable#All#FieldOperations#Bozja#Progression",
+        "Translated": "进展",
+        "Context": "FieldOperations.DrawBozja",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Max rank attained",
+        "Translated": "达到最高等级",
+        "Context": "FieldOperations.DrawBozjaMain",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Verteidigung",
+        "Translated": "防御",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Fending",
+        "Translated": "击杀",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Protecteur",
+        "Translated": "保护的",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "ディフェンダー",
+        "Translated": "后卫",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Verstümmelns",
+        "Translated": "残害",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Maiming",
+        "Translated": "麦明",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Abatteur",
+        "Translated": "屠宰者",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "スレイヤー",
+        "Translated": "杀手",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Schlagens",
+        "Translated": "殴打",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Striking",
+        "Translated": "引人注目",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Agresseur",
+        "Translated": "侵略者",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "ストライカー",
+        "Translated": "前锋",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Zielens",
+        "Translated": "瞄准",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Aiming",
+        "Translated": "瞄准",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Pisteur",
+        "Translated": "追踪器",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "レンジャー",
+        "Translated": "护林员",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Spähens",
+        "Translated": "间谍活动",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Scouting",
+        "Translated": "侦察",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Éclaireur",
+        "Translated": "侦察",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "スカウトゴー",
+        "Translated": "侦察去",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Heilung",
+        "Translated": "治愈",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Healing",
+        "Translated": "康复",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Soigneur",
+        "Translated": "治愈者",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "ヒーラー",
+        "Translated": "治疗师",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Magie",
+        "Translated": "魔法",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Casting",
+        "Translated": "铸件",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Incantateur",
+        "Translated": "咒语者",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "キャスターリング",
+        "Translated": "脚轮环",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Bozja-Leichtmetall-Kit",
+        "Translated": "Bozja轻合金套件",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Bozjan runner's secrets",
+        "Translated": "Bozjan 跑步者的秘密",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Matériaux ultralégers pour équipement bozjien",
+        "Translated": "博智健装备超轻材料",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "ボズヤ軽量補材",
+        "Translated": "Bozya轻质辅助材料",
+        "Context": "FieldOperations.DrawBozjaExchange",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Cosmic Fortunes###CharactersProgressTable#All#TabBar#CosmicExploration#Shuffle",
+        "Translated": "宇宙财富",
+        "Context": "FieldOperations.DrawCosmicExploration",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TabItem"
+      },
+      {
+        "Original": "Potential items",
+        "Translated": "潜在项目",
+        "Context": "IshgardianRestoration.Draw",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "N/A",
+        "Translated": "不适用",
+        "Context": "Reward.DrawAllCharsHairstyle",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "This hairstyle can be learned but isn't available on this race",
+        "Translated": "这种发型可以学习，但在本次比赛中不可用",
+        "Context": "Reward.DrawAllCharsHairstyle",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Gesamtbedarf",
+        "Translated": "总要求",
+        "Context": "Reward.DrawAllCharsTotal",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Total required",
+        "Translated": "所需总计",
+        "Context": "Reward.DrawAllCharsTotal",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Total requis",
+        "Translated": "所需总计",
+        "Context": "Reward.DrawAllCharsTotal",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      }
+    ],
+    "resources": [],
+    "attributes": []
+  }
+}
