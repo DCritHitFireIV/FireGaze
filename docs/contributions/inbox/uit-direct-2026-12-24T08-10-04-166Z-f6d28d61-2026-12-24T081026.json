@@ -1,0 +1,59 @@
+{
+  "issue": "direct-2026-12-24T08-10-04-166Z-f6d28d61",
+  "receivedAt": "2026-12-24 08:10:26",
+  "author": "匿名直传",
+  "plugin": "BigNaelQuotes",
+  "fingerprint": "63caef99369e7681",
+  "packFile": "BigNaelQuotes@user-63caef.json",
+  "accepted": 4,
+  "filled": 4,
+  "overwritten": 0,
+  "kept": 0,
+  "rejected": [],
+  "payload": {
+    "type": "uit-contribution",
+    "plugin": "BigNaelQuotes",
+    "kinds": [
+      "free"
+    ],
+    "entries": [
+      {
+        "Original": "Open the configuration window",
+        "Translated": "打开配置窗口",
+        "Context": "BigNaelQuotes..ctor",
+        "Source": "ai:public-caiyun",
+        "Role": "UI",
+        "RoleReason": "→ CommandInfo.HelpMessage"
+      },
+      {
+        "Original": "Quote display duration (seconds)",
+        "Translated": "报价显示持续时间（秒）",
+        "Context": "BigNaelQuotes.DrawConfiguration",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.InputInt"
+      },
+      {
+        "Original": "Test quote (English only)",
+        "Translated": "测试报价（仅限英文）",
+        "Context": "BigNaelQuotes.DrawConfiguration",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Save and close",
+        "Translated": "保存并关闭",
+        "Context": "BigNaelQuotes.DrawConfiguration",
+        "Source": "ai:public-caiyun",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      }
+    ],
+    "resources": [],
+    "attributes": []
+  }
+}

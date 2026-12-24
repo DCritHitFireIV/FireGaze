@@ -1,0 +1,54 @@
+{
+  "issue": "direct-2026-12-24T08-10-06-146Z-34da69a6",
+  "receivedAt": "2026-12-24 08:10:27",
+  "author": "匿名直传",
+  "plugin": "BigPlayerDebuffs",
+  "fingerprint": "8f2f4ce92419ebb2",
+  "packFile": "BigPlayerDebuffs@user-8f2f4c.json",
+  "accepted": 4,
+  "filled": 4,
+  "overwritten": 0,
+  "kept": 0,
+  "rejected": [],
+  "payload": {
+    "type": "uit-contribution",
+    "plugin": "BigPlayerDebuffs",
+    "entries": [
+      {
+        "Original": "BigPlayerDebuffs",
+        "Translated": "放大玩家减益",
+        "Context": "BigPlayerDebuffs.get_Name",
+        "Source": "library",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Open config window for ",
+        "Translated": "打开配置窗口：",
+        "Context": "BigPlayerDebuffs.SetupCommands",
+        "Source": "library",
+        "Role": "UI",
+        "RoleReason": "→ CommandInfo.HelpMessage"
+      },
+      {
+        "Original": " Config",
+        "Translated": "配置",
+        "Context": "BigPlayerDebuffsConfig.DrawConfigUI",
+        "Source": "library",
+        "Role": "Ambiguous",
+        "RoleReason": "同文包含不同或未证明的用途；写入时逐位置核对"
+      },
+      {
+        "Original": "Own Buff/Debuff Scale",
+        "Translated": "自身增益/减益缩放",
+        "Context": "BigPlayerDebuffsConfig.DrawConfigUI",
+        "Source": "library",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderFloat"
+      }
+    ],
+    "resources": [],
+    "attributes": []
+  }
+}
