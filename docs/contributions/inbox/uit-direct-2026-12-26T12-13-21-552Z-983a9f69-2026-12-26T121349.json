@@ -1,0 +1,1987 @@
+{
+  "issue": "direct-2026-12-26T12-13-21-552Z-983a9f69",
+  "receivedAt": "2026-12-26 12:13:49",
+  "author": "匿名直传",
+  "plugin": "PvPAnnouncer",
+  "fingerprint": "2c1a32e0a366c1d2",
+  "packFile": "PvPAnnouncer@user-2c1a32.json",
+  "accepted": 233,
+  "filled": 233,
+  "overwritten": 0,
+  "kept": 0,
+  "rejected": [],
+  "payload": {
+    "type": "uit-contribution",
+    "plugin": "PvPAnnouncer",
+    "packName": "NPC语音播报",
+    "kinds": [
+      "free"
+    ],
+    "entries": [
+      {
+        "Original": "Over 200 new voicelines have been added! Bugs have been fixed, UI has been improved.\nNew Settings for Trust & Duty support!",
+        "Translated": "新增了超过 200 条语音台词！已修复漏洞，已改进用户界面。\n“信任与责任”支持的新设置！",
+        "Context": "PvPAnnouncerPlugin.PluginUpdateMessage",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Please use /npcannouncer, the old command /pvpannouncer will be removed soon.",
+        "Translated": "请使用/npcannouncer，旧命令/pvpannouncer即将被移除。",
+        "Context": "PvPAnnouncerPlugin.OnCommandPvP",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "un-",
+        "Translated": "不利變動",
+        "Context": "PvPAnnouncerPlugin.OnToggleMuteCommand",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "All NPC Announcers have been ",
+        "Translated": "所有NPC播音员均已",
+        "Context": "PvPAnnouncerPlugin.OnToggleMuteCommand",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "muted!",
+        "Translated": "静音",
+        "Context": "PvPAnnouncerPlugin.OnToggleMuteCommand",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " has been disabled.",
+        "Translated": "此方法已被禁用。",
+        "Context": "PvPAnnouncerPlugin.OnToggleMuteCommand",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " has been enabled.",
+        "Translated": "CARP已经启用。",
+        "Context": "PvPAnnouncerPlugin.OnToggleMuteCommand",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " does not seem to be a valid announcer. Please double check you have proper spelling and casing.",
+        "Translated": "似乎不是有效的播音员。请仔细检查拼写和大小写是否正确。",
+        "Context": "PvPAnnouncerPlugin.OnToggleMuteCommand",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Open the Config Window - Old Command! Use /npcannouncer",
+        "Translated": "打开配置窗口 - 旧命令！请使用/npcannouncer",
+        "Context": "PvPAnnouncerPlugin.LoadCommands",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ CommandInfo.HelpMessage"
+      },
+      {
+        "Original": "Open the Config Window",
+        "Translated": "打开“配置”窗口",
+        "Context": "PvPAnnouncerPlugin.LoadCommands",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ CommandInfo.HelpMessage"
+      },
+      {
+        "Original": "Toggle Mute Announcer - Supply a name to this command to toggle a specified announcer!",
+        "Translated": "切换静音播报员 - 为此命令提供一个名称，即可切换指定的播报员！",
+        "Context": "PvPAnnouncerPlugin.LoadCommands",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ CommandInfo.HelpMessage"
+      },
+      {
+        "Original": "NPCAnnouncer Configuration",
+        "Translated": "NPC播音员配置",
+        "Context": "ConfigWindow..ctor",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ 窗口标题"
+      },
+      {
+        "Original": "Test The Announcer",
+        "Translated": "测试播音员",
+        "Context": "ConfigWindow.DrawHeader",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Playing Voiceline for ",
+        "Translated": "正在播放以下角色的语音台词：",
+        "Context": "ConfigWindow.DrawHeader",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Disable Plugin",
+        "Translated": "禁用插件",
+        "Context": "ConfigWindow.DrawHeader",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Mute Announcer",
+        "Translated": "静音播报员",
+        "Context": "ConfigWindow.DrawHeader",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "NPCAnnouncer Voiceline Creation & Editing Window",
+        "Translated": "NPC播音员语音台词创建和编辑窗口",
+        "Context": "VoicelineCreationWindow..ctor",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ 窗口标题"
+      },
+      {
+        "Original": "Step 1: Character Data",
+        "Translated": "第 1 步：角色数据",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Step 2: Audio Selection",
+        "Translated": "第 2 步：选择音频",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Step 3: Text Selection",
+        "Translated": "第 3 步：选择文本",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Step 4: Announcement Data",
+        "Translated": "第 4 步：公告数据",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Step 5: Confirm Everything Looks Good",
+        "Translated": "第 5 步：确认所有信息均无误",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Step 6: Save and Reset",
+        "Translated": "第 6 步：保存并重置",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Error! The chosen announcement ID is already in use! Please pick another!",
+        "Translated": "错误！所选公告ID已在使用中！请选择其他ID！",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColoredWrapped"
+      },
+      {
+        "Original": "Important! This will OVERRIDE the current shoutcast \"",
+        "Translated": "重要提示！这将覆盖当前的Shoutcast \"",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColoredWrapped"
+      },
+      {
+        "Original": "\" for ",
+        "Translated": "对于",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColoredWrapped"
+      },
+      {
+        "Original": ". Be very sure before saving.",
+        "Translated": "。在保存之前请务必确认无误。",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColoredWrapped"
+      },
+      {
+        "Original": "Save & Close",
+        "Translated": "保存&关闭",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImguiTools.CtrlShiftButton"
+      },
+      {
+        "Original": "Press Ctrl+Shift to enable this button",
+        "Translated": "按 Ctrl+Shift 启用此按钮",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImguiTools.CtrlShiftButton"
+      },
+      {
+        "Original": "Save & Reset To Blank Character",
+        "Translated": "保存并重置为空字符",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImguiTools.CtrlShiftButton"
+      },
+      {
+        "Original": "Close Without Saving",
+        "Translated": "close without saving\n\n闭而不存",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Reset To Defaults Without Saving",
+        "Translated": "不保存，重置为默认值",
+        "Context": "VoicelineCreationWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImguiTools.CtrlShiftButton"
+      },
+      {
+        "Original": "Unique Internal Announcement ID: ",
+        "Translated": "唯一内部公告ID：",
+        "Context": "VoicelineCreationWindow.ShowAnnouncementMetadata",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Unique Internal Announcement ID",
+        "Translated": "唯一的内部公告 ID",
+        "Context": "VoicelineCreationWindow.ShowAnnouncementMetadata",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "This will be the name of the shoutcast you are creating. This is how you reference the voiceline when adding it to events. This must be unique across all voicelines. If a duplicate is encountered, one may overwrite the other.",
+        "Translated": "这将是您正在创建的Shoutcast的名称。这就是您在将语音添加到事件时引用该语音的方式。这在所有语音台词中必须是唯一的。如果遇到重复项，其中一个可能会覆盖另一个。",
+        "Context": "VoicelineCreationWindow.ShowAnnouncementMetadata",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Error! This announcement ID is already in use! Please pick another!",
+        "Translated": "错误！此公告ID已在使用中！请选择其他ID！",
+        "Context": "VoicelineCreationWindow.ShowAnnouncementMetadata",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColoredWrapped"
+      },
+      {
+        "Original": "Pick for me",
+        "Translated": "帮我选",
+        "Context": "VoicelineCreationWindow.ShowAnnouncementMetadata",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "This button makes guess at an accurate Voiceline ID. It isn't always correct, but helpful when making lots of voicelines. There must be a voiceline transcription in order to use this feature. (It uses the RAKE algorithm, not generative AI)",
+        "Translated": "此按钮用于猜测准确的语音台词ID。它并不总是正确的，但在制作大量语音台词时很有帮助。必须有语音台词转录才能使用此功能。（它使用RAKE算法，而不是生成式AI）",
+        "Context": "VoicelineCreationWindow.ShowAnnouncementMetadata",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Announcement Duration",
+        "Translated": "公告时长",
+        "Context": "VoicelineCreationWindow.ShowAnnouncementMetadata",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "This value determines how long text will stay on the screen.",
+        "Translated": "此值决定了文本在屏幕上停留的时间。",
+        "Context": "VoicelineCreationWindow.ShowAnnouncementMetadata",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Attributes:",
+        "Translated": "参战属性：",
+        "Context": "VoicelineCreationWindow.ShowAnnouncementMetadata",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Attributes are optional fields that act as filters. If an attribute is not enabled in the configuration, the voiceline will never be shown during gameplay. This is useful for if the line uses pronouns or calls ingame characters by name.",
+        "Translated": "属性是可选字段，充当筛选条件。如果在配置中未启用某个属性，则在游戏过程中绝不会显示该语音台词。如果台词使用了代词或用名字称呼游戏角色，这样做就很有用。",
+        "Context": "VoicelineCreationWindow.ShowAnnouncementMetadata",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Add Attribute",
+        "Translated": "添加属性",
+        "Context": "VoicelineCreationWindow.ShowAnnouncementMetadata",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Clear Attributes",
+        "Translated": "清除属性",
+        "Context": "VoicelineCreationWindow.ShowAnnouncementMetadata",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "You must pick one source of audio. Battle Talk and Cutscene Line link both audio and text, so they are easier to work with.",
+        "Translated": "您必须选择一个音频源。战斗对话和过场动画台词同时关联音频和文本，因此更容易处理。",
+        "Context": "VoicelineCreationWindow.ShowAudioSelection",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Battle Talk",
+        "Translated": "战斗对话",
+        "Context": "VoicelineCreationWindow.ShowAudioSelection",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Using this is the easiest, as it auto-fills style, icon, and voiceline duration.",
+        "Translated": "使用此选项最简单，因为它可以自动填充样式、图标和语音时长。",
+        "Context": "VoicelineCreationWindow.ShowAudioSelection",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Cutscene Line",
+        "Translated": "过场动画台词",
+        "Context": "VoicelineCreationWindow.ShowAudioSelection",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "This contains ALL cutscene lines filtered by character.",
+        "Translated": "其中包含按角色筛选的所有过场动画台词。",
+        "Context": "VoicelineCreationWindow.ShowAudioSelection",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Orphaned Voice Lines",
+        "Translated": "孤立语音台词",
+        "Context": "VoicelineCreationWindow.ShowAudioSelection",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Loading Orphaned voice lines. Please try again in a few moments.",
+        "Translated": "正在加载孤立的语音台词。请稍后再试。",
+        "Context": "VoicelineCreationWindow.ShowAudioSelection",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.PrintError"
+      },
+      {
+        "Original": "What is this?",
+        "Translated": "怎么了？",
+        "Context": "VoicelineCreationWindow.ShowAudioSelection",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "These voicelines are not connected to any other sheet or transcription. These are the trickiest to use, but have a lot of trust voicelines, other battle NPC's, etc. To explore through these easily, I recommend clicking on the following button to be taken to a list of all sound files in the game. This should link you to the NPC + Cutscene Dialogue, and set you to row 27060. This is where the orphaned voicelines start.",
+        "Translated": "这些语音台词未关联到任何其他工作表或转录。这些语音最难使用，但包含很多信任语音、其他战斗NPC的语音等。为了轻松浏览这些内容，我建议您点击以下按钮，跳转到游戏所有声音文件的列表。这应该会将您链接到“NPC + 过场动画对话”，并将您定位到第 27060 行。这就是无主语音台词的起始位置。",
+        "Context": "VoicelineCreationWindow.ShowAudioSelection",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "SCD Master list",
+        "Translated": "总清单",
+        "Context": "VoicelineCreationWindow.ShowAudioSelection",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Test Current Announcement",
+        "Translated": "测试当前公告",
+        "Context": "VoicelineCreationWindow.ShowObjectData",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Instance Text Data Selector",
+        "Translated": "实例文本数据选择器",
+        "Context": "VoicelineCreationWindow.ShowTextSelection",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "This selects from most instance battle text.",
+        "Translated": "此选项从大多数副本战斗文本中选择。",
+        "Context": "VoicelineCreationWindow.ShowTextSelection",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "NPC Yell Data Selector",
+        "Translated": "NPC喊话数据选择器",
+        "Context": "VoicelineCreationWindow.ShowTextSelection",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Trust/Regular NPC Speech Bubbles",
+        "Translated": "信任/普通NPC对话框",
+        "Context": "VoicelineCreationWindow.ShowTextSelection",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "I can't find the text in either of the above places!",
+        "Translated": "我在上述任何一个位置都找不到这段文字！",
+        "Context": "VoicelineCreationWindow.ShowTextSelection",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "While it is encouraged to use ingame data due to easy translation, sometimes the text isn't present. Use this field to add the transcription yourself.",
+        "Translated": "虽然由于易于翻译，建议使用游戏内数据，但有时文本并不存在。使用此字段自行添加转录内容。",
+        "Context": "VoicelineCreationWindow.ShowTextSelection",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Manually Transcribe Text",
+        "Translated": "手动转录文本",
+        "Context": "VoicelineCreationWindow.ShowTextSelection",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Filter",
+        "Translated": "籂選",
+        "Context": "VoicelineCreationWindow.ShowNpcYellSelectionPopup",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Text",
+        "Translated": "文本",
+        "Context": "VoicelineCreationWindow.ShowNpcYellSelectionPopup",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Style",
+        "Translated": "风格",
+        "Context": "VoicelineCreationWindow.ContentDirectorBattleTalkPopUp",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Icon",
+        "Translated": "标志",
+        "Context": "VoicelineCreationWindow.ContentDirectorBattleTalkPopUp",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Uh oh! You shouldn't see this! Contact the NPCAnnouncer dev!",
+        "Translated": "哎呀！你不应该看到这个！请联系NPCAnnouncer开发人员！",
+        "Context": "VoicelineCreationWindow.ContentDirectorBattleTalkPopUp",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Character Picker",
+        "Translated": "字符选择器",
+        "Context": "VoicelineCreationWindow.CutsceneLinePopup",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BeginCombo"
+      },
+      {
+        "Original": "Due to how the game stores voicelines, this character picker is in all caps. This is just cosmetic.",
+        "Translated": "由于游戏存储语音的方式，此角色选择器全部为大写。这只是外观上的变化。",
+        "Context": "VoicelineCreationWindow.CutsceneLinePopup",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Characters are now preparing. Please wait warmly.",
+        "Translated": "角色正在准备中。请耐心等待。",
+        "Context": "VoicelineCreationWindow.CutsceneLinePopup",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Select A Character!",
+        "Translated": "选择角色",
+        "Context": "VoicelineCreationWindow.CutsceneLinePopup",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Untranslated Text! Contact the NPCAnnouncer developer if you wish to contribute!",
+        "Translated": "未翻译的文本！如果您想提供帮助，请联系NPCAnnouncer的开发者！",
+        "Context": "VoicelineCreationWindow.CutsceneLinePopup",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Search for a Specific Voiceline ID",
+        "Translated": "搜索特定语音台词ID",
+        "Context": "VoicelineCreationWindow.OrphanedVoLinePopup",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Jump to Voiceline",
+        "Translated": "跳转到语音行",
+        "Context": "VoicelineCreationWindow.OrphanedVoLinePopup",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Play###OrphanedVoLinesPlay",
+        "Translated": "播放",
+        "Context": "VoicelineCreationWindow.OrphanedVoLinePopup",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Go Back And Play###OrphanedVoLinesBackward",
+        "Translated": "返回并游玩",
+        "Context": "VoicelineCreationWindow.OrphanedVoLinePopup",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Go Forward And Play###OrphanedVoLinesForward",
+        "Translated": "继续并播放",
+        "Context": "VoicelineCreationWindow.OrphanedVoLinePopup",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Name:",
+        "Translated": "姓名：",
+        "Context": "VoicelineCreationWindow.ShowCharacterData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Use Icon",
+        "Translated": "使用图标",
+        "Context": "VoicelineCreationWindow.ShowCharacterData",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Icon: ",
+        "Translated": "图标：",
+        "Context": "VoicelineCreationWindow.ShowCharacterData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Style 0 is for dialogue, Style 6 is the default linkshell/announcement box, Style 7 is black and rounded, and Style 11 is blue and sleek.",
+        "Translated": "样式0用于对话，样式6是默认的联络珍珠/公告框，样式7是黑色圆角样式，样式11是蓝色光滑样式。",
+        "Context": "VoicelineCreationWindow.ShowCharacterData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Close Without Selecting###ClosePopupButton",
+        "Translated": "关闭而不选择",
+        "Context": "VoicelineCreationWindow.ClosePopupButton",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Welcome to NPC Announcer! This plugin will take many NPC's and put them into your game! \nPlease contact .spider in the Dalamud Discord for feedback or suggestions!",
+        "Translated": "欢迎使用NPC播报器！此插件会将许多NPC带入您的游戏！ \n如有反馈或建议，请在Dalamud Discord中联系.spider！",
+        "Context": "AboutTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Attributions",
+        "Translated": "归因",
+        "Context": "AboutTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "DeathRecap, VFXEditor, OofPlugin",
+        "Translated": "死亡回放、特效编辑器、Oof插件",
+        "Context": "AboutTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BulletText"
+      },
+      {
+        "Original": "Mutant Standard for the plugin icon (CC BY-NC-SA) - https://mutant.tech",
+        "Translated": "插件图标的变异标准（CC BY-NC-SA） - https://mutant.tech",
+        "Context": "AboutTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BulletText"
+      },
+      {
+        "Original": "Export Custom Values for a Single Character",
+        "Translated": "导出单个字符的自定义值",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Select Character to Export:",
+        "Translated": "选择要导出的角色：",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Export Custom Shoutcasts",
+        "Translated": "导出自定义 Shoutcast",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Export Shoutcast Mapping",
+        "Translated": "导出 Shoutcast 映射",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Export Both",
+        "Translated": "导出两者",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Import From Clipboard",
+        "Translated": "从剪切板导入",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Successfully Imported ",
+        "Translated": "已成功导入",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " voicelines and mapping for ",
+        "Translated": "语音台词和映射，用于",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " events!",
+        "Translated": "活动",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Error: ",
+        "Translated": "错误",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ Notification.set_Content"
+      },
+      {
+        "Original": "Error Importing Clipboard Data!",
+        "Translated": "导入剪贴板数据时出错！",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ Notification.set_Title"
+      },
+      {
+        "Original": "Voiceline Import Options:",
+        "Translated": "语音行导入选项：",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Import and Override Duplicate Voicelines (Default)",
+        "Translated": "导入并覆盖重复的语音（默认）",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.RadioButton"
+      },
+      {
+        "Original": "Don't import Duplicate Voicelines",
+        "Translated": "请勿导入重复的语音台词",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.RadioButton"
+      },
+      {
+        "Original": "Event Mapping Import Options:",
+        "Translated": "事件映射导入选项：",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Combine Event Mapping (Default)",
+        "Translated": "合并事件映射（默认）",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.RadioButton"
+      },
+      {
+        "Original": "Preserve Existing Event Mapping",
+        "Translated": "保留现有事件映射",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.RadioButton"
+      },
+      {
+        "Original": "If you have made modifications to an event, this option will ensure that the import does not touch those modifications.",
+        "Translated": "如果您对活动进行了修改，此选项将确保导入不会影响这些修改。",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Override Existing Event Mapping",
+        "Translated": "覆盖现有事件映射",
+        "Context": "ShareTab.ShowImportExport",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.RadioButton"
+      },
+      {
+        "Original": "Copied!",
+        "Translated": "已复制！",
+        "Context": "ShareTab.CopyValues",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ Notification.set_Title"
+      },
+      {
+        "Original": "Successfully copied to the clipboard!",
+        "Translated": "SQL已成功复制到剪贴板！",
+        "Context": "ShareTab.CopyValues",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ Notification.set_Content"
+      },
+      {
+        "Original": "- In order for the plugin to play a voiceline, it needs an audio file and a text transcription.",
+        "Translated": "- 为了让插件播放语音，它需要一个音频文件和一个文本转录。",
+        "Context": "CreateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "- While some voice line audio is transcribed neatly, most audio is independent from its transcription.",
+        "Translated": "- 虽然有些语音台词的音频被整齐地转录，但大多数音频都与其转录内容无关。",
+        "Context": "CreateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "- We must connect the dots ourselves in order to create a full shoutcast that the plugin can use.",
+        "Translated": "- 我们必须自己将各点连接起来，以便创建插件可以使用的完整Shoutcast。",
+        "Context": "CreateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Shoutcast creation can be done here:",
+        "Translated": "您可以在此处创建Shoutcast：",
+        "Context": "CreateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Create Shoutcasts",
+        "Translated": "创建 Shoutcast",
+        "Context": "CreateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Once we have created a few shoutcasts, we must \"map\" the shoutcast to an associated event. This allows the plugin to select it when an event is triggered.\nThis can be done in the Assign tab.",
+        "Translated": "创建几个Shoutcast后，我们必须将Shoutcast“映射”到关联的赛事。这样，当事件被触发时，插件就可以选择它。\n这可以在“分配”选项卡中完成。",
+        "Context": "CreateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Reset Custom Voicelines",
+        "Translated": "重置自定义语音台词",
+        "Context": "CreateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImguiTools.CtrlShiftButton"
+      },
+      {
+        "Original": "Reset Custom Voicelines!",
+        "Translated": "重置自定义语音台词！",
+        "Context": "CreateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Announcer Filter",
+        "Translated": "播音员筛选条件",
+        "Context": "LibraryTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Text Filter",
+        "Translated": "文本筛选",
+        "Context": "LibraryTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Voiceline ID",
+        "Translated": "语音台词 ID",
+        "Context": "LibraryTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Name",
+        "Translated": "姓名。。。",
+        "Context": "LibraryTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Current Language: ",
+        "Translated": "当前语言：",
+        "Context": "TranslateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Pick an Announcer and a Voiceline:",
+        "Translated": "选择播音员和语音：",
+        "Context": "TranslateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "No lines need to be translated for the chosen language! Either change your settings or pick another announcer!",
+        "Translated": "所选语言没有需要翻译的台词！请更改您的设置或选择其他播音员！",
+        "Context": "TranslateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Name: ",
+        "Translated": "姓名：",
+        "Context": "TranslateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Play Sound",
+        "Translated": "播放声音",
+        "Context": "TranslateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Enter a translation:",
+        "Translated": "输入翻译：",
+        "Context": "TranslateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Apply Translation",
+        "Translated": "应用翻译",
+        "Context": "TranslateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Current translation: ",
+        "Translated": "当前翻译：",
+        "Context": "TranslateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Copy All Translations to Clipboard",
+        "Translated": "将所有翻译复制到剪贴板",
+        "Context": "TranslateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Copied all translations to the clipboard!",
+        "Translated": "已将所有翻译复制到剪贴板！",
+        "Context": "TranslateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Clear All Translations",
+        "Translated": "清除所有翻译",
+        "Context": "TranslateTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImguiTools.CtrlShiftButton"
+      },
+      {
+        "Original": "Who Should React to your gameplay?",
+        "Translated": "谁应该对您的游戏玩法做出反应？",
+        "Context": "AnnouncerSettingsTab.DrawAnnouncerToggles",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Use Voice Lines with the following attributes: ",
+        "Translated": "使用具有以下属性的语音台词：",
+        "Context": "AnnouncerSettingsTab.DrawAnnouncerToggles",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "These values allow announcers to use voice lines usually reserved for specific people. For example, \nMetem may say \"The Honey B. Lovely show has begun!\" if Honey B. Lovely is enabled.",
+        "Translated": "这些值允许播音员使用通常专用于特定人物的语音台词。例如， \n如果启用了Honey B. Lovely，Metem可能会说“Honey B. Lovely的表演开始了！”。",
+        "Context": "AnnouncerSettingsTab.DrawAnnouncerToggles",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Test Current Announcer Selection",
+        "Translated": "测试当前播报员选择",
+        "Context": "AnnouncerSettingsTab.TestAnnouncerButton",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "If you use a language other than english, this determines if you want to hear voicelines that mention mahjong terms.\nThis has no effect on English voicelines",
+        "Translated": "如果您使用的语言不是英语，此选项将决定您是否希望听到提及麻将术语的语音。\n这不会影响英语语音。",
+        "Context": "AnnouncerSettingsTab.DoAttribute",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Minimum delay between announcements",
+        "Translated": "公告之间的最短间隔时间",
+        "Context": "FrequencySettingsTab.DrawFrequency",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Announcement Frequency",
+        "Translated": "公告频率",
+        "Context": "FrequencySettingsTab.DrawFrequency",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "This controls the chance of announcing any given event.",
+        "Translated": "这可以控制宣布任何特定事件的可能性。",
+        "Context": "FrequencySettingsTab.DrawFrequency",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Announcement Delay",
+        "Translated": "公告延迟",
+        "Context": "FrequencySettingsTab.DrawFrequency",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Sometimes this plugin triggers a split-second too early. This setting adds a very minor delay which should prevent announcements before an action finishes.",
+        "Translated": "有时，此插件会提前一小会儿触发。此设置会增加极短的延迟，从而避免在操作完成前发出通知。",
+        "Context": "FrequencySettingsTab.DrawFrequency",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Unique Lines Before a repeat",
+        "Translated": "重复前的唯一行数",
+        "Context": "FrequencySettingsTab.DrawFrequency",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Unique Events Before a repeat",
+        "Translated": "重复前的唯一事件",
+        "Context": "FrequencySettingsTab.DrawFrequency",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Event Repeat Timeout",
+        "Translated": "事件重复超时",
+        "Context": "FrequencySettingsTab.DrawFrequency",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Even if other events haven't occured yet, a repeat can be heard after this many minutes.",
+        "Translated": "即使其他事件尚未发生，在这么多分钟后也会听到重复。",
+        "Context": "FrequencySettingsTab.DrawFrequency",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Voiceline Repeat Timeout",
+        "Translated": "语音线路重复超时",
+        "Context": "FrequencySettingsTab.DrawFrequency",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Even if other voice lines haven't played yet, a repeat can be heard after this many minutes.",
+        "Translated": "即使其他语音台词尚未播放，在这么多分钟后仍会听到重复的台词。",
+        "Context": "FrequencySettingsTab.DrawFrequency",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Reset Above Values to Default",
+        "Translated": "将上述值重置为默认值",
+        "Context": "FrequencySettingsTab.DrawFrequency",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImguiTools.CtrlShiftButton"
+      },
+      {
+        "Original": "Where should announcers be heard?",
+        "Translated": "应该在哪里听到播音员的声音？",
+        "Context": "GeneralSettingsTab.DrawMainToggles",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Should Announcers be disabled anywhere within PVE Instances?",
+        "Translated": "是否应在PVE副本的任何地方禁用播报员？",
+        "Context": "GeneralSettingsTab.DrawMainToggles",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "How Should Duty Support be handled?",
+        "Translated": "应如何处理值班支持？",
+        "Context": "GeneralSettingsTab.DrawMainToggles",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Additional Behavior",
+        "Translated": "其他行为",
+        "Context": "GeneralSettingsTab.DrawMainToggles",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Should Announcers react to other players?",
+        "Translated": "解说员是否应该对其他选手做出反应？",
+        "Context": "GeneralSettingsTab.DrawMainToggles",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "How should these announcements be displayed?",
+        "Translated": "应如何显示这些公告？",
+        "Context": "GeneralSettingsTab.DrawMainToggles",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "During PvP",
+        "Translated": "在PvP期间",
+        "Context": "GeneralSettingsTab.DrawYap",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "During PvE",
+        "Translated": "在PvE期间",
+        "Context": "GeneralSettingsTab.DrawYap",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "In Overworld Areas",
+        "Translated": "在主世界区域",
+        "Context": "GeneralSettingsTab.DrawYap",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "React to my party in PvP",
+        "Translated": "对我的PvP队伍做出反应",
+        "Context": "GeneralSettingsTab.DrawReact",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "React to my party in PvE",
+        "Translated": "对我的 PvE 队伍做出反应",
+        "Context": "GeneralSettingsTab.DrawReact",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Allow comments on critical hits during PvE",
+        "Translated": "允许在PvE期间对暴击进行评论",
+        "Context": "GeneralSettingsTab.DrawDisplay",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Warning, this may make announcers extra chatty depending on your settings",
+        "Translated": "警告：根据您的设置，这可能会使播报员更加健谈",
+        "Context": "GeneralSettingsTab.DrawDisplay",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Show Announcer Portrait",
+        "Translated": "显示播报员头像",
+        "Context": "GeneralSettingsTab.DrawDisplay",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Notify when Voice Volume is muted",
+        "Translated": "语音音量静音时通知",
+        "Context": "GeneralSettingsTab.DrawDisplay",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Hide Battle Text",
+        "Translated": "隐藏战斗文本",
+        "Context": "GeneralSettingsTab.DrawDisplay",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "PVE Duties are disabled. Announcers will not play anywhere in PVE.",
+        "Translated": "PVE任务已禁用。播报员不会在任何PVE中播放。",
+        "Context": "GeneralSettingsTab.DrawContentRestrictionSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": " areas disabled",
+        "Translated": "已禁用区域",
+        "Context": "GeneralSettingsTab.DrawContentRestrictionSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BeginCombo"
+      },
+      {
+        "Original": "Dungeons",
+        "Translated": "地下城",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Guildhests",
+        "Translated": "公会任务",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Trials",
+        "Translated": "试炼挑战",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Raids (Normal and Savage)",
+        "Translated": "团本（普通和史诗）",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Quest Battles",
+        "Translated": "任务战斗",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Treasure Dungeons",
+        "Translated": "宝藏地牢",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Ocean Fishing and the Diadem",
+        "Translated": "海上垂钓与皇冠",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Gold Saucer",
+        "Translated": "黄金圆盘",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Deep Dungeons",
+        "Translated": "深渊地牢",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Masked Carnivale",
+        "Translated": "面具嘉年华",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Ultimate Raids",
+        "Translated": "终极突袭",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Save the Queen",
+        "Translated": "天佑女王",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Variant and Criterion Dungeons",
+        "Translated": "变体和标准地牢",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Chaotic Alliance Raids",
+        "Translated": "混沌联盟突袭",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Occult Crescent",
+        "Translated": "神秘新月",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Beastmaster Duties",
+        "Translated": "驯兽师职责",
+        "Context": "GeneralSettingsTab.GetContentTypeName",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Play Voicelines from Trust NPC's while in Duty Support",
+        "Translated": "在职责支援模式下播放信赖NPC的语音",
+        "Context": "GeneralSettingsTab.DrawDutySupportSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "NPCAnnouncer will play voicelines from characters announcers you have selected when in Trust/Duty Support.",
+        "Translated": "NPC播报员会在信任/任务支援中播放您所选角色播报员的语音。",
+        "Context": "GeneralSettingsTab.DrawDutySupportSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Play Trust voicelines regardless of Selected Announcers",
+        "Translated": "无论选择的播报员是谁，都播放信任语音",
+        "Context": "GeneralSettingsTab.DrawDutySupportSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "NPCAnnouncer will play trust voicelines even when they haven't been explicitly selected.",
+        "Translated": "即使未明确选择，NPCAnnouncer 也会播放信任语音。",
+        "Context": "GeneralSettingsTab.DrawDutySupportSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Only Play Voicelines of Trusts that have been selected while in Duty Support.",
+        "Translated": "仅播放在职责支援中已选定的信赖语音。",
+        "Context": "GeneralSettingsTab.DrawDutySupportSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "You must still select announcers. If you want all trusts, enable the above setting as well.",
+        "Translated": "您仍必须选择播音员。如果您想要所有信任，也请启用上述设置。",
+        "Context": "GeneralSettingsTab.DrawDutySupportSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Announcer Spoken Language:",
+        "Translated": "播音员口语语言：",
+        "Context": "LanguageSettingsTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Announcer Written Language:",
+        "Translated": "播音员书面语言：",
+        "Context": "LanguageSettingsTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Due to how the plugin works, some voice lines do not have text equivalents in game. (specifically Mahjong Lines and Encrypted Voicelines from M12S). They have been manually transcribed to English. If you wish to help translate them to different languages, please contact the Plugin Developer.",
+        "Translated": "由于插件的工作方式，一些语音台词在游戏中没有对应的文本。（具体来说是麻将台词和M12S的加密语音台词）。这些语音已被手动转录为英文。如果您希望帮助将它们翻译成其他语言，请联系插件开发者。",
+        "Context": "LanguageSettingsTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Enable & Disable Events",
+        "Translated": "启用/禁用事件",
+        "Context": "EventsTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Enabled Events:",
+        "Translated": "已启用的事件：",
+        "Context": "EventsTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Disable",
+        "Translated": "禁用",
+        "Context": "EventsTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Disabled Events:",
+        "Translated": "已禁用事件：",
+        "Context": "EventsTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Enable",
+        "Translated": "启用",
+        "Context": "EventsTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Event Tester###Testerheader",
+        "Translated": "活动测试员",
+        "Context": "EventsTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Event Queue###QueueHeader",
+        "Translated": "事件队列",
+        "Context": "EventsTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Event Tester",
+        "Translated": "活动测试员",
+        "Context": "EventsTab.EventTester",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "This Simulates these events happening in real pvp, using your configuration settings (except for cooldown between announcements.",
+        "Translated": "这会使用您的配置设置（除公告之间的冷却时间外）模拟这些事件在真实PVP中发生的情况。",
+        "Context": "EventsTab.EventTester",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Here are the last 10 triggered events and their voicelines:",
+        "Translated": "以下是最近触发的 10 个事件及其语音：",
+        "Context": "EventsTab.EventQueue",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Event Selector:",
+        "Translated": "事件选择器",
+        "Context": "AssignTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Character Filter",
+        "Translated": "字符筛选器",
+        "Context": "AssignTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Error! Something is wrong and you have no shoutcasters available! Contact the developer!",
+        "Translated": "错误！出错了，您没有可用的解说员！请联系开发者！",
+        "Context": "AssignTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Current Voicelines:",
+        "Translated": "当前语音台词：",
+        "Context": "AssignTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "No Voicelines for ",
+        "Translated": "没有语音台词：",
+        "Context": "AssignTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": " are present in this event. Add one?",
+        "Translated": "已参加此活动。要添加一个吗？",
+        "Context": "AssignTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Test Selected Shout###CurrentShoutTest",
+        "Translated": "测试所选喊话",
+        "Context": "AssignTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Remove Voiceline",
+        "Translated": "删除语音行",
+        "Context": "AssignTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Available Voicelines:",
+        "Translated": "可用语音台词：",
+        "Context": "AssignTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Test Selected Shout###OtherShoutTest",
+        "Translated": "测试所选喊话",
+        "Context": "AssignTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Add Voiceline",
+        "Translated": "添加语音台词",
+        "Context": "AssignTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Reset Custom Mapping",
+        "Translated": "重置自定义映射",
+        "Context": "AssignTab.DrawContent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImguiTools.CtrlShiftButton"
+      },
+      {
+        "Original": "Reset Custom Mapping!",
+        "Translated": "重置自定义映射！",
+        "Context": "AssignTab.DrawContent",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Voice Volume Error!",
+        "Translated": "语音音量错误！",
+        "Context": "PlayerStateTracker.CheckSoundState",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ Notification.set_Title"
+      },
+      {
+        "Original": "Voice Volume is muted!",
+        "Translated": "语音音量已静音！",
+        "Context": "PlayerStateTracker.CheckSoundState",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ Notification.set_MinimizedText"
+      },
+      {
+        "Original": "Your voice volume is either muted or set to zero! You will be unable to hear the announcer until this is fixed!",
+        "Translated": "您的语音音量已静音或设置为零！在解决此问题之前，您将无法听到播音员的声音！",
+        "Context": "PlayerStateTracker.CheckSoundState",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ Notification.set_Content"
+      },
+      {
+        "Original": "Saved Shoutcast from ",
+        "Translated": "已保存来自的 Shoutcast",
+        "Context": "VoicelineCreationController.SaveToConfigAndRegister",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": " with ID ",
+        "Translated": "包括編號",
+        "Context": "VoicelineCreationController.SaveToConfigAndRegister",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IChatGui.Print"
+      },
+      {
+        "Original": "Issue rendering icon!",
+        "Translated": "渲染图标时出现问题！",
+        "Context": "VoicelineCreationViewer.ShowCharacterData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "No Icon Selected!",
+        "Translated": "未选中图标",
+        "Context": "VoicelineCreationViewer.ShowCharacterData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Style: ",
+        "Translated": "风格:",
+        "Context": "VoicelineCreationViewer.ShowCharacterData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Chosen Sound Path: ",
+        "Translated": "所选声音路径：",
+        "Context": "VoicelineCreationViewer.ShowSelectedAudio",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Battle Talk Row: ",
+        "Translated": "战斗对话行：",
+        "Context": "VoicelineCreationViewer.ShowSelectedAudio",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Cutscene Line: ",
+        "Translated": "过场动画台词：",
+        "Context": "VoicelineCreationViewer.ShowSelectedAudio",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Text Transcription: ",
+        "Translated": "文本转录：",
+        "Context": "VoicelineCreationViewer.ShowSelectedText",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "NPC Yell: ",
+        "Translated": "NPC喊话：",
+        "Context": "VoicelineCreationViewer.ShowSelectedText",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Text: ",
+        "Translated": "文本：",
+        "Context": "VoicelineCreationViewer.ShowSelectedText",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Text Data Row: ",
+        "Translated": "文本数据行：",
+        "Context": "VoicelineCreationViewer.ShowSelectedText",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Shoutcast ID: ",
+        "Translated": "Shoutcast ID：",
+        "Context": "VoicelineCreationViewer.ShowMetadata",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Shoutcast Duration: ",
+        "Translated": "Shoutcast 持续时间：",
+        "Context": "VoicelineCreationViewer.ShowMetadata",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Shoutcast Attributes:",
+        "Translated": "Shoutcast 属性：",
+        "Context": "VoicelineCreationViewer.ShowMetadata",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "No Attributes Selected.",
+        "Translated": "未选择属性。",
+        "Context": "VoicelineCreationViewer.ShowMetadata",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Raw Data (For Nerds):",
+        "Translated": "原始数据（面向极客）：",
+        "Context": "VoicelineCreationViewer.ShowObject",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      }
+    ],
+    "resources": [],
+    "attributes": []
+  }
+}
