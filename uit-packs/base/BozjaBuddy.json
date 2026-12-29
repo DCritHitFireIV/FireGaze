@@ -1061,6 +1061,902 @@
       "RoleReason": "→ ImGui.TextColored",
       "Translated": "未知",
       "Source": "library"
+    },
+    {
+      "Original": "<!> Error updating stats due to internal game changes!",
+      "Context": "System.Void BozjaBuddy.Windows.CharStatsWindow::Draw_CharStatsCompact(BozjaBuddy.Plugin)",
+      "Role": "UI",
+      "Translated": "<!> 游戏内部发生变更，无法更新统计数据！",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "But I'll have to grind for stuff to run, right?",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "可是，我得先刷些道具才能参加吧？",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This is overwhelming. Where do I even start?",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "内容太多了，我该从哪儿开始？",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Out of respect, we ask our users to AVOID mentioning this plugin in any community.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "出于对各社区的尊重，请勿在任何社区提及本插件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "NA region",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Communities()",
+      "Role": "UI",
+      "Translated": "北美地区",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "ASIA region",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Communities()",
+      "Role": "UI",
+      "Translated": "亚洲地区",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "These are merely for references. Prioritize your host's instructions! POV playlist:",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_SlimeGolem()",
+      "Role": "UI",
+      "Translated": "以下视频仅供参考，请以活动组织者的指示为准！第一视角视频列表：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "POV example:",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Dahu()",
+      "Role": "UI",
+      "Translated": "第一视角示例：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Sword example:",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_TrinityAvowed()",
+      "Role": "UI",
+      "Translated": "剑形态示例：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "POV #2:",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Stygimoloch()",
+      "Role": "UI",
+      "Translated": "第一视角 2：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This plugin is not affiliated with any community or website in any way. All content included in this plugin is NOT created/owned by the dev; they are community-effort.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Credit()",
+      "Role": "UI",
+      "Translated": "本插件与任何社区或网站均无关联。插件内容均由社区协力提供，开发者并非内容的创作者或权利人。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "We owe our thanks to the creators of the infographic in this section:",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Credit()",
+      "Role": "UI",
+      "Translated": "感谢本节信息图的创作者：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "And many others that we unfortunately couldn't find out, but nevertheless very much appreciate!",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Credit()",
+      "Role": "UI",
+      "Translated": "还要感谢许多未能查明姓名的贡献者！",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "1. [Alt] to toggle alternative layout while plugin's main window is focused.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.GeneralSection::DrawHelper(BozjaBuddy.Plugin)",
+      "Role": "UI",
+      "Translated": "1. 插件主窗口处于焦点时，按 [Alt] 切换布局。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "1. Any website or communities mentioned in this plugin do not sponsor or affiliated with the plugin in anyway.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.GeneralSection::DrawHelper(BozjaBuddy.Plugin)",
+      "Role": "UI",
+      "Translated": "1. 本插件提及的任何网站或社区均未赞助本插件，也与本插件无关联。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "3. The plugin is designed with convenience in mind. However, if anything feels intrusive to you, feel free to let us know.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.GeneralSection::DrawHelper(BozjaBuddy.Plugin)",
+      "Role": "UI",
+      "Translated": "3. 本插件旨在简化操作。如果有任何功能让你感到被打扰，欢迎反馈。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "5. Technical issues can be sent through Dalamud's feedback function.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.GeneralSection::DrawHelper(BozjaBuddy.Plugin)",
+      "Role": "UI",
+      "Translated": "5. 技术问题可通过 Dalamud 的反馈功能提交。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "<hover to view>",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.LostActionTableSection::DrawTableContent(System.Collections.Generic.List`1<System.Int32>)",
+      "Role": "UI",
+      "Translated": "<悬停查看>",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- This plugin mainly serves as a checklist for your relic progress.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "- 可用本插件的清单跟踪义军武器的强化进度。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Players will be doing two things throughout the Bozja content:",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "在博兹雅相关内容中，玩家要做两件事：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- All steps must be done synced, and can be done using any class and any gear/weapon.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "- 所有步骤都必须在同步模式下完成，职业、装备和武器不限。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "2. Grab these 3 following quests:",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "2. 接取以下三个任务：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "<!> Stats not found! Requires character being in Bozja/Zadnor/Delubrum at least once.",
+      "Context": "System.Void BozjaBuddy.Windows.CharStatsWindow::Draw_CharStatsCompact(BozjaBuddy.Plugin)",
+      "Role": "UI",
+      "Translated": "<!> 未找到统计数据！该角色须至少进入过一次南方博兹雅战线、扎杜诺尔高原或女王古殿。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Suggestions/inquiries please forward to XIVLauncher's discord > Plugin-help-forum > Bozja-buddy.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.GeneralSection::DrawHelper(BozjaBuddy.Plugin)",
+      "Role": "UI",
+      "Translated": "如有建议或疑问，请到 XIVLauncher 的 Discord，在 Plugin-help-forum 下的 Bozja-buddy 中留言。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "A. Loadout",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.LoadoutTableSection::DrawOverlayBar(BozjaBuddy.Plugin,System.Collections.Generic.Dictionary`2<System.String,Dalamud.Bindings.ImGui.ImGuiTextFilterPtr>,System.Collections.Generic.Dictionary`2<System.String,System.Int32>,System.Nullable`1<System.Single>,System.Boolean)",
+      "Role": "UI",
+      "Translated": "A. 配装",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Castrum Lacus Litore",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_LawsOrder()",
+      "Role": "UI",
+      "Translated": "帝国湖岸堡",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Delubrum Reginae",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_LawsOrder()",
+      "Role": "UI",
+      "Translated": "女王古殿",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Header",
+      "Context": "BozjaBuddy.GUI.NodeGraphViewer.NodeInteractionFlags BozjaBuddy.GUI.NodeGraphViewer.Node::DrawNodeEditPU_Fields()",
+      "Role": "UI",
+      "Translated": "标题",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "1. All UI features for this section.",
+      "Context": "System.Boolean BozjaBuddy.Windows.ConfigWindow::DrawTabUiHint()",
+      "Role": "UI",
+      "Translated": "1. 本页的全部界面功能。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "1.1 Only click-able if the M&R window is focused.",
+      "Context": "System.Boolean BozjaBuddy.Windows.ConfigWindow::DrawTabUiHint()",
+      "Role": "UI",
+      "Translated": "1.1 仅当 M&R 窗口处于焦点时可点击。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "2. Draw a rectangle as a reminder to keep Recruting window open.",
+      "Context": "System.Boolean BozjaBuddy.Windows.ConfigWindow::DrawTabUiHint()",
+      "Role": "UI",
+      "Translated": "2. 用矩形提示框提醒你保持招募窗口开启。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[A] Alert for all actions",
+      "Context": "System.Void BozjaBuddy.Windows.ConfigWindow::Draw_CacheAlertConfig(BozjaBuddy.Plugin,BozjaBuddy.Configuration,Dalamud.Bindings.ImGui.ImGuiTextFilterPtr,Dalamud.Bindings.ImGui.ImGuiTextFilterPtr)",
+      "Role": "UI",
+      "Translated": "[A] 提醒所有失传技能",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[B] Alert for specific actions",
+      "Context": "System.Void BozjaBuddy.Windows.ConfigWindow::Draw_CacheAlertConfig(BozjaBuddy.Plugin,BozjaBuddy.Configuration,Dalamud.Bindings.ImGui.ImGuiTextFilterPtr,Dalamud.Bindings.ImGui.ImGuiTextFilterPtr)",
+      "Role": "UI",
+      "Translated": "[B] 提醒指定失传技能",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[C] Actions to ignore",
+      "Context": "System.Void BozjaBuddy.Windows.ConfigWindow::Draw_CacheAlertConfig(BozjaBuddy.Plugin,BozjaBuddy.Configuration,Dalamud.Bindings.ImGui.ImGuiTextFilterPtr,Dalamud.Bindings.ImGui.ImGuiTextFilterPtr)",
+      "Role": "UI",
+      "Translated": "[C] 忽略的失传技能",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "1. Most UI features for this section.",
+      "Context": "System.Void BozjaBuddy.Windows.ConfigWindow::DrawTabUiHint_LostFindCacheSection(BozjaBuddy.Plugin,System.Nullable`1<System.Single>,System.Single)",
+      "Role": "UI",
+      "Translated": "1. 本页的大部分界面功能。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "2. Toolbar.",
+      "Context": "System.Void BozjaBuddy.Windows.ConfigWindow::DrawTabUiHint_LostFindCacheSection(BozjaBuddy.Plugin,System.Nullable`1<System.Single>,System.Single)",
+      "Role": "UI",
+      "Translated": "2. 工具栏。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "3. Loadout miniview.",
+      "Context": "System.Void BozjaBuddy.Windows.ConfigWindow::DrawTabUiHint_LostFindCacheSection(BozjaBuddy.Plugin,System.Nullable`1<System.Single>,System.Single)",
+      "Role": "UI",
+      "Translated": "3. 失传技能方案预览。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "4. Text filters ",
+      "Context": "System.Void BozjaBuddy.Windows.ConfigWindow::DrawTabUiHint_LostFindCacheSection(BozjaBuddy.Plugin,System.Nullable`1<System.Single>,System.Single)",
+      "Role": "UI",
+      "Translated": "4. 文本筛选 ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "5. Loadout filters ",
+      "Context": "System.Void BozjaBuddy.Windows.ConfigWindow::DrawTabUiHint_LostFindCacheSection(BozjaBuddy.Plugin,System.Nullable`1<System.Single>,System.Single)",
+      "Role": "UI",
+      "Translated": "5. 失传技能方案筛选 ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "6. Refresh rate ",
+      "Context": "System.Void BozjaBuddy.Windows.ConfigWindow::DrawTabUiHint_LostFindCacheSection(BozjaBuddy.Plugin,System.Nullable`1<System.Single>,System.Single)",
+      "Role": "UI",
+      "Translated": "6. 刷新频率 ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "7. Auto Role-filter.",
+      "Context": "System.Void BozjaBuddy.Windows.ConfigWindow::DrawTabUiHint_LostFindCacheSection(BozjaBuddy.Plugin,System.Nullable`1<System.Single>,System.Single)",
+      "Role": "UI",
+      "Translated": "7. 按职能自动筛选。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[Shift+LMB/RMB] on action's icon to add/remove action from loadout",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.AuxiliaryViewerSection::DrawTabHeaderLoadout(BozjaBuddy.Data.GeneralObject)",
+      "Role": "UI",
+      "Translated": "按住 Shift 并左击或右击失传技能图标，即可将其加入方案或从方案中移除。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- Three hours of farming are prob sufficient for 3-5 runs. A clear is usually before 15 runs.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "- 通常刷约三小时就够参加 3 至 5 次，一般不到 15 次就能通关。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- No parse, no hardcore raiding experience required.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "- 无需提供战斗统计成绩，也无需高难副本经验。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- Don't hesitate to DC travel between communities. Just make sure to stick with your static til the end, even if you've already cleared in another group!",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "- 可以跨大区参加不同社群的活动。即使已随另一队通关，也请跟自己的固定队打到最后！",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- This plugin is not affiliated with any community or website. All content included in this plugin is NOT created/owned by the dev; they are community-effort.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "- 本插件与任何社群或网站均无关联。所有内容均由社群共同提供，开发者并非创作者或权利人。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- Typically, there are three types of run: Static, Anyprog, and Reclear.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Communities()",
+      "Role": "UI",
+      "Translated": "- 常见有三类队伍：固定队、任意进度队、通关复刷队。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "2. No content in this plugin is created/owned by the devs. Any issues related to ownership or validity of community-created content, such as recommended loadouts; please let us know.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.GeneralSection::DrawHelper(BozjaBuddy.Plugin)",
+      "Role": "UI",
+      "Translated": "2. 本插件的内容均非开发者创作或所有。若推荐的失传技能搭配等社群内容存在权属或有效性问题，请告知我们。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "4. The plugin will not have any automatic or braindead functionality (i.e. solving mechanics for you)",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.GeneralSection::DrawHelper(BozjaBuddy.Plugin)",
+      "Role": "UI",
+      "Translated": "4. 本插件不会提供自动化或代为处理机制的功能。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "6. Out of respect, we ask our users to AVOID mentioning this plugin in any community.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.GeneralSection::DrawHelper(BozjaBuddy.Plugin)",
+      "Role": "UI",
+      "Translated": "6. 出于对各社群的尊重，请勿在任何社群提及本插件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Only covers ShB and later. Quest types may be inaccurate. Not sure if this tab would do any help, but might as well.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.QuestTableSection::DrawOptionBar()",
+      "Role": "UI",
+      "Translated": "仅收录暗影之逆焰及后续版本的内容，任务类型可能不准确。本页仅供参考。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(click image to link chat)",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopicList()",
+      "Role": "UI",
+      "Translated": "（点击图片可将其链接发到聊天栏）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "First-time",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopicList()",
+      "Role": "UI",
+      "Translated": "首次参加",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "As such, you can think of there being 2 mini-questlines running in parallel.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "可以把它看成两条同时推进的短任务线。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- Collecting mettles, turning them in to level up your rank. Rinse and repeat.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "- 反复积累并上交战果，以提升义军等级。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- The wiki site does a great job at the basics.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "- Wiki 对基础内容有详尽介绍。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- To progress in Bozja relics, you slso need to progress in Bozja content.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "- 要推进博兹雅的义军武器任务，也需要推进相应的博兹雅玩法。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- Tick the [Fist Time] box at the bottom of the list on the left if it applies to you.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "- 若是首次参加，请勾选左侧列表底部的「首次参加」。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Prerequisites",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_ResistanceA()",
+      "Role": "UI",
+      "Translated": "前置条件",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Guaranteed from Duty roulette: Leveling. (once a day)",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Recollection()",
+      "Role": "UI",
+      "Translated": "每日首次完成随机任务：练级时必得。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Random drops from mobs and CEs in Bozja. (low chance)",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Recollection()",
+      "Role": "UI",
+      "Translated": "博兹雅的普通敌人和紧急遭遇战均有较低概率掉落。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "<<< Previous quests",
+      "Context": "BozjaBuddy.GUI.NodeGraphViewer.NodeInteractionFlags BozjaBuddy.GUI.NodeGraphViewer.ext.AuxNode::DrawInnerContent_Links(BozjaBuddy.Data.GeneralObject,System.Single)",
+      "Role": "UI",
+      "Translated": "<<< 前序任务",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Next quests >>>",
+      "Context": "BozjaBuddy.GUI.NodeGraphViewer.NodeInteractionFlags BozjaBuddy.GUI.NodeGraphViewer.ext.AuxNode::DrawInnerContent_Links(BozjaBuddy.Data.GeneralObject,System.Single)",
+      "Role": "UI",
+      "Translated": "后续任务 >>>",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[Shift + LMB] to delete the current entry",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.AuxiliaryViewerSection::DrawTabHeaderLoadout(BozjaBuddy.Data.GeneralObject)",
+      "Role": "UI",
+      "Translated": "按住 Shift 并左击可删除当前条目。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[Shift + LMB] to return recommended loadouts to default. (user's loadouts are intact)",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.LoadoutTableSection::DrawOptionBar()",
+      "Role": "UI",
+      "Translated": "按住 Shift 并左击，将推荐配装方案恢复为默认值。你的自定义方案会保留。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[Shift + LMB] to import an entry from clipboard",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.LoadoutTableSection::DrawOptionBar()",
+      "Role": "UI",
+      "Translated": "按住 Shift 并左击可从剪贴板导入条目。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[Shift + LMB] to add a new entry",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.LoadoutTableSection::DrawOptionBar()",
+      "Role": "UI",
+      "Translated": "按住 Shift 并左击可添加新条目。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "For specific Fate/CE: ",
+      "Context": "System.Void BozjaBuddy.GUI.GUIAlarm::DrawACPU_FateCe(BozjaBuddy.Plugin,System.String,System.Nullable`1<System.Int32>,System.Nullable`1<System.DateTime>,System.Boolean,System.Boolean,BozjaBuddy.Data.Alarm.Alarm)",
+      "Role": "UI",
+      "Translated": "指定冲突战或紧急遭遇战： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "======= TIPS =======",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopicList()",
+      "Role": "UI",
+      "Translated": "======= 提示 =======",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Just remember to re-apply your Reraiser after getting rezzed.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_TrinitySeeker()",
+      "Role": "UI",
+      "Translated": "复活后记得再使用一次义军复活药。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Type \"/collection\", choose \"Field Record\", then go through the page numbers.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.FieldNoteTableSection::DrawOptionBar()",
+      "Role": "UI",
+      "Translated": "输入 /collection，选择「战果记录」，再逐页查看。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(250 poetics each)",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Resistance()",
+      "Role": "UI",
+      "Translated": "（每件需要 250 枚亚拉戈诗学神典石）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Quests -------------------",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_ResistanceA()",
+      "Role": "UI",
+      "Translated": "任务 -------------------",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Guaranteed from lv60 SYNCED dungeons. (recommending 'The Antitower')",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Recollection()",
+      "Role": "UI",
+      "Translated": "以等级同步通关 60 级迷宫时必得。推荐星海空间颠倒塔。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 5) guaranteed per Castrum Lacus Litore clear",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_LawsOrder()",
+      "Role": "UI",
+      "Translated": "每次完成帝国湖岸堡攻城战必得 5 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 1) (low chance) per Bozja CE",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_LawsOrder()",
+      "Role": "UI",
+      "Translated": "在博兹雅完成紧急遭遇战时有低概率获得 1 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 1) guaranteed per any \"Crystal Tower\" raid clear",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_LawsOrder()",
+      "Role": "UI",
+      "Translated": "每次通关任意水晶塔团队任务必得 1 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- The Labyrinth of the Ancients",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_LawsOrder()",
+      "Role": "UI",
+      "Translated": "- 水晶塔 古代人迷宫",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Cleared ------------------",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_LawsOrder()",
+      "Role": "UI",
+      "Translated": "需通关 ------------------",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 3) guaranteed per any \"Shadow of the Mhach\" raid clear",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG1()",
+      "Role": "UI",
+      "Translated": "每次通关任意玛哈之影团队任务必得 3 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- The Void Ark",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG1()",
+      "Role": "UI",
+      "Translated": "- 魔航船虚无方舟",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- The Weeping City of Mhach",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG1()",
+      "Role": "UI",
+      "Translated": "- 禁忌城邦玛哈",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- Dun Scaith",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG1()",
+      "Role": "UI",
+      "Translated": "- 影之国",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 3) guaranteed per any \"Return to Ivalice\" raid clear",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG1()",
+      "Role": "UI",
+      "Translated": "每次通关任意重返伊瓦利斯团队任务必得 3 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- The Royal City of Rabanastre",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG1()",
+      "Role": "UI",
+      "Translated": "- 失落之都拉巴纳斯塔",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- The Ridorana Lighthouse",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG1()",
+      "Role": "UI",
+      "Translated": "- 封闭圣塔黎铎拉纳大灯塔",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- The Orbonne Monastery",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG1()",
+      "Role": "UI",
+      "Translated": "- 乐欲之所瓯博讷修道院",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 1) every 10 floors of Palace of the Dead",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_LawsOrderA()",
+      "Role": "UI",
+      "Translated": "死者宫殿每完成 10 层，有机会获得 1 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- low chance, increase as progressing further",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_LawsOrderA()",
+      "Role": "UI",
+      "Translated": "- 掉落概率较低，继续深入后会提高。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 3) guaranteed per Delubrum Reginae clear",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_LawsOrderA()",
+      "Role": "UI",
+      "Translated": "每次通关女王古殿必得 3 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- must use PF for this, or may join a community",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_LawsOrderA()",
+      "Role": "UI",
+      "Translated": "- 需通过队员招募组队，也可以加入社群一起完成。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "recommended until rank 25 for Dalriada",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "为参加旗舰达尔里阿达号攻略战，建议沿用此路线直至义军等级达到 25 级。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "| Zone 1",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "| 第一区域",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "((x 1) per Fate)",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "（每次冲突战 ×1）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "((x 2) per CE)",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "（每次紧急遭遇战 ×2）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "| Zone 2",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "| 第二区域",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "| Zone 3",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "| 第三区域",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "| Alexander",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "| 亚历山大机神城",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 1) per Alexander (1, 2, 5, 6, 9, 10) clear",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "每次通关亚历山大机神城第 1、2、5、6、9、10 层可获得 1 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 1) per Alexander (3, 4, 7, 8, 11, 12) clear",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "每次通关亚历山大机神城第 3、4、7、8、11、12 层可获得 1 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "| Omega",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "| 欧米茄时空狭缝",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 1) per Omega (1, 2, 5, 6, 9, 10) clear",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "每次通关欧米茄时空狭缝第 1、2、5、6、9、10 层可获得 1 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 1) per Omega (3, 4, 7, 8, 11, 12) clear",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "每次通关欧米茄时空狭缝第 3、4、7、8、11、12 层可获得 1 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "| Eden",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "| 伊甸希望乐园",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 1) per Eden (1, 2, 5, 6, 9, 10) clear",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "每次通关伊甸希望乐园第 1、2、5、6、9、10 层可获得 1 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 1) per Eden (3, 4, 7, 8, 11, 12) clear",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_OTG2()",
+      "Role": "UI",
+      "Translated": "每次通关伊甸希望乐园第 3、4、7、8、11、12 层可获得 1 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 3) guaranteed per Dalriada clear",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Blades()",
+      "Role": "UI",
+      "Translated": "每次完成旗舰达尔里阿达号攻略战必得 3 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 2) guaranteed per Delubrum Reginae clear",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Blades()",
+      "Role": "UI",
+      "Translated": "每次通关女王古殿必得 2 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 1) guaranteed per any lv. 70 dungeon clear",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Blades()",
+      "Role": "UI",
+      "Translated": "每次通关任意 70 级迷宫必得 1 个。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(x 1) every 10 floors of Heavens-on-High (low chance, increase as progress further)",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.RelicSection::DrawTopic_Blades()",
+      "Role": "UI",
+      "Translated": "天之御柱每通过 10 层，有低概率掉落 1 个。层数越高，掉落概率越大。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Time [YYYY/MM/DD hh/mm/ss]",
+      "Context": "System.Void BozjaBuddy.GUI.GUIAlarm::DrawACPU_Time(BozjaBuddy.Plugin,System.String,System.Nullable`1<System.DateTime>,System.Boolean,System.Boolean,BozjaBuddy.Data.Alarm.Alarm)",
+      "Role": "UI",
+      "Translated": "时间 [YYYY/MM/DD hh/mm/ss]",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "join a community and seek advice.",
+      "Context": "System.Void BozjaBuddy.GUI.Sections.DrsSection::DrawTopic_Intro()",
+      "Role": "UI",
+      "Translated": "加入攻略社群，向其他玩家请教。",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

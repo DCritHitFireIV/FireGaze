@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "VFXEditor",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-30"
   },
   "entries": [
     {
@@ -2981,6 +2981,24 @@
       "RoleReason": "→ ImGui.InputText",
       "Translated": "写入位置",
       "Source": "library"
+    },
+    {
+      "Context": "Configuration.DrawFileBrowser",
+      "Original": "Preview Images",
+      "PreserveID": true,
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Checkbox",
+      "Source": "library",
+      "Translated": "预览图像"
+    },
+    {
+      "Context": "Configuration.DrawFileBrowser",
+      "Original": "Skip File Overwriting Confirmation",
+      "PreserveID": true,
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Checkbox",
+      "Source": "library",
+      "Translated": "跳过文件覆盖确认"
     }
   ],
   "resources": [],

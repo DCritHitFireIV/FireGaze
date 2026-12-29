@@ -1057,6 +1057,622 @@
       "RoleReason": "→ ImGui.TextWrapped",
       "Translated": "未知",
       "Source": "library"
+    },
+    {
+      "Original": "Stagehand only: Intoner has no sound object type. Export will report this.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawAssets()",
+      "Role": "UI",
+      "Translated": "仅 Stagehand 支持。Intoner 没有声音对象类型，导出时会列出这项差异。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Capture loaded models and VFX, including shared stages and map props. Radius is measured from your character to object origins, including above/below you. Objects behind walls may be included; terrain, NPCs and mod files are not captured.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawCaptureControls()",
+      "Role": "UI",
+      "Translated": "捕获已加载的模型和特效，包括共享舞台和地图摆设。半径按角色到对象原点的距离计算，也包含上方和下方。墙后的对象也可能入选。捕获范围不含地形、NPC 和模组文件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Waiting for a fresh world scan...",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawCaptureControls()",
+      "Role": "UI",
+      "Translated": "正在等待新的场景扫描结果……",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Scan limit: 2,000 nearby entries / 50,000 visited nodes. This may be incomplete in busy areas. Unsupported mod-specific paths are excluded; even ordinary game paths can have modded appearances.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawCaptureControls()",
+      "Role": "UI",
+      "Translated": "扫描最多收录附近 2,000 个条目，遍历 50,000 个节点。繁忙区域的结果可能不全。不支持的模组专用路径会被排除。普通游戏路径所显示的外观也可能经过模组修改。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Sceneweaver editing display: ON (via Stagehand). This is a separate local copy.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawDisplayStatus()",
+      "Role": "UI",
+      "Translated": "Sceneweaver 编辑预览已开启（通过 Stagehand 显示）。当前显示的是独立的本地副本。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Other local and synced stages are controlled in Stagehand, Intoner or your sync client.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawDisplayStatus()",
+      "Role": "UI",
+      "Translated": "其他本地舞台和同步舞台可在 Stagehand、Intoner 或同步客户端中管理。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Select an object here or in Scene to edit its destination settings.",
+      "Context": "CrossFormat.Core.SceneObject CrossFormat.Plugin.Plugin::DestinationSelection()",
+      "Role": "UI",
+      "Translated": "在此处或「场景」中选择对象，即可编辑对应的导出设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Object is locked. Unlock it in Scene to edit settings.",
+      "Context": "CrossFormat.Core.SceneObject CrossFormat.Plugin.Plugin::DestinationSelection()",
+      "Role": "UI",
+      "Translated": "对象已锁定。请先在「场景」中解锁，再编辑设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "STAGEHAND SETTINGS",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawStagehandWorkspace()",
+      "Role": "UI",
+      "Translated": "Stagehand 设置",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The same scene and selection are used in every tab. Opening this tab does not show or hide a stage.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawStagehandWorkspace()",
+      "Role": "UI",
+      "Translated": "各页签共用同一个场景和选中的对象。切换到此页不会显示或隐藏舞台。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This starts a separate local editing display. Pause or hide the matching stage in Stagehand or your sync client first to avoid duplicate scenery. It does not publish changes to others.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawStagehandWorkspace()",
+      "Role": "UI",
+      "Translated": "这会开启独立的本地编辑预览。为避免场景重复显示，请先在 Stagehand 或同步客户端中暂停或隐藏对应的舞台。编辑内容不会发布给其他人。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No Stagehand mod binding controls for this object type. Unsupported types are reported in Save & export.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawStagehandWorkspace()",
+      "Role": "UI",
+      "Translated": "此类对象没有可用的 Stagehand 模组绑定选项。可在「保存并导出」中查看不受支持的类型。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Import mod files in Embedded mods, then bind the matching pack here. The asset path in Scene must match a resource provided by that pack.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawStagehandWorkspace()",
+      "Role": "UI",
+      "Translated": "请先在「嵌入模组」中导入模组文件，再在这里绑定相应的模组包。「场景」中的素材路径须与该包提供的资源路径一致。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "INTONER SETTINGS",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerWorkspace()",
+      "Role": "UI",
+      "Translated": "Intoner 设置",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "These settings are saved for Intoner 0.3+. They do not start an Intoner display or change the Stagehand preview's collision and playback behavior.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerWorkspace()",
+      "Role": "UI",
+      "Translated": "这些设置将保存供 Intoner 0.3 及以上版本使用。保存设置不会启动 Intoner 预览，也不会改变 Stagehand 预览中的碰撞和播放效果。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Intoner furniture payloads and material settings are retained on import/export. Shared placement and opacity are edited in Scene.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerWorkspace()",
+      "Role": "UI",
+      "Translated": "导入和导出时会保留 Intoner 家具数据及材质设置。共用的位置和不透明度可在「场景」中编辑。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Light parameters and projected texture paths are shared with Stagehand and edited in Scene. Intoner needs matching resources for modded textures.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerWorkspace()",
+      "Role": "UI",
+      "Translated": "两个插件共用灯光参数和投影纹理路径，可在「场景」中编辑。如果使用模组纹理，Intoner 也需要对应的资源。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No editable Intoner-specific controls for this entry. See Save & export for conversion details.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerWorkspace()",
+      "Role": "UI",
+      "Translated": "此条目没有可编辑的 Intoner 专用选项。转换详情见「保存并导出」。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Saved for Intoner 0.3+. Collision and location rules do not control the Stagehand live preview.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerFeatures(CrossFormat.Core.SceneObject)",
+      "Role": "UI",
+      "Translated": "保存后供 Intoner 0.3 及以上版本使用。这些碰撞和位置规则不影响 Stagehand 的实时预览。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Imported collider retained. Bounds and offsets below use model-local coordinates.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerFeatures(CrossFormat.Core.SceneObject)",
+      "Role": "UI",
+      "Translated": "已保留导入的碰撞体。下方的边界和偏移量均使用模型局部坐标。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No assigned collider. Import an Intoner model with a collider to edit it here.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerFeatures(CrossFormat.Core.SceneObject)",
+      "Role": "UI",
+      "Translated": "尚未分配碰撞体。导入含有碰撞体的 Intoner 模型后，即可在这里编辑。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Worlds: unassigned",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerFeatures(CrossFormat.Core.SceneObject)",
+      "Role": "UI",
+      "Translated": "服务器：未指定",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "IDs are Intoner location IDs. Press Enter to apply. Housing address fields work together with the world selection.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerFeatures(CrossFormat.Core.SceneObject)",
+      "Role": "UI",
+      "Translated": "这里使用 Intoner 的地点 ID。按回车键应用。住宅地址和所选服务器共同决定位置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Intoner scenes",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerScenes()",
+      "Role": "UI",
+      "Translated": "Intoner 场景",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Import saved layouts or temporary scenes as independent projects. Mod files and memory resources are copied when available. Temporary sources can come from any plugin; they are not necessarily PlayerSync scenes. Native room furniture is excluded.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerScenes()",
+      "Role": "UI",
+      "Translated": "将已保存的布局或临时场景导入为独立工程。能取得的模组文件和内存资源会一并复制。临时场景可来自任意插件，并非都来自 PlayerSync。不会导入房间原有的家具。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Reading Intoner scene data and resources...",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerScenes()",
+      "Role": "UI",
+      "Translated": "正在读取 Intoner 场景数据和资源……",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Portable mod resources are retained in the Sceneweaver project and Stagehand export. Intoner layout files alone do not embed collections. Unsupported object types remain in the project and are reported during conversion.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerScenes()",
+      "Role": "UI",
+      "Translated": "Sceneweaver 工程与 Stagehand 导出文件都会保留可随工程迁移的模组资源。单独的 Intoner 布局文件不会嵌入模组集合。不受支持的对象类型会保留在工程中，并在转换时列出。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Both plugins: texture path. For embedded texture resources, use Stagehand > Object settings.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawLightTexture(CrossFormat.Core.SceneObject,Stagehand.Definitions.Objects.LightDefinition,System.Boolean&)",
+      "Role": "UI",
+      "Translated": "两个插件共用纹理路径。要使用嵌入的纹理资源，请前往 Stagehand 的「对象设置」。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Import a Penumbra mod in Stagehand > Embedded mods first to select its textures here. Projected texture paths are saved to Stagehand and Intoner 0.3+. Embedded texture modpacks remain portable through Stagehand; Intoner needs the matching mod resources.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawLightModBinding(CrossFormat.Core.SceneObject,Stagehand.Definitions.Objects.LightDefinition,System.Boolean&)",
+      "Role": "UI",
+      "Translated": "请先在 Stagehand 的「嵌入模组」中导入 Penumbra 模组，再在这里选择其纹理。投影纹理路径会保存到 Stagehand 和 Intoner 0.3 及以上版本的导出文件中。嵌入的纹理模组包可以随 Stagehand 工程迁移。Intoner 需要对应的模组资源。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "MOD LIBRARY",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawMods()",
+      "Role": "UI",
+      "Translated": "模组库",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Import a Penumbra .pmp or choose meta.json in an installed mod folder. Its selected files are embedded in the project and Stagehand export.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawMods()",
+      "Role": "UI",
+      "Translated": "导入 Penumbra 的 .pmp 文件，或选择已安装模组目录中的 meta.json。所选文件会嵌入工程和 Stagehand 导出文件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Updating this project's mod. Matching resources will be replaced and removed resources dropped; object links remain unchanged. Review your option choices.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawMods()",
+      "Role": "UI",
+      "Translated": "正在更新工程中的模组。匹配的资源会被替换，已移除的资源会从工程中删除，对象关联保持原样。请核对所选的模组选项。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No selectable options; use the mod's default files.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawMods()",
+      "Role": "UI",
+      "Translated": "没有可选项，将使用模组的默认文件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No mods in this project. Modpacks from opened Stagehand saves also appear here.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawMods()",
+      "Role": "UI",
+      "Translated": "此工程尚无模组。打开 Stagehand 存档后，其中的模组包也会出现在这里。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Stagehand export keeps these bindings. Intoner export omits mod-bound assets; lights export without projected textures. VFX can be previewed temporarily in game.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawMods()",
+      "Role": "UI",
+      "Translated": "导出到 Stagehand 时会保留这些绑定。导出到 Intoner 时会略过已绑定模组的素材，灯光也不会附带投影纹理。特效可在游戏中临时预览。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No matching model, effect or sound. For texture-only mods, select a Scene object and apply this mod above.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawMods()",
+      "Role": "UI",
+      "Translated": "没有匹配的模型、特效或声音。如果模组只含纹理，请先在「场景」中选择对象，再在上方应用此模组。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Select a resource to inspect it. Previewing does not spawn it in the room.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawMods()",
+      "Role": "UI",
+      "Translated": "选择资源可查看详情。预览时不会在房间中生成该资源对应的对象。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "One scene. Multiple stages.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::Draw()",
+      "Role": "UI",
+      "Translated": "一个场景，可用于多个舞台。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "SCENE OBJECTS",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawScene()",
+      "Role": "UI",
+      "Translated": "场景对象",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Your scene is empty. Discover assets to preview models and add what you need, or open an existing layout above.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawScene()",
+      "Role": "UI",
+      "Translated": "当前场景为空。使用「查找资源」预览模型并添加需要的素材，或在上方打开已有布局。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Select an object to edit its transform and appearance.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawScene()",
+      "Role": "UI",
+      "Translated": "选择一个对象，即可编辑其变换和外观。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Stagehand uses local positions. Intoner output bakes this placement into world positions. Identity is the default; these values are saved in the canonical project.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawStagePlacement()",
+      "Role": "UI",
+      "Translated": "Stagehand 使用局部坐标。导出到 Intoner 时，会按此变换将局部位置换算为世界坐标并写入。默认采用单位变换，这些值会保存在源工程中。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "SHARED OBJECT SETTINGS",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawInspector(CrossFormat.Core.SceneObject)",
+      "Role": "UI",
+      "Translated": "共用对象设置",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Placement and appearance for the shared scene. Destination-specific settings are in Stagehand and Intoner.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawInspector(CrossFormat.Core.SceneObject)",
+      "Role": "UI",
+      "Translated": "在这里调整共用场景中对象的位置和外观。各插件专用的设置位于 Stagehand 和 Intoner 页签中。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Mod assets are kept in this project's Stagehand mod library.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawInspector(CrossFormat.Core.SceneObject)",
+      "Role": "UI",
+      "Translated": "模组素材保存在本工程的 Stagehand 模组库中。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Transforms below are relative to the parent group. Changing parents preserves placement.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawGroupParent(CrossFormat.Core.SceneObject)",
+      "Role": "UI",
+      "Translated": "下方变换均相对于父组。更换父组时，对象会保留原来的位置和朝向。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Saved in your project and Intoner exports. Stagehand exports and in-game display do not apply these playback settings.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawVfxPlayback(CrossFormat.Core.SceneObject)",
+      "Role": "UI",
+      "Translated": "这些播放设置会随工程保存，并写入 Intoner 导出文件。Stagehand 导出文件和游戏内显示不会应用这些设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "SAVE ONCE, EXPORT BOTH",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawFiles()",
+      "Role": "UI",
+      "Translated": "保存一次，可导出两种格式",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Keep the Sceneweaver project for continued editing. Choose where each plugin's copy should be saved below.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawFiles()",
+      "Role": "UI",
+      "Translated": "保留 Sceneweaver 工程可继续编辑。请在下方分别为两个插件的副本选择保存位置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Both exports are reviewed before writing. Unsupported data stays in your Sceneweaver project, and existing files receive recovery backups.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawFiles()",
+      "Role": "UI",
+      "Translated": "写入前可核对两份导出内容。不受支持的数据会保留在 Sceneweaver 工程中。已有文件会生成可用于恢复的备份。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Received stages — experimental PlayerSync integration",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawReceivedStages()",
+      "Role": "UI",
+      "Translated": "收到的舞台（实验性 PlayerSync 集成）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Browse displayed PlayerSync stages separately from room furniture. Import creates an independent project with available mod files embedded. The received stage stays untouched. Internal plugin updates may temporarily disable this browser.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawReceivedStages()",
+      "Role": "UI",
+      "Translated": "可在此浏览 PlayerSync 当前显示的舞台，房间家具另列。导入会创建独立工程，并嵌入能取得的模组文件。收到的原舞台保持原样。插件内部更新可能导致此浏览器暂时无法使用。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Copying and embedding mod files...",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawReceivedStages()",
+      "Role": "UI",
+      "Translated": "正在复制并嵌入模组文件……",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Import uses a fresh snapshot. Missing cache files stop the import rather than silently losing the modded appearance. Large imports are limited to 64 MB per file and 128 MB of copied resources.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawReceivedStages()",
+      "Role": "UI",
+      "Translated": "导入时会重新获取快照。缺少缓存文件时会停止导入，以免丢失模组外观。每个文件最多 64 MB，复制的资源总量最多 128 MB。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Your current scene has unsaved changes.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawReplacePrompt()",
+      "Role": "UI",
+      "Translated": "当前场景有尚未保存的更改。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Keep editing to save them first, or discard them to continue.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawReplacePrompt()",
+      "Role": "UI",
+      "Translated": "选择「继续编辑」可先保存更改，也可放弃更改并继续。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Scale uses object axes. All group handles scale uniformly.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawTransformToolbar()",
+      "Role": "UI",
+      "Translated": "缩放沿对象自身的坐标轴进行。组的各个控制柄均按相同比例缩放。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Show the scene in game to use the manipulation handles.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawTransformToolbar()",
+      "Role": "UI",
+      "Translated": "先在游戏中显示场景，即可使用变换控制柄。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Values are relative to the parent group / stage.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::TransformMenu(System.String,System.Numerics.Vector3,System.Action`1<System.Numerics.Vector3>,System.Boolean)",
+      "Role": "UI",
+      "Translated": "这些值相对于父组或所在舞台。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Animated VFX preview in the game. This temporary effect is not added to your scene. Requires Stagehand.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawVfxPreview(CrossFormat.Core.SceneObject)",
+      "Role": "UI",
+      "Translated": "在游戏中预览动态特效。此临时特效不会加入场景。需要 Stagehand。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "VFX preview playing near your character.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawVfxPreview(CrossFormat.Core.SceneObject)",
+      "Role": "UI",
+      "Translated": "正在角色附近播放特效预览。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Pick a loaded model or VFX. World markers indicate object origins; they are not exact mesh hit tests and may be visible through walls. Recent entries are snapshots, not live objects.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawWorldPicker()",
+      "Role": "UI",
+      "Translated": "选取已加载的模型或特效。场景标记表示对象原点，无法精确判断是否点中网格，并且可能透过墙壁显示。「最近」列出的是快照。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Click a circle in the world to select it. Escape or right-click cancels. Overlapping markers select the closest origin to your character.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawWorldPicker()",
+      "Role": "UI",
+      "Translated": "点击场景中的圆圈即可选取，按 Esc 或点击右键可取消。标记重叠时，会选取原点距离角色最近的对象。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Loaded VFX on your client, including shared scenes. Names come from resource filenames; ownership and scene names are unknown.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawWorldPicker()",
+      "Role": "UI",
+      "Translated": "这里列出客户端已加载的特效，包括共享场景中的特效。名称取自资源文件名，无法确定所属对象和场景名称。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Not found in the latest scan. This snapshot is not highlighted; refresh to check again.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawWorldPicker()",
+      "Role": "UI",
+      "Translated": "最近一次扫描没有找到此对象。当前快照不会高亮，请刷新后再查看。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The selected origin is marked in gold. This marks its source position, not the full effect's shape.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawWorldPicker()",
+      "Role": "UI",
+      "Translated": "所选原点以金色标记。标记指向特效的起始位置，无法表示特效的完整形状。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Highlight uses the last scan. Refresh to update it.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawWorldPicker()",
+      "Role": "UI",
+      "Translated": "高亮根据上次扫描的结果显示，刷新可更新。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Picking records resource paths and transforms. It does not capture another plugin's mod files. For modded appearances, import and bind the source mod through Mods.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawWorldPicker()",
+      "Role": "UI",
+      "Translated": "选取对象时会记录资源路径和变换。其他插件的模组文件不会随之捕获。要保留模组外观，请在「模组」中导入并绑定原模组。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This mod-specific resource path cannot be copied reliably by itself. Use Mods to import its model/effect and dependencies.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawWorldPicker()",
+      "Role": "UI",
+      "Translated": "仅复制这条模组专用资源路径无法保证正确还原。请在「模组」中导入对应的模型或特效及其依赖资源。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Choose an object from Nearby, Recent, or a world marker.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawWorldPicker()",
+      "Role": "UI",
+      "Translated": "从「附近」、「最近」或场景标记中选择对象。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No matches in the current scan. Try Refresh nearby or clear the filter. Only loaded objects within the scan limits can appear.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawPickList(System.Collections.Generic.IEnumerable`1<CrossFormat.Core.WorldPick>)",
+      "Role": "UI",
+      "Translated": "当前扫描中没有匹配项。请尝试「刷新附近对象」或清空筛选条件。结果只包含扫描范围内已加载的对象。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Merge a saved Sceneweaver, Stagehand or Intoner scene into this project. Place its center at your character (or stage origin when logged out).",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawImportButtons()",
+      "Role": "UI",
+      "Translated": "将已保存的 Sceneweaver、Stagehand 或 Intoner 场景合并到当前工程。场景中心会放在你的角色位置，未登录时放在舞台原点。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Moves the scene's saved stage placement so the selected object's origin is at your character. Live display uses Stagehand.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawLiveControls()",
+      "Role": "UI",
+      "Translated": "调整场景保存的舞台位置，使所选物体的原点与角色位置重合。实时显示由 Stagehand 提供。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Places the scene's origin at your character, preserving all relative positions. For captured scenes this is where you stood during capture.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawLiveControls()",
+      "Role": "UI",
+      "Translated": "将场景原点设在你的角色位置，同时保留各物体之间的相对位置。对于捕获的场景，原点是捕获时你站的位置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Local follows the selected object's rotation. World follows the game's axes.",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawTransformToolbar()",
+      "Role": "UI",
+      "Translated": "本地坐标轴随所选物体旋转，世界坐标轴与游戏坐标轴一致。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Worlds: selected data centers and worlds",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerFeatures(CrossFormat.Core.SceneObject)",
+      "Role": "UI",
+      "Translated": "服务器范围：所选数据中心与服务器",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Worlds: all data centers",
+      "Context": "System.Void CrossFormat.Plugin.Plugin::DrawIntonerFeatures(CrossFormat.Core.SceneObject)",
+      "Role": "UI",
+      "Translated": "服务器范围：所有数据中心",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

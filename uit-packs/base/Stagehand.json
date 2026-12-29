@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "Stagehand",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-02"
   },
   "entries": [
     {
@@ -739,6 +739,585 @@
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.MenuItem",
       "Translated": "复制",
       "Source": "library"
+    },
+    {
+      "Original": "Autosave Folder",
+      "Translated": "自动保存文件夹",
+      "Context": "Stagehand.Windows.ConfigWindow.DrawGeneralSection",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextUnformatted",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Copy auto load condition to clipboard",
+      "Translated": "将自动加载条件复制到剪贴板",
+      "Context": "Stagehand.Windows.LibraryWindow.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Delete auto load condition",
+      "Translated": "删除自动加载条件",
+      "Context": "Stagehand.Windows.LibraryWindow.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Only auto load on a specific World",
+      "Translated": "仅在指定服务器自动加载",
+      "Context": "Stagehand.Windows.LibraryWindow.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Only auto load in a specific housing ward",
+      "Translated": "仅在住宅区的指定小区自动加载",
+      "Context": "Stagehand.Windows.LibraryWindow.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Only auto load in a specific house",
+      "Translated": "仅在指定房屋内自动加载",
+      "Context": "Stagehand.Windows.LibraryWindow.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Stage from newer Stagehand!",
+      "Translated": "此场景来自较新版本的 Stagehand",
+      "Context": "Stagehand.Windows.LibraryWindow.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextUnformatted",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "This stage was saved by a newer version of Stagehand.",
+      "Translated": "此场景由较新版本的 Stagehand 保存。",
+      "Context": "Stagehand.Windows.LibraryWindow.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextWrapped",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Update the Stagehand plugin to ensure this stage displays correctly and saving it in the editor does not result in data loss.",
+      "Translated": "请先更新 Stagehand，以便正确显示场景，并避免在编辑器中保存时丢失数据。",
+      "Context": "Stagehand.Windows.LibraryWindow.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextWrapped",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Right click to clear selection.",
+      "Translated": "右键单击可清除当前选择。",
+      "Context": "Stagehand.Windows.QuickPickerWindow.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextDisabled",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Nothing to redo",
+      "Translated": "没有可重做的操作",
+      "Context": "Stagehand.Editor.Windows.EditorWindow.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextUnformatted",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Close editor (all saved)",
+      "Translated": "关闭编辑器（所有更改均已保存）",
+      "Context": "Stagehand.Editor.Windows.EditorWindow.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextUnformatted",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Close editor (discard unsaved changes)",
+      "Translated": "关闭编辑器（放弃未保存的更改）",
+      "Context": "Stagehand.Editor.Windows.EditorWindow.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextUnformatted",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Nothing selected.",
+      "Translated": "尚未选择任何对象。",
+      "Context": "Stagehand.Editor.Windows.EditorWindow.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextDisabled",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "The new resource will redirect to a vanilla game resource.",
+      "Translated": "新资源将指向游戏原有资源。",
+      "Context": "Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor.DrawResourcesTab",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextUnformatted",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "The new resource will point to a file on disk.",
+      "Translated": "新资源将指向磁盘上的文件。",
+      "Context": "Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor.DrawResourcesTab",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextUnformatted",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "If you send this Stage file to someone, the modded resource will not be sent.",
+      "Translated": "将此场景文件发给他人时，修改后的资源不会随文件发送。",
+      "Context": "Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor.DrawResourcesTab",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextDisabled",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "If you send this Stage file to someone, the modded resource will be sent as part of it.",
+      "Translated": "将此场景文件发给他人时，修改后的资源会一并发送。",
+      "Context": "Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor.DrawResourcesTab",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextDisabled",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "The new resource will be embedded in this Stage definition.",
+      "Translated": "新资源将嵌入此场景定义。",
+      "Context": "Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor.DrawResourcesTab",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextUnformatted",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Definition Library Folder",
+      "Context": "System.Void Stagehand.Windows.ConfigWindow::DrawGeneralSection()",
+      "Role": "UI",
+      "Translated": "定义库文件夹",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Click to open.",
+      "Context": "System.Void Stagehand.Windows.LibraryWindow::Draw()",
+      "Role": "UI",
+      "Translated": "点击打开。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Delete the selected stage.",
+      "Context": "System.Void Stagehand.Windows.LibraryWindow::Draw()",
+      "Role": "UI",
+      "Translated": "删除选中的舞台。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Hold CTRL to enable.",
+      "Context": "System.Void Stagehand.Windows.LibraryWindow::Draw()",
+      "Role": "UI",
+      "Translated": "按住 Ctrl 键即可启用。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(All)",
+      "Context": "System.Void Stagehand.Windows.LibraryWindow::Draw()",
+      "Role": "UI",
+      "Translated": "（全部）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Use current location",
+      "Context": "System.Void Stagehand.Windows.LibraryWindow::Draw()",
+      "Role": "UI",
+      "Translated": "使用当前位置",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Specify a World above before selecting a ward.",
+      "Context": "System.Void Stagehand.Windows.LibraryWindow::Draw()",
+      "Role": "UI",
+      "Translated": "请先在上方指定服务器，再选择住宅区的小区。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Specify a World and a ward above before selecting a house.",
+      "Context": "System.Void Stagehand.Windows.LibraryWindow::Draw()",
+      "Role": "UI",
+      "Translated": "请先在上方指定服务器和住宅区的小区，再选择房屋。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Show Stagehand Settings",
+      "Context": "System.Void Stagehand.Windows.LibraryWindow/<>c::<.ctor>b__23_3()",
+      "Role": "UI",
+      "Translated": "显示 Stagehand 设置",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Show Asset Library",
+      "Context": "System.Void Stagehand.Windows.LibraryWindow/<>c::<.ctor>b__23_5()",
+      "Role": "UI",
+      "Translated": "显示资源库",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Show Quick Picker",
+      "Context": "System.Void Stagehand.Windows.LibraryWindow/<>c::<.ctor>b__23_7()",
+      "Role": "UI",
+      "Translated": "显示快速选择器",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Show Resource in Asset Library",
+      "Context": "System.Void Stagehand.Windows.QuickPickerWindow::Draw()",
+      "Role": "UI",
+      "Translated": "在资源库中显示此资源",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Destination Bookmark Folder",
+      "Context": "System.Void Stagehand.Windows.QuickPickerWindow::Draw()",
+      "Role": "UI",
+      "Translated": "书签的目标文件夹",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Place in Stage",
+      "Context": "System.Void Stagehand.Windows.QuickPickerWindow::Draw()",
+      "Role": "UI",
+      "Translated": "放入舞台",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(No resources for selection)",
+      "Context": "System.Void Stagehand.Windows.QuickPickerWindow::Draw()",
+      "Role": "UI",
+      "Translated": "（没有可供选择的资源）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(Nothing picked)",
+      "Context": "System.Void Stagehand.Windows.QuickPickerWindow::Draw()",
+      "Role": "UI",
+      "Translated": "（尚未选取）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Measuring Distance to Camera",
+      "Context": "System.Void Stagehand.Windows.QuickPickerWindow::DrawNearbyTab()",
+      "Role": "UI",
+      "Translated": "正在测量到镜头的距离",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Click to use distance to player.",
+      "Context": "System.Void Stagehand.Windows.QuickPickerWindow::DrawNearbyTab()",
+      "Role": "UI",
+      "Translated": "点击可改为测量到玩家角色的距离。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(No Results)",
+      "Context": "System.Boolean Stagehand.Utils.ImGuiExtensions::FilteredCombo<TValues>(Dalamud.Bindings.ImGui.ImU8String,System.Int32&,System.String&,System.Collections.Generic.IReadOnlyList`1<TValues>,System.Func`2<TValues,System.String>,System.String,System.Func`2<TValues,System.Boolean>)",
+      "Role": "UI",
+      "Translated": "（无结果）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Reveal Primary Selection",
+      "Context": "System.Void Stagehand.Editor.Windows.EditorWindow::Draw()",
+      "Role": "UI",
+      "Translated": "定位主要选中项",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Shows the primary selection in the outliner.",
+      "Context": "System.Void Stagehand.Editor.Windows.EditorWindow::Draw()",
+      "Role": "UI",
+      "Translated": "在大纲中定位主要选中项。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Go to source Penumbra mod",
+      "Context": "System.Void Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor::OnDrawProperties()",
+      "Role": "UI",
+      "Translated": "前往源 Penumbra 模组",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Selects the Penumbra mod that was last imported in the Penumbra Import tab.",
+      "Context": "System.Void Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor::OnDrawProperties()",
+      "Role": "UI",
+      "Translated": "选中上次在「Penumbra 导入」页签中导入的模组。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Add to Stage",
+      "Context": "System.Void Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor::DrawResourcesTab()",
+      "Role": "UI",
+      "Translated": "添加到舞台",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Add resource:",
+      "Context": "System.Void Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor::DrawResourcesTab()",
+      "Role": "UI",
+      "Translated": "添加资源：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Not yet implemented.",
+      "Context": "System.Void Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor::DrawResourcesTab()",
+      "Role": "UI",
+      "Translated": "此功能尚未实现。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Add file replacement",
+      "Context": "System.Void Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor::DrawResourcesTab()",
+      "Role": "UI",
+      "Translated": "添加文件替换",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Add embedded replacement",
+      "Context": "System.Void Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor::DrawResourcesTab()",
+      "Role": "UI",
+      "Translated": "添加嵌入式替换",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Selects the default settings specified in the mod.",
+      "Context": "System.Void Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor::DrawPenumbraImportTab()",
+      "Role": "UI",
+      "Translated": "选用模组指定的默认设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Selects the settings in your currently selected collection.",
+      "Context": "System.Void Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor::DrawPenumbraImportTab()",
+      "Role": "UI",
+      "Translated": "选用当前模组集合中的设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Remove disk replacement",
+      "Context": "System.Object Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor/ModRowDrawer::VisitDiskModResourceDefinition(Stagehand.Definitions.ModResources.DiskModResourceDefinition,Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor/ModRowDrawerParams&)",
+      "Role": "UI",
+      "Translated": "移除磁盘文件替换",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(empty)",
+      "Context": "System.Object Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor/ModRowDrawer::VisitEmbeddedModResourceDefinition(Stagehand.Definitions.ModResources.EmbeddedModResourceDefinition,Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor/ModRowDrawerParams&)",
+      "Role": "UI",
+      "Translated": "（空）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Remove embedded replacement",
+      "Context": "System.Object Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor/ModRowDrawer::VisitEmbeddedModResourceDefinition(Stagehand.Definitions.ModResources.EmbeddedModResourceDefinition,Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor/ModRowDrawerParams&)",
+      "Role": "UI",
+      "Translated": "移除嵌入式替换",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Replace data",
+      "Context": "System.Object Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor/ModRowDrawer::VisitEmbeddedModResourceDefinition(Stagehand.Definitions.ModResources.EmbeddedModResourceDefinition,Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor/ModRowDrawerParams&)",
+      "Role": "UI",
+      "Translated": "替换数据",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Remove redirection",
+      "Context": "System.Object Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor/ModRowDrawer::VisitGameModResourceDefinition(Stagehand.Definitions.ModResources.GameModResourceDefinition,Stagehand.Editor.DefinitionEditors.EmbeddedModpackDefinitionEditor/ModRowDrawerParams&)",
+      "Role": "UI",
+      "Translated": "移除重定向",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Falloff Function",
+      "Context": "System.Void Stagehand.Editor.DefinitionEditors.Objects.LightDefinitionEditor::OnDrawProperties()",
+      "Role": "UI",
+      "Translated": "衰减函数",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Shadow Casting",
+      "Context": "System.Void Stagehand.Editor.DefinitionEditors.Objects.LightDefinitionEditor::OnDrawProperties()",
+      "Role": "UI",
+      "Translated": "阴影投射",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Options for previewing the hovered asset",
+      "Context": "System.Void Stagehand.AssetLibrary.AssetLibraryWindow::Draw()",
+      "Role": "UI",
+      "Translated": "鼠标悬停时的资源预览选项",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Preview the hovered asset near the player character",
+      "Context": "System.Void Stagehand.AssetLibrary.AssetLibraryWindow::Draw()",
+      "Role": "UI",
+      "Translated": "在玩家角色附近预览鼠标指向的资源",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Preview the hovered asset at the location of the targeted object",
+      "Context": "System.Void Stagehand.AssetLibrary.AssetLibraryWindow::Draw()",
+      "Role": "UI",
+      "Translated": "在当前目标的位置预览鼠标指向的资源",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(No asset selected)",
+      "Context": "System.Void Stagehand.AssetLibrary.AssetLibraryWindow::Draw()",
+      "Role": "UI",
+      "Translated": "（未选中资源）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(Not yet implemented)",
+      "Context": "System.Void Stagehand.AssetLibrary.AssetLibraryWindow::DrawTagsTab()",
+      "Role": "UI",
+      "Translated": "（尚未实现）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "By ",
+      "Context": "System.Void Stagehand.Windows.LibraryWindow::Draw()",
+      "Role": "UI",
+      "Translated": "作者： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Last Modified ",
+      "Context": "System.Void Stagehand.Windows.LibraryWindow::Draw()",
+      "Role": "UI",
+      "Translated": "最后修改： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "For Location ",
+      "Context": "System.Void Stagehand.Windows.LibraryWindow::Draw()",
+      "Role": "UI",
+      "Translated": "适用地点： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Stop Picking",
+      "Context": "System.Void Stagehand.Windows.QuickPickerWindow::Draw()",
+      "Role": "UI",
+      "Translated": "停止选取",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Clear Selection",
+      "Context": "System.Void Stagehand.Windows.QuickPickerWindow::Draw()",
+      "Role": "UI",
+      "Translated": "清除选择",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Collapse",
+      "Context": "System.Void Stagehand.Windows.QuickPickerWindow::Draw()",
+      "Role": "UI",
+      "Translated": "折叠",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Close Quick Picker",
+      "Context": "System.Void Stagehand.Windows.QuickPickerWindow::Draw()",
+      "Role": "UI",
+      "Translated": "关闭快速选择器",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Snap Increment Enabled",
+      "Context": "System.Boolean Stagehand.Editor.Tools.MoveTool::DrawOptionGutter()",
+      "Role": "UI",
+      "Translated": "已启用增量吸附",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Click to disable.",
+      "Context": "System.Boolean Stagehand.Editor.Tools.MoveTool::DrawOptionGutter()",
+      "Role": "UI",
+      "Translated": "点击停用。",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

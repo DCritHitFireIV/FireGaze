@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "ChilledLeves",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-03"
   },
   "entries": [
     {
@@ -1859,6 +1859,788 @@
       "RoleReason": "FireGaze reviewed visible UI consumer",
       "Translated": "此设置仅在角色首次登录时应用。之后可在「角色信息」页为各角色单独开启或关闭通知。",
       "Source": "library"
+    },
+    {
+      "Original": "Apply to these gathering mission types...",
+      "Translated": "应用于以下采集任务类型……",
+      "Context": "ChilledLeves.Ui.MainWindow_Tabs.Gathering_Profiles.DrawProfileHeader",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Highest Priority",
+      "Translated": "最高优先级",
+      "Context": "ChilledLeves.Ui.MainWindow_Tabs.Gathering_Profiles.DrawBuffPriorityList",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Lowest Priority",
+      "Translated": "最低优先级",
+      "Context": "ChilledLeves.Ui.MainWindow_Tabs.Gathering_Profiles.DrawBuffPriorityList",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Selected Job:",
+      "Translated": "所选职业：",
+      "Context": "ChilledLeves.Ui.MainWindow_Tabs.Leve_GatherGrind.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Sort list by...",
+      "Translated": "列表排序方式……",
+      "Context": "ChilledLeves.Ui.MainWindow_Tabs.Leve_GatherGrind.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Sort:",
+      "Translated": "排序：",
+      "Context": "ChilledLeves.Ui.MainWindow_Tabs.Leve_List.DrawListToolbar",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextUnformatted",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Crafters",
+      "Translated": "能工巧匠",
+      "Context": "ChilledLeves.Ui.MainWindow_Tabs.Leve_Info.Leve_MainTab.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Gatherers",
+      "Translated": "大地使者",
+      "Context": "ChilledLeves.Ui.MainWindow_Tabs.Leve_Info.Leve_MainTab.Draw",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "EXP",
+      "Translated": "经验值",
+      "Context": "Leve Info / 理符详情 · 奖励表 · LeveInfo_Table",
+      "Role": "UI",
+      "RoleReason": "实装 1.0.2.5，选中有详情数据的理符，奖励表成功绘制时；原文直接传给 ImGui.Text。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Gil",
+      "Translated": "金币",
+      "Context": "Leve Info / 理符详情 · 奖励表 · LeveInfo_Table",
+      "Role": "UI",
+      "RoleReason": "实装 1.0.2.5，选中有详情数据的理符，奖励表成功绘制时；原文直接传给 ImGui.Text。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Area",
+      "Translated": "区域",
+      "Context": "Leve Info / 理符详情 · 采集信息表 · GatheringDetails_Table",
+      "Role": "UI",
+      "RoleReason": "实装 1.0.2.5，选中采集理符，采集信息表成功绘制时；原文直接传给 ImGui.Text。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Kind",
+      "Translated": "类型",
+      "Context": "Leve Info / 理符详情 · 采集信息表 · GatheringDetails_Table",
+      "Role": "UI",
+      "RoleReason": "实装 1.0.2.5，选中采集理符，采集信息表成功绘制时；原文直接传给 ImGui.Text。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Mission Goal",
+      "Translated": "任务目标",
+      "Context": "Leve Info / 理符详情 · 采集信息表 · GatheringDetails_Table",
+      "Role": "UI",
+      "RoleReason": "实装 1.0.2.5，选中采集理符，采集信息表成功绘制时，存在采集目标物品；原文直接传给 ImGui.Text。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "We don't have any leves currently added, please add some from the Leve Selection Tab",
+      "Translated": "列表中还没有理符，请从理符选择页添加。",
+      "Context": "Leve Playlist / 理符列表 · 空列表提示 · Draw",
+      "Role": "UI",
+      "RoleReason": "实装 1.0.2.5，该页主列表自然为空时显示；原文直接传给 ImGui.Text。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No characters currently exist here",
+      "Translated": "这里还没有角色记录。",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.User_Info::Draw()",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Replaces character names below with randomized placeholder names.\nOnly affects what's shown here - your real data is untouched.",
+      "Translated": "下方的角色名会显示为随机化名。\n只影响这里的显示，实际角色资料保持原样。",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.User_Info::Draw()",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Reroll this character's placeholder name",
+      "Translated": "为这个角色重新生成化名",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.User_Info::Draw()",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Will hide this character from being shown in the table.\nHold Shift + Control to press",
+      "Translated": "在表格中隐藏这个角色。\n按住 Shift 和 Ctrl 即可点击。",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.User_Info::Draw()",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "You're already logged into this character.",
+      "Translated": "当前已登录这个角色。",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.User_Info::DrawLoginButton(System.UInt64,System.String,System.String,System.UInt64,System.Boolean,System.Boolean)",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "AutoRetainer isn't installed, so logging in from here isn't available.",
+      "Translated": "未安装 AutoRetainer，无法从这里登录。",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.User_Info::DrawLoginButton(System.UInt64,System.String,System.String,System.UInt64,System.Boolean,System.Boolean)",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "AutoRetainer is busy or multi mode is running.\nPause it before switching characters from here.",
+      "Translated": "AutoRetainer 正忙，或已开启多角色模式。\n请先暂停 AutoRetainer，再从这里切换角色。",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.User_Info::DrawLoginButton(System.UInt64,System.String,System.String,System.UInt64,System.Boolean,System.Boolean)",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Log into this character using AutoRetainer.\nThe character needs to be configured in AutoRetainer.",
+      "Translated": "使用 AutoRetainer 登录这个角色。\n请先在 AutoRetainer 中配置该角色。",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.User_Info::DrawLoginButton(System.UInt64,System.String,System.String,System.UInt64,System.Boolean,System.Boolean)",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Min Lv.",
+      "Translated": "最低等级",
+      "Context": "ChilledLeves.Ui.MainWindow_Tabs.Leve_Info.Leve_MainTab::Draw",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Max Lv.",
+      "Translated": "最高等级",
+      "Context": "ChilledLeves.Ui.MainWindow_Tabs.Leve_Info.Leve_MainTab::Draw",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Completed",
+      "Translated": "已完成",
+      "Context": "ChilledLeves.Ui.MainWindow_Tabs.Leve_Info.Leve_DetailsTab::LeveInfo_Table",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Flying Required",
+      "Translated": "需要飞行",
+      "Context": "ChilledLeves.Ui.MainWindow_Tabs.Leve_Info.Leve_DetailsTab::GatheringDetails_Table",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Current Letemete:",
+      "Translated": "当前理符发行人：",
+      "Context": "ChilledLeves.Ui.MainWindow_Tabs.Leve_GatherGrind::Draw",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This leve doesn't currently have info for any leves under this job. Please select a different one",
+      "Translated": "当前理符发行人没有该职业的理符任务信息，请改选其他发行人或职业。",
+      "Context": "ChilledLeves.Ui.MainWindow_Tabs.Leve_GatherGrind::Draw",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Aetheryte:",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Route_Editor::Gather_NodeEditor()",
+      "Role": "UI",
+      "Translated": "以太之光：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Main Settings",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Details::Draw()",
+      "Role": "UI",
+      "Translated": "主要设置",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Leve Details",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Details::Draw()",
+      "Role": "UI",
+      "Translated": "理符详情",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Leve Info/Rewards",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Info.Leve_DetailsTab::LeveInfo_Table(ChilledLeves.Utilities.LeveSheets.SheetInfo/LeveEntry)",
+      "Role": "UI",
+      "Translated": "理符信息与奖励",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Leve Vendors",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Info.Leve_DetailsTab::NpcDetails_Table(ChilledLeves.Utilities.LeveSheets.SheetInfo/LeveEntry)",
+      "Role": "UI",
+      "Translated": "理符发行人",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Turnin NPC",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Info.Leve_DetailsTab::NpcDetails_Table(ChilledLeves.Utilities.LeveSheets.SheetInfo/LeveEntry)",
+      "Role": "UI",
+      "Translated": "理符交付对象",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Crafting Details",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Info.Leve_DetailsTab::CraftingDetails_Table(ChilledLeves.Utilities.LeveSheets.SheetInfo/LeveEntry)",
+      "Role": "UI",
+      "Translated": "制作详情",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Gathering Info",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Info.Leve_DetailsTab::GatheringDetails_Table(ChilledLeves.Utilities.LeveSheets.SheetInfo/LeveEntry)",
+      "Role": "UI",
+      "Translated": "采集信息",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "New folder",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_List::DrawListToolbar(ChilledLeves.Ui.MainWindow_Tabs.Leve_List/ListPanelState)",
+      "Role": "UI",
+      "Translated": "新建文件夹",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Add the folders and lists copied to the clipboard",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_List::DrawImportExportFooter(ChilledLeves.Ui.MainWindow_Tabs.Leve_List/ListPanelState)",
+      "Role": "UI",
+      "Translated": "添加剪贴板中已复制的文件夹和列表",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Stop SmartNav",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Route_Editor::Gather_NodeEditor()",
+      "Role": "UI",
+      "Translated": "停止 SmartNav",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Save Route",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Route_Editor::Gather_NodeEditor()",
+      "Role": "UI",
+      "Translated": "保存路线",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This is only supported in the ARR/HW Grind",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Info.Leve_DetailsTab::Draw()",
+      "Role": "UI",
+      "Translated": "仅支持在重生之境或苍穹之禁城的理符刷取页面使用。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Toggle on/off your basic theme and a fancy Ice Color theme ~",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Info.Leve_MainTab::Draw()",
+      "Role": "UI",
+      "Translated": "在默认主题与冰色主题之间切换。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Right-click to clear filters.",
+      "Context": "System.Boolean ChilledLeves.Gui.ImGuiTable.ColumnFlags`2::DrawFilter()",
+      "Role": "UI",
+      "Translated": "右击可清除筛选条件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Subtract what you already own from the totals. Affects the Need column, pre-crafts, ingredients and exports. Press Calculate to apply.",
+      "Context": "System.Void ChilledLeves.Ui.Window_CraftDetails::Draw()",
+      "Role": "UI",
+      "Translated": "从总需求中扣除已有物品。此选项会影响「需求」列、前置制作、材料和导出结果。点击「计算」后生效。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Missing Aetheryte",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Route_Editor::Gather_PathSelector()",
+      "Role": "UI",
+      "Translated": "缺少传送水晶",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Missing Node Information?",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Route_Editor::Gather_PathSelector()",
+      "Role": "UI",
+      "Translated": "是否缺少采集点信息？",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "See what all leves you have / what you need to complete",
+      "Context": "System.Void ChilledLeves.Ui.Window_Main::.ctor()",
+      "Role": "UI",
+      "Translated": "查看现有理符及尚待完成的理符。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "View all your saved playlist, and also curated ones as well",
+      "Context": "System.Void ChilledLeves.Ui.Window_Main::.ctor()",
+      "Role": "UI",
+      "Translated": "查看已保存的理符列表和精选列表。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Keep track of your characters and how many leves they have",
+      "Context": "System.Void ChilledLeves.Ui.Window_Main::.ctor()",
+      "Role": "UI",
+      "Translated": "查看各角色及其理符受理限额。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Set what gathering buffs you want to use on BTN/MIN mission kinds",
+      "Context": "System.Void ChilledLeves.Ui.Window_Main::.ctor()",
+      "Role": "UI",
+      "Translated": "设置园艺工和采矿工在采集理符中使用的增益效果。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "See what levemete has what leve",
+      "Context": "System.Void ChilledLeves.Ui.Window_Main::.ctor()",
+      "Role": "UI",
+      "Translated": "查看各理符发行人可提供的理符。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "What plugins are required/recommended",
+      "Context": "System.Void ChilledLeves.Ui.Window_Main::.ctor()",
+      "Role": "UI",
+      "Translated": "查看必需或推荐安装的插件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Show Crystals",
+      "Context": "System.Void ChilledLeves.Ui.Window_CraftDetails::Draw()",
+      "Role": "UI",
+      "Translated": "显示水晶类材料",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Highlight Inventory",
+      "Context": "System.Void ChilledLeves.Ui.Window_CraftDetails::Draw()",
+      "Role": "UI",
+      "Translated": "高亮库存数量已满足需求的材料",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Run this levemete until you hit a particular level on the selected class",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_GatherGrind::ARR_ModeSelect()",
+      "Role": "UI",
+      "Translated": "在这名理符发行人处执行理符，直到所选职业达到指定等级。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Run this levemete until all leves are counted from this npc",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_GatherGrind::ARR_ModeSelect()",
+      "Role": "UI",
+      "Translated": "在这名理符发行人处执行理符，直到其全部理符都计入完成记录。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Run this levemete until you have no more allowance to do so",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_GatherGrind::ARR_ModeSelect()",
+      "Role": "UI",
+      "Translated": "在这名理符发行人处执行理符，直到用完理符受理限额。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Allow grabbing multiple leves",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Playlist::Draw()",
+      "Role": "UI",
+      "Translated": "允许一次接取多项理符",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Hey! You don't have any shards here",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Route_Editor::Gather_NodeEditor()",
+      "Role": "UI",
+      "Translated": "这里没有可选的以太之光传送点。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Overwrite current list",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_List::LevePlaylistDetails(ChilledLeves.Ui.MainWindow_Tabs.Leve_List/ListPanelState,System.Collections.Generic.List`1<ChilledLeves.Utilities.LeveSheets.SheetInfo/SavedList>)",
+      "Role": "UI",
+      "Translated": "覆盖当前理符清单",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Add to current list",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_List::LevePlaylistDetails(ChilledLeves.Ui.MainWindow_Tabs.Leve_List/ListPanelState,System.Collections.Generic.List`1<ChilledLeves.Utilities.LeveSheets.SheetInfo/SavedList>)",
+      "Role": "UI",
+      "Translated": "追加到当前理符清单",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Leve Flag",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Route_Editor::Gather_NodeEditor()",
+      "Role": "UI",
+      "Translated": "理符任务旗标",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Flag Fly To",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Route_Editor::Gather_NodeEditor()",
+      "Role": "UI",
+      "Translated": "飞往旗标",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Route Editor",
+      "Context": "System.Void ChilledLeves.Ui.Window_Main::.ctor()",
+      "Role": "UI",
+      "Translated": "路线编辑器",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Export to teamcraft\nWill copy a link to your clipboard that contains a listing for teamcraft",
+      "Context": "System.Void ChilledLeves.Ui.Windows.Window_CraftDetails::MainTable()",
+      "Role": "UI",
+      "Translated": "导出到 Teamcraft\n将包含 Teamcraft 清单的链接复制到剪贴板。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Drag->Drop the buttons in the preferred order you would like them to be\nBuffs here will be applied before others if possible",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Gathering_Profiles::DrawBuffPriorityList(ChilledLeves.Config_Files.Config/GatherProfile)",
+      "Role": "UI",
+      "Translated": "拖动按钮，按你希望的顺序排列。\n条件允许时，优先施加此处的增益。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Drag->Drop the buttons in the preferred order you would like them to be\nBuffs toward here will be used last if possible",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Gathering_Profiles::DrawBuffPriorityList(ChilledLeves.Config_Files.Config/GatherProfile)",
+      "Role": "UI",
+      "Translated": "拖动按钮，按你希望的顺序排列。\n条件允许时，靠这边的增益最后使用。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Remove the playlist.\nHold shift to allow",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_List::LevePlaylistDetails(ChilledLeves.Ui.MainWindow_Tabs.Leve_List/ListPanelState,System.Collections.Generic.List`1<ChilledLeves.Utilities.LeveSheets.SheetInfo/SavedList>)",
+      "Role": "UI",
+      "Translated": "移除此理符列表。\n按住 Shift 才能操作。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Set this to the amount of leves you want to be alerted for.\nWill alert you when your character is at or above this amount.",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Settings_Info.SettingsUi/<>c::<.cctor>b__46_5()",
+      "Role": "UI",
+      "Translated": "设置理符提醒阈值。\n角色的理符受理限额达到或超过此数值时会收到提醒。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Sliding sidebar highlight and tab fade-in.\nTurn off if you get motion sickness or just don't like them.",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Settings_Info.SettingsUi/<>c::<.cctor>b__46_19()",
+      "Role": "UI",
+      "Translated": "侧栏高亮滑动和页签淡入效果。\n如果这些动效让你不适，或你不喜欢，可以关闭。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Content also slides in when switching tabs.\nOff = fade only (gentler on the eyes).",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Settings_Info.SettingsUi/<>c::<.cctor>b__46_20()",
+      "Role": "UI",
+      "Translated": "切换页签时，内容也会滑入。\n关闭后仅保留淡入，视觉上更柔和。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Add Other Leves",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Playlist::Draw()",
+      "Role": "UI",
+      "Translated": "添加其他理符",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Save Playlist",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Playlist::Draw()",
+      "Role": "UI",
+      "Translated": "保存理符列表",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Save New Playlist",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Playlist::SavePopup()",
+      "Role": "UI",
+      "Translated": "保存为新理符列表",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Show Recipe Info",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Playlist::Draw()",
+      "Role": "UI",
+      "Translated": "查看配方信息",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Select another Levemete",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_GatherGrind::Draw()",
+      "Role": "UI",
+      "Translated": "选择其他理符发行人",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Calculate Items",
+      "Context": "System.Void ChilledLeves.Ui.Windows.Window_CraftDetails::Draw()",
+      "Role": "UI",
+      "Translated": "计算所需物品",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Copy Main Item List",
+      "Context": "System.Void ChilledLeves.Ui.Windows.Window_CraftDetails::MainTable()",
+      "Role": "UI",
+      "Translated": "复制主物品清单",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Copy Pre-Craft List",
+      "Context": "System.Void ChilledLeves.Ui.Windows.Window_CraftDetails::PreCraftTable()",
+      "Role": "UI",
+      "Translated": "复制前置制作清单",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Export to Gather & Chill",
+      "Context": "System.Void ChilledLeves.Ui.Windows.Window_CraftDetails::IngredientTable()",
+      "Role": "UI",
+      "Translated": "导出到 Gather & Chill",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Save",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Gathering_Profiles::DrawProfileHeader(ChilledLeves.Config_Files.Config/GatherProfile)",
+      "Role": "UI",
+      "Translated": "保存",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Select Mode",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_GatherGrind::Draw()",
+      "Role": "UI",
+      "Translated": "选择模式",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Sort List",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_GatherGrind::Draw()",
+      "Role": "UI",
+      "Translated": "对列表排序",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "< Prev",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Playlist::DrawLeveSearchPager(System.Int32)",
+      "Role": "UI",
+      "Translated": "< 上一页",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Next >",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_Playlist::DrawLeveSearchPager(System.Int32)",
+      "Role": "UI",
+      "Translated": "下一页 >",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Select Export Folder",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Route_Editor::GatherSettings()",
+      "Role": "UI",
+      "Translated": "选择导出文件夹",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Create All Routes",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Route_Editor::GatherSettings()",
+      "Role": "UI",
+      "Translated": "生成全部路线",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Load External Routes",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Route_Editor::GatherSettings()",
+      "Role": "UI",
+      "Translated": "加载外部路线",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Close Popup",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Route_Editor::Gather_NodeEditor()",
+      "Role": "UI",
+      "Translated": "关闭弹窗",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Sort nodes by position",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Route_Editor::Gather_NodeEditor()",
+      "Role": "UI",
+      "Translated": "按位置排序采集点",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Select Mounting Option",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Settings_Info.SettingsUi::DrawMountSelector()",
+      "Role": "UI",
+      "Translated": "选择坐骑选项",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Previous",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Settings_Info.SettingsUi::DrawMountSelector()",
+      "Role": "UI",
+      "Translated": "上一页",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Next",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Settings_Info.SettingsUi::DrawMountSelector()",
+      "Role": "UI",
+      "Translated": "下一页",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "copy Logs",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.User_Logs::Draw()",
+      "Role": "UI",
+      "Translated": "复制日志",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Save New Name##Name",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_List::LevePlaylistDetails(ChilledLeves.Ui.MainWindow_Tabs.Leve_List/ListPanelState,System.Collections.Generic.List`1<ChilledLeves.Utilities.LeveSheets.SheetInfo/SavedList>)",
+      "Role": "UI",
+      "Translated": "保存新名称##Name",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Save##Description",
+      "Context": "System.Void ChilledLeves.Ui.MainWindow_Tabs.Leve_List::LevePlaylistDetails(ChilledLeves.Ui.MainWindow_Tabs.Leve_List/ListPanelState,System.Collections.Generic.List`1<ChilledLeves.Utilities.LeveSheets.SheetInfo/SavedList>)",
+      "Role": "UI",
+      "Translated": "保存##Description",
+      "Source": "library",
+      "PreserveID": true
     }
   ],
   "resources": [],

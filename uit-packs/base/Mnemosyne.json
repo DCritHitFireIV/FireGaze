@@ -785,6 +785,30 @@
       "RoleReason": "→ ImGui.InputTextWithHint",
       "Translated": "搜索全部内容",
       "Source": "library"
+    },
+    {
+      "Original": "that name is taken or reserved",
+      "Context": "System.Void Mnemosyne.Windows.RolesSection::Draw()",
+      "Role": "UI",
+      "Translated": "该名称已被占用或保留",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Hidden characters:",
+      "Context": "System.Void Mnemosyne.Windows.SettingsWindow::DrawIgnored(Mnemosyne.Core.Records.Settings)",
+      "Role": "UI",
+      "Translated": "已隐藏的角色：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "A role switches categories and groups off for the characters that have it: their rows stay in their own list, dimmed, and are never counted. Give a character its role from its right-click menu in the sidebar, or tick several in All characters and use Give role.",
+      "Context": "System.Void Mnemosyne.Windows.RolesSection::Draw()",
+      "Role": "UI",
+      "Translated": "身份组可为所属角色关闭指定类别或分组。关闭的项目仍会在各角色的清单中以灰色显示，但不计入统计。可在侧栏右键点击角色并为其分配身份组，或在 All characters 中勾选多个角色，再选择 Give role。",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

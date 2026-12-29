@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "CWLSLastSeenTool",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-02"
   },
   "entries": [
     {
@@ -419,6 +419,83 @@
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.TableSetupColumn",
       "Translated": "成员",
       "Source": "library"
+    },
+    {
+      "Original": "No CWLS Data. Please open up a Cross-world Linkshell and click the Cache CWLS Members button in this window.",
+      "Translated": "暂无跨界通讯贝数据。请打开一个跨界通讯贝，再点击本窗口中缓存跨界通讯贝成员的按钮。",
+      "Context": "CWLSLastSeenTool.Windows.MainWindow.DrawCWLSTabContents",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextWrapped",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "No Linkshell Data. Please open up a Linkshell and click the Cache Linkshell Members button in this window.",
+      "Translated": "暂无通讯贝数据。请打开一个通讯贝，再点击本窗口中缓存通讯贝成员的按钮。",
+      "Context": "CWLSLastSeenTool.Windows.MainWindow.DrawLSTabContents",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextWrapped",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Please click the below button to update the existing Cross-world Linkshell data from version 0 to version 1. This will not change the stored data under the internal backup.",
+      "Translated": "点击下方按钮可将现有跨界通讯贝数据从版本 0 升至版本 1。内部备份中的数据将保持原样。",
+      "Context": "CWLSLastSeenTool.Windows.MainWindow.DrawCWLSTabContents",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextWrapped",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Please click the below button to update the existing Home World Linkshell data from version 0 to version 1. This will not change the stored data under the internal backup.",
+      "Translated": "点击下方按钮可将所属服务器的通讯贝数据从版本 0 升至版本 1。内部备份中的数据将保持原样。",
+      "Context": "CWLSLastSeenTool.Windows.MainWindow.DrawLSTabContents",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextWrapped",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Please note that CWLSLastSeenTool did not record Datacenter info for Cross-world Linkshells. Existing data will be assigned to the Datacenter you are currently on. Please use the Merge/Update CWLS List option to reassign these to the correct Datacenter once updated.",
+      "Translated": "旧版 CWLSLastSeenTool 没有记录跨界通讯贝所属的数据中心。升级时，现有数据会归入您当前所在的数据中心。升级后可通过合并或更新跨界通讯贝列表，将其改归正确的数据中心。",
+      "Context": "CWLSLastSeenTool.Windows.MainWindow.DrawCWLSTabContents",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextWrapped",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Remove List: Removes all entries from the selected list.",
+      "Context": "System.Void CWLSLastSeenTool.Windows.ConfigWindow::DrawCWLSOptions()",
+      "Role": "UI",
+      "Translated": "移除列表：移除所选列表中的全部条目。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Merge/Update List: Updates the name of the selected CWLS list and caches its members against the currently opened Cross-world Linkshell. This will fail if the Cross-world Linkshell has already been cached/exists in the CWLS list.",
+      "Context": "System.Void CWLSLastSeenTool.Windows.ConfigWindow::DrawCWLSOptions()",
+      "Role": "UI",
+      "Translated": "合并或更新列表：重命名所选跨服通讯贝列表，并缓存当前打开的跨服通讯贝的成员。若当前跨服通讯贝已缓存或已在列表中，操作会失败。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Merge/Update List: Updates the name of the selected list and caches its members against the currently opened Linkshell. This will fail if the Linkshell has already been cached/exists in the Linkshell list.",
+      "Context": "System.Void CWLSLastSeenTool.Windows.ConfigWindow::DrawLSOptions()",
+      "Role": "UI",
+      "Translated": "合并或更新列表：重命名所选列表，并缓存当前打开的通讯贝的成员。若当前通讯贝已缓存或已在列表中，操作会失败。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "CWLSLastSeenTool has been updated to Linkshell Tools. Large changes have been made to make this easier to maintain and expand on. This includes the structure of the CSV data stored.",
+      "Context": "System.Void CWLSLastSeenTool.Windows.MainWindow::DrawCWLSTabContents()",
+      "Role": "UI",
+      "Translated": "CWLSLastSeenTool 已更新为 Linkshell Tools。本次大幅调整便于后续维护和扩展，其中包括对 CSV 数据结构的修改。",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

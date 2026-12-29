@@ -376,6 +376,14 @@
       "PreserveID": false,
       "Translated": "侧边栏",
       "Source": "library"
+    },
+    {
+      "Original": "To:",
+      "Context": "System.Void ContactsTracker.Windows.AnalyzeWindow::DrawDateFilters()",
+      "Role": "UI",
+      "Translated": "至：",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [
@@ -495,7 +503,7 @@
       "Original": "Enable to only record duty joined by roulette.",
       "Container": "ContactsTracker.Resources.Language.resources",
       "Key": "CheckboxEnableRecordRouletteTooltip",
-      "Translated": "启用以仅记录通过死亡轮盘加入的任务。",
+      "Translated": "启用后，仅记录通过随机任务参加的副本。",
       "Source": "library"
     },
     {
@@ -670,7 +678,7 @@
       "Original": "Top X pair of Roulette and Map",
       "Container": "ContactsTracker.Resources.Language.resources",
       "Key": "QueryTopX",
-      "Translated": "死亡轮盘与藏宝图的前 X 组",
+      "Translated": "随机任务与副本组合排行（前 X 项）",
       "Source": "library"
     },
     {
@@ -705,7 +713,7 @@
       "Original": "How much time for each roulette",
       "Container": "ContactsTracker.Resources.Language.resources",
       "Key": "QuerySpentTime",
-      "Translated": "每场死亡轮盘耗时",
+      "Translated": "各类随机任务的总耗时和平均耗时",
       "Source": "library"
     },
     {
@@ -768,7 +776,7 @@
       "Original": "Frequency of Maps of each Roulette",
       "Container": "ContactsTracker.Resources.Language.resources",
       "Key": "QueryRouletteFrequency",
-      "Translated": "各死亡轮盘的藏宝图出现频率",
+      "Translated": "所选随机任务中各副本的出现次数",
       "Source": "library"
     },
     {
@@ -803,7 +811,7 @@
       "Original": "Only Record Duty Roulette",
       "Container": "ContactsTracker.Resources.Language.resources",
       "Key": "CheckboxEnableRecordRoulette",
-      "Translated": "仅记录任务搜索器",
+      "Translated": "仅记录通过随机任务参加的副本",
       "Source": "library"
     },
     {

@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "Sightseeingway",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-03"
   },
   "entries": [
     {
@@ -338,6 +338,38 @@
       "RoleReason": "direct string argument 1 to Dalamud.Bindings.ImGui.ImGui.TextColored",
       "Translated": "时间戳",
       "Source": "library"
+    },
+    {
+      "Original": "Enables additional logging and debug information.",
+      "Translated": "启用额外的日志记录和调试信息。",
+      "Context": "ConfigWindow.Draw",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Debug Mode tooltip, ImGui.Text, IL_0174"
+    },
+    {
+      "Original": "This may affect performance but helps with troubleshooting.",
+      "Translated": "这可能会影响性能，但有助于排查问题。",
+      "Context": "ConfigWindow.Draw",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Debug Mode tooltip, ImGui.Text, IL_0183"
+    },
+    {
+      "Original": "- Requires ",
+      "Context": "System.Boolean Sightseeingway.UI.Components.FieldOrderingComponent::Render()",
+      "Role": "UI",
+      "Translated": "- 依赖： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Shadingway ReShade addon",
+      "Context": "System.Boolean Sightseeingway.UI.Components.FieldOrderingComponent::Render()",
+      "Role": "UI",
+      "Translated": "Shadingway ReShade 插件",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

@@ -778,7 +778,7 @@
       "PreserveID": false,
       "Role": "UI",
       "RoleReason": "→ ImGui.TextWrapped",
-      "Translated": "尚未加载 Lifestream，已隐藏旅行功能。安装或启用后，点击下方的「重新检查」。",
+      "Translated": "Lifestream 尚未加载，旅行功能已隐藏。请安装或启用 Lifestream，再点击下方的「检测 Lifestream」。",
       "Source": "library"
     },
     {
@@ -1218,40 +1218,45 @@
       "Context": "SettingsWindow.DrawColorsLines",
       "Role": "UI",
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.Button",
-      "Translated": "将线条恢复为默认设置",
-      "Source": "library"
+      "Translated": "将线条恢复为默认设置##linesReset",
+      "Source": "library",
+      "PreserveID": true
     },
     {
       "Original": "Reset bars to defaults##barsReset",
       "Context": "SettingsWindow.DrawColorsBars",
       "Role": "UI",
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.Button",
-      "Translated": "将条形样式恢复为默认设置",
-      "Source": "library"
+      "Translated": "将条形样式恢复为默认设置##barsReset",
+      "Source": "library",
+      "PreserveID": true
     },
     {
       "Original": "Reset backgrounds to defaults##bgReset",
       "Context": "SettingsWindow.DrawColorsBackgrounds",
       "Role": "UI",
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.Button",
-      "Translated": "将背景恢复为默认设置",
-      "Source": "library"
+      "Translated": "将背景恢复为默认设置##bgReset",
+      "Source": "library",
+      "PreserveID": true
     },
     {
       "Original": "Add##addCt",
       "Context": "SettingsWindow.DrawTags",
       "Role": "UI",
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.Button",
-      "Translated": "添加",
-      "Source": "library"
+      "Translated": "添加##addCt",
+      "Source": "library",
+      "PreserveID": true
     },
     {
       "Original": "Website##avfWeb",
       "Context": "VenueInfoWindow.DrawLinkButtons",
       "Role": "UI",
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.Button",
-      "Translated": "网站",
-      "Source": "library"
+      "Translated": "网站##avfWeb",
+      "Source": "library",
+      "PreserveID": true
     },
     {
       "Original": "Retry##statusRetry",
@@ -1260,6 +1265,14 @@
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.SmallButton",
       "Translated": "重试",
       "Source": "library"
+    },
+    {
+      "Original": "SFW",
+      "Context": "System.Void ActiveVenueFinder.Windows.VenueFinderWindow::DrawRow(ActiveVenueFinder.Windows.VenueFinderWindow/VenueRow,ActiveVenueFinder.Models.AppearanceSettings)",
+      "Role": "UI",
+      "Translated": "一般向",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

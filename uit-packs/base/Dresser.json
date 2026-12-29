@@ -1824,7 +1824,7 @@
       "PreserveID": false,
       "Role": "UI",
       "RoleReason": "→ ImGui.TextDisabled",
-      "Translated": "全局（套装创建与物品装备浏览器）",
+      "Translated": "全局（投影模板编辑与装备浏览器）",
       "Source": "library"
     },
     {
@@ -1918,7 +1918,7 @@
       "PreserveID": false,
       "Role": "UI",
       "RoleReason": "→ ImGui.TextDisabled",
-      "Translated": "套装选择器",
+      "Translated": "投影模板选择器",
       "Source": "library"
     },
     {
@@ -2294,7 +2294,7 @@
       "PreserveID": false,
       "Role": "UI",
       "RoleReason": "→ ImGui.TextColored",
-      "Translated": "该物品在库存中，需要放入幻化柜或衣柜",
+      "Translated": "物品在背包里，需要先放入投影台或收藏柜。",
       "Source": "library"
     },
     {
@@ -3539,6 +3539,14 @@
       "RoleReason": "→ ImGui.Text",
       "Translated": "试验用投影模板",
       "Source": "library"
+    },
+    {
+      "Original": "Item Vendor Location",
+      "Context": "System.Void Dresser.Gui.ConfigWindow::OptionalPlugins()",
+      "Role": "UI",
+      "Translated": "物品商人位置",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

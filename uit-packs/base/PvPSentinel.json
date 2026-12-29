@@ -554,6 +554,46 @@
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.TextDisabled",
       "Translated": "无",
       "Source": "library"
+    },
+    {
+      "Original": "Classic restores PvPSentinel's original configuration page and native title bar.",
+      "Context": "System.Void PvPSentinel.UI.ConfigurationWindow::DrawAppearance()",
+      "Role": "UI",
+      "Translated": "经典（Classic）模式会恢复 PvPSentinel 原有的设置页和原生标题栏。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Existing configurations remain Classic until changed here.",
+      "Context": "System.Void PvPSentinel.UI.ConfigurationWindow::DrawAppearance()",
+      "Role": "UI",
+      "Translated": "已有配置会继续使用经典（Classic）模式，直到你在这里切换。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No Mount Roulette fallback is used if the preferred mount is unavailable.",
+      "Context": "System.Void PvPSentinel.UI.ConfigurationWindow::DrawPreferredMount()",
+      "Role": "UI",
+      "Translated": "首选坐骑不可用时，不会使用「随机坐骑」功能代替。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Shadow / Observe is the safe default: the native combat subsystem evaluates and logs targets/actions but cannot target, act, or move. Active permits verified native actions; strategic navigation remains a separate controller.",
+      "Context": "System.Void PvPSentinel.UI.ConfigurationWindow::DrawNativeCombat()",
+      "Role": "UI",
+      "Translated": "Shadow / Observe 是默认的安全模式。原生战斗模块会评估并记录目标和动作，但不会选中目标、执行动作或移动。Active 模式允许执行已通过验证的原生动作，战术导航仍由独立模块控制。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "These preferences apply only to future queue work, not navigation within a match.",
+      "Context": "System.Void PvPSentinel.UI.ConfigurationWindow::DrawFrontline()",
+      "Role": "UI",
+      "Translated": "这些偏好仅适用于后续排队，不影响对局内的导航。",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

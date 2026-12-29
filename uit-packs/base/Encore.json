@@ -1206,6 +1206,470 @@
       "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对",
       "Translated": "情感动作：",
       "Source": "library"
+    },
+    {
+      "Original": "No icons found.",
+      "Context": "System.Void Encore.Windows.IconPickerWindow::DrawIconGrid()",
+      "Role": "UI",
+      "Translated": "未找到图标。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Current pose indices",
+      "Context": "System.Void Encore.Windows.MainWindow::DrawSortControlsInner()",
+      "Role": "UI",
+      "Translated": "当前姿势编号",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(disabled)",
+      "Context": "System.Void Encore.Windows.MainWindow::DrawRoutineCard(Encore.Routine,System.Int32,Encore.Configuration)",
+      "Role": "UI",
+      "Translated": "（已停用）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- no command",
+      "Context": "System.Void Encore.Windows.MainWindow::DrawRoutineCard(Encore.Routine,System.Int32,Encore.Configuration)",
+      "Role": "UI",
+      "Translated": "- 未设置命令",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Pinned mods stay enabled during preset switches.",
+      "Context": "System.Void Encore.Windows.MainWindow::DrawFooterInner()",
+      "Role": "UI",
+      "Translated": "切换预设时，已固定的模组会保持启用。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Walking to target...",
+      "Context": "System.Void Encore.Windows.MainWindow::DrawFooterInner()",
+      "Role": "UI",
+      "Translated": "正在走向目标……",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Move closer to your target.",
+      "Context": "System.Void Encore.Windows.MainWindow::DrawFooterInner()",
+      "Role": "UI",
+      "Translated": "请靠近目标。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Picks one preset at random and plays it.",
+      "Context": "System.Void Encore.Windows.MainWindow::DrawFooterInner()",
+      "Role": "UI",
+      "Translated": "随机选取并播放一个预设。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Ctrl+Shift + Click to restore mods.",
+      "Context": "System.Void Encore.Windows.MainWindow::DrawFooterInner()",
+      "Role": "UI",
+      "Translated": "按住 Ctrl+Shift 并点击，恢复模组状态。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Pinned mods stay enabled during preset switches - conflict detection won't disable them.",
+      "Context": "System.Void Encore.Windows.MainWindow::DrawPinnedModsPopup()",
+      "Role": "UI",
+      "Translated": "切换预设时，已固定的模组会保持启用。即使检测到冲突，Encore 也不会停用这些模组。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No emote mods found in cache.",
+      "Context": "System.Void Encore.Windows.MainWindow::DrawPinnedModsPopup()",
+      "Role": "UI",
+      "Translated": "缓存中未找到情感动作模组。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Create some presets first to populate.",
+      "Context": "System.Void Encore.Windows.MainWindow::DrawPinnedModsPopup()",
+      "Role": "UI",
+      "Translated": "请先创建预设，列表中才会显示模组。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Inside:",
+      "Context": "System.Void Encore.Windows.MainWindow::DrawNewFolderDialog()",
+      "Role": "UI",
+      "Translated": "所在文件夹：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Vanilla preset - no mod will be enabled. Encore will only temporarily disable conflicting mods so the vanilla animation plays.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "原版预设不会启用任何模组。Encore 只会暂时停用有冲突的模组，让原版动作正常播放。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Scan in progress - please wait",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "正在扫描，请稍候。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Shift+Click: Full rescan (clears cache)",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "按住 Shift 并点击：清空缓存后重新扫描全部模组",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No dance/emote mods found.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "未找到舞蹈或情感动作模组。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No mods match the search.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "未找到符合搜索条件的模组。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Could not auto-detect emote command.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "无法自动识别情感动作命令。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "You'll need to set the emote manually after creating.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "创建预设后，需要手动选择情感动作。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Plays the vanilla animation. Conflicting dance mods are temporarily disabled while this preset is active.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "播放原版动作。此预设生效期间，有冲突的舞蹈模组会被暂时停用。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Type: Movement (Walk / Sprint / Jog)",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "类型：移动（步行／冲刺／慢跑）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This mod changes your walking and movement animations.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "此模组会更改角色步行等移动动作。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Optional emote to execute on activation:",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "启用时播放的情感动作（可选）：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Leave as (none) for movement-only, or pick an emote to play when activated.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "只需要移动动作时请选择「无」，也可以选择一个情感动作，在启用时播放。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No emote or pose selection needed - just enable and go.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "无需选择情感动作或姿势，启用后即可使用。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Pose to use:",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "使用的姿势：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Pose mods require a Penumbra redraw to take effect",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "姿势模组需要通过 Penumbra 重绘角色后才会生效。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(auto-detect failed)",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "（自动识别失败）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Pick a mod above and the emote dropdown will populate with the commands it was detected to affect.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "在上方选择模组后，情感动作下拉列表会显示检测到受该模组影响的命令。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Select a mod in card 02 to see its adjustable option groups here.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "先在第 02 张卡片选择模组，即可在此处查看可调整的选项组。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This mod has no adjustable option groups - it will play with its defaults.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "此模组没有可调整的选项组，将按默认设置播放。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Modifiers aren't applicable - this preset has nothing to vary. Pick a mod with multiple options, emotes, or poses to unlock variants.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "此预设没有可切换的内容，无法使用修饰项。请选择具有多个选项、情感动作或姿势的模组，即可使用变体。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Nothing to opt out of - this preset only affects one emote/pose so there are no conflicts to choose between.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "此预设只影响一个情感动作或姿势，没有可供排除的冲突项。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Extra mods enabled together with this preset (skeleton mods, prop textures). Each uses its own priority boost on top of that mod's current priority.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawDependenciesSection()",
+      "Role": "UI",
+      "Translated": "启用此预设时同时启用的其他模组，例如骨骼模组和道具贴图模组。每个模组都会在当前优先级上加上各自的优先级增量。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No Penumbra mods found.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawDependenciesSection()",
+      "Role": "UI",
+      "Translated": "未找到 Penumbra 模组。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No adjustable option groups - the mod's current settings are used.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawDependencyOptions(Encore.PresetDependency)",
+      "Role": "UI",
+      "Translated": "没有可调整的选项组，将沿用模组当前的设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Simple Heels plugin not detected.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawHeelsSectionBody()",
+      "Role": "UI",
+      "Translated": "未检测到 Simple Heels 插件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Install the Simple Heels plugin to use per-preset heel offsets. Values saved here will apply once Simple Heels is available.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawHeelsSectionBody()",
+      "Role": "UI",
+      "Translated": "安装 Simple Heels 插件后，即可为每个预设单独设置鞋跟偏移。Simple Heels 可用后，此处保存的数值就会生效。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Adds to your current Simple Heels offset while this preset is active. Drag the world-space arrows/rotation ring in game, or use the numeric fields below. Clears when a different preset or /encorereset runs.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawHeelsSectionBody()",
+      "Role": "UI",
+      "Translated": "此预设生效时，该偏移会叠加到当前的 Simple Heels 偏移上。可在游戏中拖动场景里的箭头或旋转环，或使用下方数值栏。切换到其他预设或执行 /encorereset 后会清除该偏移。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(disabled - Simple Heels will use your normal character config)",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawHeelsSectionBody()",
+      "Role": "UI",
+      "Translated": "（已停用，Simple Heels 将使用该角色的常规配置）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Drag the arrows/ring in-world, or click-drag values below. Double-click to type.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawHeelsControls(Encore.Windows.HeelsGizmoTarget)",
+      "Role": "UI",
+      "Translated": "可拖动场景中的箭头或旋转环，也可在下方按住数值拖动。双击数值可直接输入。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "When this preset activates, Encore will NOT disable other mods that conflict on the checked items.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawConflictExclusionsSection()",
+      "Role": "UI",
+      "Translated": "启用此预设时，如果其他模组与勾选项发生冲突，Encore 会保留这些模组的启用状态。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Switch between different mod options without creating separate presets.",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawModifiersSection()",
+      "Role": "UI",
+      "Translated": "无需另建预设，即可切换模组的不同选项。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Modifier name:",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawModifiersSection()",
+      "Role": "UI",
+      "Translated": "修饰项名称：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Name already used",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawModifiersSection()",
+      "Role": "UI",
+      "Translated": "该名称已被使用",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(one-shot emotes only)",
+      "Context": "System.Void Encore.Windows.RoutineEditorWindow::DrawStepCard(System.Int32,Encore.Configuration)",
+      "Role": "UI",
+      "Translated": "（仅限播放一次的情感动作）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Per-step heel override",
+      "Context": "System.Void Encore.Windows.RoutineEditorWindow::DrawInlineHeelsEditor(Encore.RoutineStep,System.Int32)",
+      "Role": "UI",
+      "Translated": "此步骤单独设置鞋跟偏移",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "- overrides the preset's heels for this step",
+      "Context": "System.Void Encore.Windows.RoutineEditorWindow::DrawInlineHeelsEditor(Encore.RoutineStep,System.Int32)",
+      "Role": "UI",
+      "Translated": "- 仅在此步骤覆盖预设的鞋跟设置",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Purely cosmetic - not wired to anything.",
+      "Context": "System.Void Encore.Windows.SettingsWindow::DrawFaderTooltip(System.String,System.Numerics.Vector4,System.Boolean)",
+      "Role": "UI",
+      "Translated": "仅作装饰，无实际功能。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Scroll through the new features first!",
+      "Context": "System.Void Encore.Windows.PatchNotesWindow::DrawFooter()",
+      "Role": "UI",
+      "Translated": "请先滚动浏览新功能！",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Refresh##depRefresh",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawDependenciesSection()",
+      "Role": "UI",
+      "Translated": "刷新##depRefresh",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Clear##icClear",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "清除##icClear",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Reset##icReset",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "重置##icReset",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "MARK AS READ",
+      "Context": "System.Void Encore.Windows.PatchNotesWindow::DrawFooter()",
+      "Role": "UI",
+      "Translated": "标为已读",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Use Detected",
+      "Context": "System.Void Encore.Windows.PresetEditorWindow::DrawContentInner()",
+      "Role": "UI",
+      "Translated": "用检测结果",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "reset framing",
+      "Context": "System.Void Encore.Windows.RoutineEditorWindow::DrawMarquee()",
+      "Role": "UI",
+      "Translated": "重置构图",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "SAVE ROUTINE",
+      "Context": "System.Void Encore.Windows.RoutineEditorWindow::DrawFooter()",
+      "Role": "UI",
+      "Translated": "保存动作编排",
+      "Source": "library",
+      "PreserveID": true
     }
   ],
   "resources": [],

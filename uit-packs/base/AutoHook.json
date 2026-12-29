@@ -1819,6 +1819,110 @@
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.TableSetupColumn",
       "Translated": "已捕获",
       "Source": "library"
+    },
+    {
+      "Original": "Mooch fish — start with 10 Angler's Art for Makeshift Bait.",
+      "Context": "System.Void AutoHook.Ui.PresetCreator::DrawAutoV1Section()",
+      "Role": "UI",
+      "Translated": "需要以小钓大。请在开钓前备好 10 层捕鱼人之计，以便发动熟练渔技。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Automatic starts disabled by Hard Quit",
+      "Context": "System.Void AutoHook.PluginUi/<>c::<DrawAutoStartLock>b__12_0()",
+      "Role": "UI",
+      "Translated": "强制停止后，自动启动已禁用。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No preset for:",
+      "Context": "System.Void AutoHook.Ui.OceanTripUi::ReadinessTooltip(AutoHook.Modules.Ocean.OceanPresetReadiness/Summary)",
+      "Role": "UI",
+      "Translated": "以下停靠点未设置预设：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Go automatically skips voyages with an uncovered stop.",
+      "Context": "System.Void AutoHook.Ui.OceanTripUi::ReadinessTooltip(AutoHook.Modules.Ocean.OceanPresetReadiness/Summary)",
+      "Role": "UI",
+      "Translated": "自动出发会跳过沿途存在未配置预设停靠点的航次。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Leave",
+      "Context": "System.Void AutoHook.Ui.OceanTripUi::DrawWhen()",
+      "Role": "UI",
+      "Translated": "离开时机",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "0 to disable",
+      "Context": "System.Void AutoHook.Ui.OceanTripUi::DrawPreparation()",
+      "Role": "UI",
+      "Translated": "设为 0 可关闭",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No fisher gearset found",
+      "Context": "System.Void AutoHook.Ui.OceanTripUi::DrawPreparation()",
+      "Role": "UI",
+      "Translated": "未找到捕鱼人的装备套装。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Fish:",
+      "Context": "System.Void AutoHook.Ui.OceanTripUi::DrawAfter()",
+      "Role": "UI",
+      "Translated": "鱼类：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Legendary fish are always kept and are immune from post-voyage actions.",
+      "Context": "System.Void AutoHook.Ui.OceanTripUi::DrawAfter()",
+      "Role": "UI",
+      "Translated": "传说鱼会始终保留，航次结束后的处理操作对其无效。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Keep",
+      "Context": "System.Void AutoHook.Ui.OceanTripUi::DrawScripPurchases()",
+      "Role": "UI",
+      "Translated": "保有量",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "How many to have in your inventory. 0 buys as many as possible.",
+      "Context": "System.Void AutoHook.Ui.OceanTripUi::DrawScripPurchases()",
+      "Role": "UI",
+      "Translated": "希望在背包中保有的数量。设为 0 时会尽可能多地购买。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Precision",
+      "Context": "System.Void AutoHook.Ui.FishDataWindow::DrawIntuitionChain(AutoHook.Data.FishInfo.FishData)",
+      "Role": "UI",
+      "Translated": "精准提钩",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Powerful",
+      "Context": "System.Void AutoHook.Ui.FishDataWindow::DrawIntuitionChain(AutoHook.Data.FishInfo.FishData)",
+      "Role": "UI",
+      "Translated": "强力提钩",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [
@@ -1875,7 +1979,7 @@
       "Original": "Set zero (0) to ignore Min. or Max. timers",
       "Container": "AutoHook.Resources.Localization.UIStrings.resources",
       "Key": "SetZeroToIgnore",
-      "Translated": "设为 0 可忽略最短或最长时间",
+      "Translated": "将对应的计时器设为 0，即可取消最短或最长提钩时间限制。",
       "Source": "library"
     },
     {
@@ -2323,7 +2427,7 @@
       "Original": "Keep {0} scrips",
       "Container": "AutoHook.Resources.Localization.UIStrings.resources",
       "Key": "OceanTrip_ScripReserve",
-      "Translated": "保留 {0} 张票据",
+      "Translated": "至少保留 {0} 张大地工票",
       "Source": "library"
     },
     {
@@ -2568,7 +2672,7 @@
       "Original": "Spend scrips",
       "Container": "AutoHook.Resources.Localization.UIStrings.resources",
       "Key": "OceanTrip_SpendScrips",
-      "Translated": "消耗票据",
+      "Translated": "消耗大地工票",
       "Source": "library"
     },
     {
@@ -3108,6 +3212,34 @@
       "Container": "AutoHook.Resources.Localization.UIStrings.resources",
       "Key": "Size",
       "Translated": "大小",
+      "Source": "library"
+    },
+    {
+      "Original": "Re-enable",
+      "Container": "AutoHook.Resources.Localization.UIStrings.resources",
+      "Key": "Hard_Quit_Reenable",
+      "Translated": "重新允许自动启动",
+      "Source": "library"
+    },
+    {
+      "Original": "When the voyage leaves within",
+      "Container": "AutoHook.Resources.Localization.UIStrings.resources",
+      "Key": "OceanTrip_WhenVoyageLeavesWithin",
+      "Translated": "距离出航不超过",
+      "Source": "library"
+    },
+    {
+      "Original": "top up to",
+      "Container": "AutoHook.Resources.Localization.UIStrings.resources",
+      "Key": "OceanTrip_TopUpTo",
+      "Translated": "补足至",
+      "Source": "library"
+    },
+    {
+      "Original": "min before boarding",
+      "Container": "AutoHook.Resources.Localization.UIStrings.resources",
+      "Key": "OceanTrip_MinBeforeBoarding",
+      "Translated": "分钟前提醒，基准为登船",
       "Source": "library"
     }
   ],

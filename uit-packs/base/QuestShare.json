@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "QuestShare",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-02"
   },
   "entries": [
     {
@@ -355,7 +355,7 @@
       "PreserveID": false,
       "Role": "UI",
       "RoleReason": "→ ImGui.TextUnformatted",
-      "Translated": "确定删除该服务器吗？",
+      "Translated": "确定移除此 API 服务器的本地配置吗？",
       "Source": "library"
     },
     {
@@ -488,6 +488,24 @@
       "Role": "UI",
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.Button",
       "Translated": "添加",
+      "Source": "library"
+    },
+    {
+      "Original": "Note: The URL should be the full URL to the hub endpoint and MUST be http:// or https:// (preferred)",
+      "Translated": "请输入服务器通信端点的完整网址，须以 http:// 或 https:// 开头，推荐使用 https://。",
+      "Context": "QuestShare.Windows.MainWindow.MainWindow.DrawSettingsTab",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextUnformatted",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "If you need help, please visit the Dalamud Discord server and ask in the appropriate channel under plugin-help-forum.",
+      "Translated": "如需帮助，请前往 Dalamud 的 Discord 服务器，在 plugin-help-forum 下的相应频道提问。",
+      "Context": "QuestShare.Windows.MainWindow.MainWindow.DrawSupportButton",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextUnformatted",
+      "PreserveID": false,
       "Source": "library"
     }
   ],

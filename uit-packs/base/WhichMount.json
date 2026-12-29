@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "WhichMount",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-02"
   },
   "entries": [
     {
@@ -548,6 +548,57 @@
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.TableSetupColumn",
       "Translated": "图腾",
       "Source": "library"
+    },
+    {
+      "Original": "Category:",
+      "Translated": "分类：",
+      "Context": "WhichMount.UI.MountDatabaseTab.DrawCategoryDropdown",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Store price in:",
+      "Translated": "商城价格币种：",
+      "Context": "WhichMount.UI.MountDatabaseTab.DrawCurrencyDropdown",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Converted price:",
+      "Translated": "折算价格：",
+      "Context": "WhichMount.UI.MountTableWidgets.AddAcquiredByColumn",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextDisabled",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Locked",
+      "Context": "System.Void WhichMount.UI.MountTracksTab::DrawMainReward(WhichMount.Models.MountTrackModel)",
+      "Role": "UI",
+      "Translated": "未解锁",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This is an approximate price converted from USD.\nThe actual price may change depending on the current exchange rate.",
+      "Context": "System.Void WhichMount.UI.MountTableWidgets::AddAcquiredByColumn(System.String,System.String)",
+      "Role": "UI",
+      "Translated": "此价格由美元换算，仅供参考。\n实际价格可能随汇率变化。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Reset filters",
+      "Context": "System.Void WhichMount.UI.MountDatabaseTab::DrawFilterRow()",
+      "Role": "UI",
+      "Translated": "重置筛选条件",
+      "Source": "library",
+      "PreserveID": true
     }
   ],
   "resources": [],

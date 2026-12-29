@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "DamageTerror",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-03"
   },
   "entries": [
     {
@@ -1943,6 +1943,1313 @@
       "RoleReason": "→ ImGui.TextDisabled",
       "Translated": "刚刚",
       "Source": "library"
+    },
+    {
+      "Original": "Pick the tab you want to set columns for. The meter switches to it as you select. Run this wizard again for another tab.",
+      "Translated": "选择要设置显示列的页签。选中后，统计面板会切换到该页签。要设置其他页签，请再次运行向导。",
+      "Context": "DamageTerror.Gui.SetupWizard.ColumnWizardWindow.DrawTabPickStep",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextWrapped",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "No visible tabs to set up. You can add them in Settings -> Tabs.",
+      "Translated": "当前没有可设置的可见页签。可在“设置”→“页签”中添加页签。",
+      "Context": "DamageTerror.Gui.SetupWizard.ColumnWizardWindow.DrawTabPickStep",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextWrapped",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Put the columns in order. Top of the list is the leftmost column on the meter.",
+      "Translated": "调整各列的顺序。列表最上方的列会显示在统计面板的最左侧。",
+      "Context": "DamageTerror.Gui.SetupWizard.ColumnWizardWindow.DrawOrderStep",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextWrapped",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Columns are set. Labels, formats, colors and widths for each one are in Settings -> Appearance.",
+      "Translated": "显示列已设置好。可在“设置”→“外观”中调整每列的标签、格式、颜色和宽度。",
+      "Context": "DamageTerror.Gui.SetupWizard.ColumnWizardWindow.DrawFinishStep",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextWrapped",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Closing this clears the sample data off the meter.",
+      "Translated": "关闭此向导后，统计面板中的示例数据会被清除。",
+      "Context": "DamageTerror.Gui.SetupWizard.ColumnWizardWindow.DrawFinishStep",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextWrapped",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Party List",
+      "Translated": "小队列表",
+      "Context": "DamageTerror.Gui.ConfigWindow.ConfigWindow.DrawSidebar",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextUnformatted",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Presets",
+      "Translated": "预设",
+      "Context": "DamageTerror.Gui.ConfigWindow.ConfigWindow.DrawSidebar",
+      "Role": "UI",
+      "RoleReason": "→ ImGui.TextUnformatted",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Config Management",
+      "Translated": "配置管理",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::Draw()",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.TextUnformatted, IL_0000 -> IL_000A",
+      "PreserveID": false
+    },
+    {
+      "Original": "Each metric is placed by its own offsets.",
+      "Translated": "各项指标的位置由各自的偏移量决定。",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawMetricsHeader(DamageTerror.Models.PartyListOverlaySettings,DamageTerror.Core.DamageTerrorPlugin)",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.TextDisabled, IL_0056 -> IL_0060",
+      "PreserveID": false
+    },
+    {
+      "Original": "Written into the header text, in the order below.",
+      "Translated": "汇总项按下方顺序写入小队列表标题。",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawTotalsHeader(DamageTerror.Models.PartyListOverlaySettings)",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.TextDisabled, IL_0159 -> IL_0163",
+      "PreserveID": false
+    },
+    {
+      "Original": "Export writes the ticked settings to a file. Import merges a file back in - only the settings it carries change, the rest are left as they are. The current config is backed up first, and you have to reload the plugin for an import to take effect.",
+      "Translated": "导出会将勾选的设置写入文件。导入时只修改文件中包含的设置，其余设置保持原样。导入前会备份当前配置，导入的设置会在重新加载插件后生效。",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawConfigTransferSection()",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.TextWrapped, IL_0014 -> IL_001E",
+      "PreserveID": false
+    },
+    {
+      "Original": "Import these settings from the file?",
+      "Translated": "要从文件中导入这些设置吗？",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawImportConfirmPopup()",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Everything else keeps its current value.",
+      "Translated": "其余设置保持原值。",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawImportConfirmPopup()",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Replace the current configuration with this file?",
+      "Translated": "要用此文件替换当前配置吗？",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawImportConfirmPopup()",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "You'll need to reload Damage Terror for the imported config to take effect.",
+      "Translated": "重新加载 Damage Terror 后，导入的配置才会生效。",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawImportConfirmPopup()",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Don't change any settings before reloading - a save would overwrite the import.",
+      "Translated": "请勿在重新加载前更改设置，否则保存时会覆盖刚导入的配置。",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawImportConfirmPopup()",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No config version - written by an older Damage Terror.",
+      "Translated": "此配置由旧版 Damage Terror 生成，未记录配置版本。",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawImportProvenance(DamageTerror.Services.ImportContents)",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No game version recorded.",
+      "Translated": "未记录游戏版本。",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawImportProvenance(DamageTerror.Services.ImportContents)",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Size on disk:",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.EncounterHistoryTab::Draw()",
+      "Role": "UI",
+      "Translated": "磁盘占用：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "measuring...",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.EncounterHistoryTab::Draw()",
+      "Role": "UI",
+      "Translated": "测量中…",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Talks straight to the IINACT plugin. Nothing else to set up.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawDataSourceStep()",
+      "Role": "UI",
+      "Translated": "直接与 IINACT 插件通信，无需其他设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "For ACT or another parser running outside the game.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawDataSourceStep()",
+      "Role": "UI",
+      "Translated": "适用于 ACT 或其他在游戏外运行的战斗日志分析工具。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This tab is in graph mode - these columns show up in its bars view.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.ColumnWizardWindow::DrawTabPickStep()",
+      "Role": "UI",
+      "Translated": "当前页签处于图表模式，这些列会显示在该页签的条形图视图中。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Nothing enabled yet - go back and tick a few columns.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.ColumnWizardWindow::DrawOrderStep()",
+      "Role": "UI",
+      "Translated": "尚未启用任何列，请返回勾选要显示的列。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Per-job icon IDs are in Settings -> Appearance -> Meter Bars.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.CustomizationWizardWindow::DrawIconsStep()",
+      "Role": "UI",
+      "Translated": "各职业的图标 ID 可在设置的「外观」→「统计条」中查看。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Colors first. The meter next to this window updates as you pick.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.CustomizationWizardWindow::DrawColorsStep()",
+      "Role": "UI",
+      "Translated": "先设置颜色。选取颜色时，旁边的统计面板会同步显示效果。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "How each player's job shows up on their bar.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.CustomizationWizardWindow::DrawIconsStep()",
+      "Role": "UI",
+      "Translated": "设置如何在每位玩家的统计条上显示其职业。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Markings that make your own bar and the rows easier to pick out.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.CustomizationWizardWindow::DrawMarkingsStep()",
+      "Role": "UI",
+      "Translated": "设置醒目标记，方便找到自己的统计条，也更容易分辨各行。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "That's the quick pass. All of this, and a lot more, is in Settings -> Appearance.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.CustomizationWizardWindow::DrawFinishStep()",
+      "Role": "UI",
+      "Translated": "快速设置到这里就完成了。以上选项和更多外观设置都可以在「设置」→「外观」中找到。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Welcome to Damage Terror. This takes a minute, and everything here can be changed later in Settings.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawDataSourceStep()",
+      "Role": "UI",
+      "Translated": "欢迎使用 Damage Terror。花一分钟即可完成设置，这里的选项以后都可以在设置中更改。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "First up: where should the combat data come from?",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawDataSourceStep()",
+      "Role": "UI",
+      "Translated": "首先，选择战斗数据的来源。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Not connected? Keep going anyway - you can sort this out later in Settings -> General.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawDataSourceStep()",
+      "Role": "UI",
+      "Translated": "尚未连接？可以先继续，稍后再到「设置」→「常规」中配置连接。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The meter next to this window is running on sample data. Click a preset to try it on - whatever you leave picked is what you keep.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawAppearanceStep()",
+      "Role": "UI",
+      "Translated": "旁边的统计面板正在显示示例数据。点击预设即可预览，最后选中的预设会保留下来。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Put the meter's parts in the order you want. Tick one to keep it hidden until you hold the reveal keys, which you can set below. The preview updates as you go.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawLayoutStep()",
+      "Role": "UI",
+      "Translated": "按喜好排列统计面板的各个部分。勾选的部分平时隐藏，按住下方设置的快捷键时显示。预览会随调整更新。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Put the meter where you want it. Drag it to move, drag its edges to resize, or use the controls below.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawPositionStep()",
+      "Role": "UI",
+      "Translated": "把统计面板放在合适的位置。拖动面板可移动位置，拖动边缘可调整大小，也可以使用下方的控件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "A couple of choices about how the meter behaves. The rest is in Settings.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawBehaviorStep()",
+      "Role": "UI",
+      "Translated": "在这里选择统计面板的基本行为。其他选项可以在设置中找到。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "All done. A few things worth knowing:",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawFinishStep()",
+      "Role": "UI",
+      "Translated": "设置完成。以下几点可供参考：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "/dt shows or hides the meter.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawFinishStep()",
+      "Role": "UI",
+      "Translated": "输入 /dt 可显示或隐藏统计面板。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "/dt config, or the cog on the meter's title bar, opens the settings.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawFinishStep()",
+      "Role": "UI",
+      "Translated": "输入 /dt config，或点击统计面板标题栏的齿轮图标，即可打开设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "You can run this setup again from Settings -> General.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawFinishStep()",
+      "Role": "UI",
+      "Translated": "可以从「设置」→「常规」重新打开此设置向导。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "There are other wizards too. You can also get to them later from Settings -> General:",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.WizardFinishNav::Draw(DamageTerror.Core.DamageTerrorPlugin,DamageTerror.Gui.SetupWizard.WizardFinishNav/WizardKind,System.Func`1<System.Boolean>,System.Action)",
+      "Role": "UI",
+      "Translated": "还有其他向导可供选择，以后也可以从「设置」→「常规」打开：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No graph metrics enabled. Enable DPS, HPS, or DTPS in the tab's graph settings.",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.GraphViewComponent::Render(System.Collections.Generic.List`1<DamageTerror.Models.CombatantEntry>,DamageTerror.Models.EncounterSnapshot,System.Boolean,DamageTerror.Models.MeterTab,System.String)",
+      "Role": "UI",
+      "Translated": "尚未启用任何图表指标。请在该页签的图表设置中启用 DPS、HPS 或 DTPS。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Not enough graph data yet.",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.GraphViewComponent::Render(System.Collections.Generic.List`1<DamageTerror.Models.CombatantEntry>,DamageTerror.Models.EncounterSnapshot,System.Boolean,DamageTerror.Models.MeterTab,System.String)",
+      "Role": "UI",
+      "Translated": "图表数据暂时不足。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[REPLAY]",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.MainWindow::DrawReplayBar()",
+      "Role": "UI",
+      "Translated": "[回放]",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[REPLAY - DEMO]",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.MainWindow::DrawReplayBarDemo()",
+      "Role": "UI",
+      "Translated": "[演示回放]",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No encounter data. Make sure IINACT is running.",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.MeterWindowHelper::DrawDisconnectNotice(System.String,System.Action,System.Action)",
+      "Role": "UI",
+      "Translated": "暂无战斗数据，请确认 IINACT 正在运行。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No combatants match this tab's filter.",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.MeterWindowHelper::RenderLayoutElements(DamageTerror.Gui.MainWindow.MeterWindowContext&,System.Boolean&)",
+      "Role": "UI",
+      "Translated": "没有符合此页签筛选条件的参战者。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No buff/debuff data available.",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.Detail.BuffsTabRenderer::Render(DamageTerror.Gui.MainWindow.Detail.DetailRenderContext&)",
+      "Role": "UI",
+      "Translated": "暂无增益或减益状态数据。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Not enough data to graph yet.",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.Detail.GraphTabRenderer::Render(DamageTerror.Gui.MainWindow.Detail.DetailRenderContext&)",
+      "Role": "UI",
+      "Translated": "暂无足够的数据用来绘制图表。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No item usage recorded.",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.Detail.ItemsTabRenderer::Render(DamageTerror.Gui.MainWindow.Detail.DetailRenderContext&)",
+      "Role": "UI",
+      "Translated": "没有记录到物品使用情况。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No skill data available.",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.Detail.SkillsTabRenderer::Render(DamageTerror.Gui.MainWindow.Detail.DetailRenderContext&)",
+      "Role": "UI",
+      "Translated": "暂无技能数据。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Theme Preset",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.AppearanceTab::DrawPresetSection(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "主题预设",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Save current settings as a custom preset:",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.AppearanceTab::DrawPresetSection(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "将当前设置保存为自定义预设：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Paste preset JSON from clipboard:",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.AppearanceTab::DrawPresetSection(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "从剪贴板粘贴预设 JSON：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Custom Icons",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.BarsSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "自定义图标",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Using global format settings.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.ColumnFormatHelper::DrawColumnFormatPopup(DamageTerror.Enums.BarColumn,System.Collections.Generic.Dictionary`2<DamageTerror.Enums.BarColumn,DamageTerror.Models.ColumnFormatOverride>)",
+      "Role": "UI",
+      "Translated": "正在使用全局格式设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Damage Terror keeps an automatic copy of your configuration so a corrupt or unreadable file can be recovered.",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawBackupAndRecoverySection()",
+      "Role": "UI",
+      "Translated": "Damage Terror 会自动备份配置，以便在配置文件损坏或无法读取时恢复。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No backup written this session.",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawBackupAndRecoverySection()",
+      "Role": "UI",
+      "Translated": "本次运行期间还没有写入备份。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No recovery files on disk yet.",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawBackupAndRecoverySection()",
+      "Role": "UI",
+      "Translated": "磁盘上还没有可供恢复的文件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Broken",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawBackupAndRecoverySection()",
+      "Role": "UI",
+      "Translated": "已损坏",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Replace the current configuration with this recovery file?",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawRestoreConfirmPopup()",
+      "Role": "UI",
+      "Translated": "要使用此恢复文件替换当前配置吗？",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "You'll need to reload Damage Terror for the restored config to take effect.",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawRestoreConfirmPopup()",
+      "Role": "UI",
+      "Translated": "重新加载 Damage Terror 后，恢复的配置才会生效。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Delete this recovery file?",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawDeleteConfirmPopup()",
+      "Role": "UI",
+      "Translated": "要删除此恢复文件吗？",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Series visibility",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.DetailsSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "数据系列的显示与隐藏",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Series Colors",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.DetailsSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "数据系列颜色",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Delete all encounter history?",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.EncounterHistoryTab::Draw()",
+      "Role": "UI",
+      "Translated": "要删除全部战斗历史记录吗？",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Import from file (recommended for large encounters):",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.EncounterHistoryTab::Draw()",
+      "Role": "UI",
+      "Translated": "从文件导入（推荐用于大型战斗记录）：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Or paste exported encounter JSON:",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.EncounterHistoryTab::Draw()",
+      "Role": "UI",
+      "Translated": "或粘贴已导出的战斗记录 JSON：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No encounters in history yet.",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.EncounterHistoryTab::Draw()",
+      "Role": "UI",
+      "Translated": "暂无战斗历史记录。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Raid DPS:",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.EncounterHistoryTab::Draw()",
+      "Role": "UI",
+      "Translated": "全队 DPS：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Deaths:",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.EncounterHistoryTab::Draw()",
+      "Role": "UI",
+      "Translated": "战斗不能次数：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Combatants:",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.EncounterHistoryTab::Draw()",
+      "Role": "UI",
+      "Translated": "参战者：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Damage Skills:",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.EncounterHistoryTab::Draw()",
+      "Role": "UI",
+      "Translated": "伤害技能：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Healing Skills:",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.EncounterHistoryTab::Draw()",
+      "Role": "UI",
+      "Translated": "治疗技能：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No skill data recorded.",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.EncounterHistoryTab::Draw()",
+      "Role": "UI",
+      "Translated": "未记录到技能数据。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "When enabled, allows loading a custom system font. Disable if you experience crashes.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.FontSection::Draw(DamageTerror.Configuration,DamageTerror.Services.FontService,Dalamud.Interface.IUiBuilder)",
+      "Role": "UI",
+      "Translated": "启用后可以加载自定义系统字体。如果遇到崩溃，请关闭此选项。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Font Selection",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.FontSection::Draw(DamageTerror.Configuration,DamageTerror.Services.FontService,Dalamud.Interface.IUiBuilder)",
+      "Role": "UI",
+      "Translated": "字体选择",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Set the font size for each component independently.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.FontSection::Draw(DamageTerror.Configuration,DamageTerror.Services.FontService,Dalamud.Interface.IUiBuilder)",
+      "Role": "UI",
+      "Translated": "分别设置各组件的字号。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Skill Name Abbreviation",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.FormattingSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "技能名称缩写",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Percent Preview",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.FormattingSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "百分比预览",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Dimensions",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.GraphConfigBlock::Draw(DamageTerror.Configuration,System.Boolean)",
+      "Role": "UI",
+      "Translated": "尺寸",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Display Options",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.GraphConfigBlock::Draw(DamageTerror.Configuration,System.Boolean)",
+      "Role": "UI",
+      "Translated": "显示选项",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Colors",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.GraphConfigBlock::Draw(DamageTerror.Configuration,System.Boolean)",
+      "Role": "UI",
+      "Translated": "颜色",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Value Labels",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.GraphConfigBlock::Draw(DamageTerror.Configuration,System.Boolean)",
+      "Role": "UI",
+      "Translated": "数值标签",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Configure the appearance of the graph view mode. Each tab can be switched to graph view in the Tabs settings page.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.GraphViewSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "设置图表视图的外观。可在页签设置中将各页签切换至图表视图。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Self Highlight",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.GraphViewSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "突出显示自己",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(only shown during replay)",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.LayoutPage::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "（仅在回放期间显示）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Enable meter tabs above to configure them.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.MeterTabsPage::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "启用上方的统计页签后即可进行设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Select a tab from the list to configure it.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.MeterTabsPage::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "从列表中选择要设置的页签。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Custom job filter:",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.MeterTabBasicsSection::DrawCustomJobFilter(DamageTerror.Models.MeterTab)",
+      "Role": "UI",
+      "Translated": "自定义职业筛选：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Graph Lines",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.MeterTabContentSection::Draw(DamageTerror.Models.MeterTab)",
+      "Role": "UI",
+      "Translated": "图表线条",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Skill breakdown",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.MeterTabDetailsSection::Draw(DamageTerror.Models.MeterTab)",
+      "Role": "UI",
+      "Translated": "技能明细",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Metrics",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.MeterTabStatusBarSection::Draw(DamageTerror.Models.MeterTab)",
+      "Role": "UI",
+      "Translated": "统计指标",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Self name color.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.NameFormatSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "自己的名称颜色。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Window is locked. Using these controls will update its pinned position and size.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PositionSizeSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "当前窗口已锁定。使用这些控件会更新窗口固定的位置和大小。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Snap the meter window to a screen edge or corner.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PositionSizeSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "将统计窗口吸附到屏幕边缘或角落。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Sample Data",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.SampleDataPage::Draw()",
+      "Role": "UI",
+      "Translated": "示例数据",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Everything else - hit stats, defense, and group-wide numbers.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.ColumnWizardWindow::DrawMoreStatsStep()",
+      "Role": "UI",
+      "Translated": "其他数据，包括命中统计、防御数据和全队数据。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "DoT Tick",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.GraphViewComponent::Render(System.Collections.Generic.List`1<DamageTerror.Models.CombatantEntry>,DamageTerror.Models.EncounterSnapshot,System.Boolean,DamageTerror.Models.MeterTab,System.String)",
+      "Role": "UI",
+      "Translated": "持续伤害结算",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "DoT Application",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.GraphViewComponent::Render(System.Collections.Generic.List`1<DamageTerror.Models.CombatantEntry>,DamageTerror.Models.EncounterSnapshot,System.Boolean,DamageTerror.Models.MeterTab,System.String)",
+      "Role": "UI",
+      "Translated": "施加持续伤害效果",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "DoT / HoT Markers",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.ConfigHelpers::DrawSkillMarkerSection(System.String,System.String,DamageTerror.Models.SkillMarkerConfig)",
+      "Role": "UI",
+      "Translated": "持续伤害／持续治疗标记",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(Received)",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.GraphViewComponent::Render(System.Collections.Generic.List`1<DamageTerror.Models.CombatantEntry>,DamageTerror.Models.EncounterSnapshot,System.Boolean,DamageTerror.Models.MeterTab,System.String)",
+      "Role": "UI",
+      "Translated": "（受到）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "In-game: Settings -> Plugin Installer -> Damage Terror -> Disable then Enable,",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawRestoreConfirmPopup()",
+      "Role": "UI",
+      "Translated": "在游戏内：设置 -> 插件安装器 -> Damage Terror -> 先禁用，再启用，",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "or run /xlplugin and toggle the plugin from there.",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawRestoreConfirmPopup()",
+      "Role": "UI",
+      "Translated": "或者输入 /xlplugin，在打开的窗口中先禁用再启用该插件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Turning this off restores every node the game owns.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::Draw(DamageTerror.Configuration,DamageTerror.Core.DamageTerrorPlugin)",
+      "Role": "UI",
+      "Translated": "关闭后，将恢复小队列表中所有由游戏原生管理的界面元素。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Seconds after combat ends before the metrics are hidden.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::Draw(DamageTerror.Configuration,DamageTerror.Core.DamageTerrorPlugin)",
+      "Role": "UI",
+      "Translated": "战斗结束后，延迟设定的秒数再隐藏统计数据。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Black is the game's own look; a lighter colour reads as a glow around the text.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::Draw(DamageTerror.Configuration,DamageTerror.Core.DamageTerrorPlugin)",
+      "Role": "UI",
+      "Translated": "黑色与游戏原版外观一致。改用浅色，文字周围会呈现类似发光的效果。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "A text node's size is its font, so the name is sized here rather than scaled.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawNameHeader(DamageTerror.Models.PartyListOverlaySettings)",
+      "Role": "UI",
+      "Translated": "文本元素的大小由字号决定。在此直接调整名字的字号，无需缩放文字。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Fades the number out. The game lays the row out around it either way, so nothing beside it moves.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawPartyIndexHeader(DamageTerror.Models.PartyListOverlaySettings)",
+      "Role": "UI",
+      "Translated": "淡出小队序号。游戏仍会保留它占用的位置，旁边的元素不会移动。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Clears every metric and re-reads each name from the game, dropping anything an earlier session left on it.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawMetricsHeader(DamageTerror.Models.PartyListOverlaySettings,DamageTerror.Core.DamageTerrorPlugin)",
+      "Role": "UI",
+      "Translated": "清除所有统计数据，再从游戏重新读取每个队员的名字，以移除先前会话残留的修改。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Fills the icon row from its right edge, so a member with a few buffs shows them flush right instead of hugging the left.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawStatusHeader(DamageTerror.Models.PartyListOverlaySettings)",
+      "Role": "UI",
+      "Translated": "从图标栏右侧排起。队员只有少量增益时，图标也会贴右显示。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Appended to the \"Party\" / \"Light Party\" label above the list.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawTotalsHeader(DamageTerror.Models.PartyListOverlaySettings)",
+      "Role": "UI",
+      "Translated": "附加在小队列表上方的「小队」或「轻锐小队」标题后。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The bar and number drawn where a player's MP bar would be, counting a chocobo's remaining time down.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawPetTimerHeader(DamageTerror.Models.PartyListOverlaySettings)",
+      "Role": "UI",
+      "Translated": "在小队成员魔力条的位置显示计时条和数字，用于查看陆行鸟搭档的剩余出战时间。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Leaves the time itself drawn.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawPetTimerHeader(DamageTerror.Models.PartyListOverlaySettings)",
+      "Role": "UI",
+      "Translated": "保留剩余时间的数字显示。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The empty bar behind the fill. Its outline and the groove inside it are one piece of artwork, so they go together.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawGaugeOutline(System.String,DamageTerror.Models.GaugeOutlineStyle)",
+      "Role": "UI",
+      "Translated": "这是填充条背后的空槽。外框和槽底属于同一张图，会一同显示。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "A colour multiply, so white leaves the glow as the game draws it.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawGlow(System.String,System.String,System.Single,System.Single,System.Single,System.Numerics.Vector4,System.Action`1<System.Single>,System.Action`1<System.Single>,System.Action`1<System.Single>,System.Action`1<System.Numerics.Vector4>)",
+      "Role": "UI",
+      "Translated": "将所选颜色与光晕原色相乘。选择白色会保留游戏原本的光晕。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Multiplied over the game's own artwork, so white leaves it unchanged.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawTint(System.String,System.String,System.Numerics.Vector4,System.Action`1<System.Numerics.Vector4>)",
+      "Role": "UI",
+      "Translated": "将所选颜色与游戏原图的颜色相乘。选择白色会保留原色。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Puts the label in front of the value, which is how a label reads as a separator.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawMetricStyle(DamageTerror.Enums.BarColumn,DamageTerror.Models.IndividualMetricStyle,System.String,System.Collections.Generic.Dictionary`2<DamageTerror.Enums.BarColumn,System.String>,System.Boolean,System.Boolean,System.Boolean)",
+      "Role": "UI",
+      "Translated": "把标签放在数值前面，作为分隔标记。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Fills this palette with the meter window's current colours.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawBarColors(DamageTerror.Configuration,DamageTerror.Models.PartyListOverlaySettings)",
+      "Role": "UI",
+      "Translated": "将统计窗口当前的配色复制到此处。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Puts the job tag, like [WAR], in front of each name.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.CustomizationWizardWindow::DrawIconsStep()",
+      "Role": "UI",
+      "Translated": "在每个名字前加上 [WAR] 等职业标记。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Off means the meter stays hidden until you open it with /dt.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawBehaviorStep()",
+      "Role": "UI",
+      "Translated": "关闭此项后，统计窗口会保持隐藏，可用 /dt 打开。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The meter fades out a few seconds after a fight ends and comes back for the next one.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawBehaviorStep()",
+      "Role": "UI",
+      "Translated": "战斗结束几秒后淡出统计窗口，下次开战时重新显示。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Untick to watch the countdown that hides the meter after a fight.",
+      "Context": "System.Boolean DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawHideOutOfCombatDemo(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "取消勾选即可查看战斗结束后隐藏统计窗口的倒计时。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No timeline data available — replay unavailable for this encounter.",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.EncounterHeaderComponent::Render()",
+      "Role": "UI",
+      "Translated": "此战斗没有可用的时间轴数据，无法回放。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Setup preview - the replay bar only works during an actual encounter replay.",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.MainWindow::DrawReplayBarDemo()",
+      "Role": "UI",
+      "Translated": "设置预览。回放栏仅在实际回放战斗时可用。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Display a custom image behind the meter window.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.AppearanceGeneralSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "在统计窗口后方显示自定义图片。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Tip: Right-click custom presets in the dropdown to delete or export them.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.AppearanceTab::DrawPresetSection(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "提示：右键单击下拉菜单中的自定义预设，再选择删除或导出。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Set a game icon ID per job (0 = default framed).",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.BarsSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "为各职业指定游戏图标 ID（0 表示带边框的默认图标）。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Click while holding SHIFT to reset",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.ConfigHelpers::ShiftResetButton(System.String)",
+      "Role": "UI",
+      "Translated": "按住 Shift 单击可重置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Force-write the .bak file even if the throttle window hasn't elapsed.",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawBackupAndRecoverySection()",
+      "Role": "UI",
+      "Translated": "即使距上次写入还未达到设定的最短间隔，也立即写入 .bak 备份文件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Saves the current settings, then writes the ticked categories to the chosen location.",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawConfigTransferSection()",
+      "Role": "UI",
+      "Translated": "先保存当前设置，再将勾选的类别导出到所选位置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Merges the chosen file into the config after a confirmation.",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawConfigTransferSection()",
+      "Role": "UI",
+      "Translated": "确认后导入所选文件，文件中包含的设置会覆盖当前配置中的对应设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Encounter history is saved automatically and persists across restarts.",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.EncounterHistoryTab::Draw()",
+      "Role": "UI",
+      "Translated": "战斗记录会自动保存，重启后仍可查看。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Encounter has no replayable timeline data.",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.EncounterHistoryTab::Draw()",
+      "Role": "UI",
+      "Translated": "此战斗没有可回放的时间轴数据。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Enable custom font above to use font selection.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.FontSection::Draw(DamageTerror.Configuration,DamageTerror.Services.FontService,Dalamud.Interface.IUiBuilder)",
+      "Role": "UI",
+      "Translated": "启用上方的自定义字体选项后，即可选择字体。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "K / M suffixed values",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.FormattingSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "带 K／M 后缀的数值",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Raw / Commas values",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.FormattingSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "原数值 / 千位分隔格式",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Values >= this show as K",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.FormattingSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "数值大于或等于此值时，以 K 为后缀显示。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Values >= this show as M",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.FormattingSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "数值大于或等于此值时，以 M 为后缀显示。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Modifier key used by hidden layout elements and header reveal.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.GeneralTab::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "指定用于显示隐藏布局元素和标题栏的修饰键。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "During combat, scroll the graph to show only the most recent time window instead of the full encounter.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.GraphConfigBlock::Draw(DamageTerror.Configuration,System.Boolean)",
+      "Role": "UI",
+      "Translated": "战斗期间自动滚动图表，仅显示最近一段时间的数据。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Only show this component while the modifier key is active.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.LayoutPage::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "仅在修饰键生效时显示此组件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Duplicate tab",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.MeterTabsPage::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "复制此标签页",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Select which jobs to include.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.MeterTabBasicsSection::DrawCustomJobFilter(DamageTerror.Models.MeterTab)",
+      "Role": "UI",
+      "Translated": "选择要纳入统计的职业。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Starts a new line with this metric",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.MeterTabDetailsSection::DrawDetailExtras(DamageTerror.Models.MeterTab,DamageTerror.Enums.BarColumn)",
+      "Role": "UI",
+      "Translated": "从新的一行开始显示此指标。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "These metrics specifically abide by this tab's filters",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.MetricPicker::Draw<T>(System.String,System.Collections.Generic.List`1<T>,System.Func`2<T,System.String>,System.ValueTuple`2<System.String,T[]>[],System.Func`2<T,System.Boolean>,System.Func`2<T,System.String>,System.Boolean)",
+      "Role": "UI",
+      "Translated": "这些指标按此标签页的筛选条件统计。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "These settings apply everywhere player names are displayed.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.NameFormatSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "所有显示玩家姓名的位置都适用这些设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "When enabled, numbers will fluctuate in real-time like a live encounter.",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.SampleDataPage::Draw()",
+      "Role": "UI",
+      "Translated": "启用后，数值会像实战中一样实时变化。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "HoT Tick",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.GraphViewComponent::Render(System.Collections.Generic.List`1<DamageTerror.Models.CombatantEntry>,DamageTerror.Models.EncounterSnapshot,System.Boolean,DamageTerror.Models.MeterTab,System.String)",
+      "Role": "UI",
+      "Translated": "持续治疗结算",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "HoT Application",
+      "Context": "System.Void DamageTerror.Gui.MainWindow.GraphViewComponent::Render(System.Collections.Generic.List`1<DamageTerror.Models.CombatantEntry>,DamageTerror.Models.EncounterSnapshot,System.Boolean,DamageTerror.Models.MeterTab,System.String)",
+      "Role": "UI",
+      "Translated": "施加持续治疗效果",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "How far the bar's left edge tucks back under the job icon.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawBarHeader(DamageTerror.Configuration,DamageTerror.Models.PartyListOverlaySettings)",
+      "Role": "UI",
+      "Translated": "设置条形左缘向职业图标下方缩进的距离。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Bar height in pixels, centred on the job icon.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawBarHeader(DamageTerror.Configuration,DamageTerror.Models.PartyListOverlaySettings)",
+      "Role": "UI",
+      "Translated": "设置条形高度（像素），以职业图标为中心。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Off leaves the colour the game gives the slot number. The name's colour is never used - the two are separate nodes.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawPartyIndexHeader(DamageTerror.Models.PartyListOverlaySettings)",
+      "Role": "UI",
+      "Translated": "关闭时，队员序号保留游戏原有颜色。序号与姓名是独立元素，序号不会使用姓名颜色。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Moves the HP bar only - its number is moved below.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawGaugeHeader(DamageTerror.Models.PartyListOverlaySettings)",
+      "Role": "UI",
+      "Translated": "仅移动体力条。体力数值的位置在下方另行调整。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Moves the MP bar only - its number is moved below.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawGaugeHeader(DamageTerror.Models.PartyListOverlaySettings)",
+      "Role": "UI",
+      "Translated": "仅移动魔力条。魔力数值的位置在下方另行调整。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Moves the left edge right and narrows the bar by the same amount.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawCastBarHeader(DamageTerror.Models.PartyListOverlaySettings)",
+      "Role": "UI",
+      "Translated": "将左缘向右移动，条形宽度相应缩短。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Hold: on only while the keys are held down.\nToggle: press once for on, press again for off.",
+      "Context": "System.Void DamageTerror.Gui.SetupWizard.FirstRunWindow::DrawLayoutStep()",
+      "Role": "UI",
+      "Translated": "按住模式：仅在按住快捷键期间开启。\n切换模式：按一次开启，再按一次关闭。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "How quickly the graph scrolls to the new position.\nHigher = snappier, lower = smoother.",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.GraphConfigBlock::Draw(DamageTerror.Configuration,System.Boolean)",
+      "Role": "UI",
+      "Translated": "图表滚动到新位置的速度。\n数值越高，滚动响应越快。数值越低，滚动越平滑。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Copy from meter",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PartyListSection::DrawBarColors(DamageTerror.Configuration,DamageTerror.Models.PartyListOverlaySettings)",
+      "Role": "UI",
+      "Translated": "复制统计窗口配色",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Bottom",
+      "Context": "System.Boolean DamageTerror.Gui.ConfigWindow.PositionSizeSection::Draw(DamageTerror.Configuration)",
+      "Role": "UI",
+      "Translated": "底部",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Export...##dtExportConfig",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawConfigTransferSection()",
+      "Role": "UI",
+      "Translated": "导出……##dtExportConfig",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Import...##dtImportConfig",
+      "Context": "System.Void DamageTerror.Gui.ConfigWindow.ConfigManagementPage::DrawConfigTransferSection()",
+      "Role": "UI",
+      "Translated": "导入……##dtImportConfig",
+      "Source": "library",
+      "PreserveID": true
     }
   ],
   "resources": [],

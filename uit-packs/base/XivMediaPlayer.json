@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "XivMediaPlayer",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-03"
   },
   "entries": [
     {
@@ -329,6 +329,54 @@
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.Button",
       "Translated": "刷新",
       "Source": "library"
+    },
+    {
+      "Original": "(Banner failed to load)",
+      "Translated": "（横幅加载失败）",
+      "Context": "System.Void XivMediaPlayer.Windows.WatchPartyWindow::DrawBannerImage(System.String,System.Single,System.Single)",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Loading banner...",
+      "Translated": "正在加载横幅……",
+      "Context": "System.Void XivMediaPlayer.Windows.WatchPartyWindow::DrawBannerImage(System.String,System.Single,System.Single)",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "You must be logged in with Discord to post and advertise your watch party.",
+      "Context": "System.Void XivMediaPlayer.Windows.WatchPartyWindow::DrawHostTab()",
+      "Role": "UI",
+      "Translated": "要发布观影派对并进行推广，请先使用 Discord 登录。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "+1 Hr",
+      "Context": "System.Void XivMediaPlayer.Windows.WatchPartyWindow::DrawHostTab()",
+      "Role": "UI",
+      "Translated": "+1 小时",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "+2 Hrs",
+      "Context": "System.Void XivMediaPlayer.Windows.WatchPartyWindow::DrawHostTab()",
+      "Role": "UI",
+      "Translated": "+2 小时",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "+4 Hrs",
+      "Context": "System.Void XivMediaPlayer.Windows.WatchPartyWindow::DrawHostTab()",
+      "Role": "UI",
+      "Translated": "+4 小时",
+      "Source": "library",
+      "PreserveID": true
     }
   ],
   "resources": [],

@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "VFXEditor-Beta",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-30"
   },
   "entries": [
     {
@@ -2649,6 +2649,265 @@
       "RoleReason": "→ CommandInfo.HelpMessage",
       "Translated": "显示或隐藏界面",
       "Source": "library"
+    },
+    {
+      "Original": "Quick Picker",
+      "Context": "System.Void VfxEditor.Ui.Import.ImportDialog::DrawExtensionsBasic()",
+      "Role": "UI",
+      "Translated": "快速选择",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Npc file list provided by ResLogger",
+      "Context": "System.Void VfxEditor.Select.SelectUiUtils::NpcThankYou()",
+      "Role": "UI",
+      "Translated": "NPC 文件列表由 ResLogger 提供。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Replaced",
+      "Context": "System.Void VfxEditor.Interop.Havok.Ui.SkeletonSelector::Draw()",
+      "Role": "UI",
+      "Translated": "已替换",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Component Type",
+      "Context": "System.Void VfxEditor.UldFormat.Component.Node.UldNode::Draw()",
+      "Role": "UI",
+      "Translated": "组件类型",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Changes to this file are potentially detectable",
+      "Context": "System.Void VfxEditor.TmbFormat.TmbFile::DetectableWarning()",
+      "Role": "UI",
+      "Translated": "修改此文件可能会被检测到。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Please don't do anything stupid with this",
+      "Context": "System.Void VfxEditor.TmbFormat.TmbFile::GenericWarning()",
+      "Role": "UI",
+      "Translated": "请谨慎操作。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Header Version: [NEW]",
+      "Context": "System.Void VfxEditor.SklbFormat.Data.SklbNewData::Draw()",
+      "Role": "UI",
+      "Translated": "文件头版本：[新版]",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Header Version: [OLD]",
+      "Context": "System.Void VfxEditor.SklbFormat.Data.SklbOldData::Draw()",
+      "Role": "UI",
+      "Translated": "文件头版本：[旧版]",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Which channels to play when previewing the audio file. Does not affect the .scd file",
+      "Context": "System.Void VfxEditor.ScdFormat.AudioPlayer::DrawChannels()",
+      "Role": "UI",
+      "Translated": "选择预览时播放的声道。此设置不会修改 .scd 文件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[WIP]",
+      "Context": "System.Void VfxEditor.ScdFormat.Sound.Data.SoundRoutingInfo::Draw()",
+      "Role": "UI",
+      "Translated": "[开发中]",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[ELLIPSOID/NORMAL PLANE/THREE-POINT PLANE]",
+      "Context": "System.Void VfxEditor.PhybFormat.Collision.PhybCollision::Draw()",
+      "Role": "UI",
+      "Translated": "[椭球体/法向量定义的平面/三点定义的平面]",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Animation name must start with a valid prefix, such as cbbm_",
+      "Context": "System.Void VfxEditor.PapFormat.PapAnimation::Draw()",
+      "Role": "UI",
+      "Translated": "动画名称必须以有效前缀开头，例如 cbbm_。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No Havok data",
+      "Context": "System.Void VfxEditor.PapFormat.PapFile::DrawAnimations()",
+      "Role": "UI",
+      "Translated": "没有 Havok 数据",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Data Version: [NEW]",
+      "Context": "System.Void VfxEditor.EidFormat.EidBindPointNew::Draw()",
+      "Role": "UI",
+      "Translated": "数据版本：[新版]",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Data Version: [OLD]",
+      "Context": "System.Void VfxEditor.EidFormat.EidBindPointOld::Draw()",
+      "Role": "UI",
+      "Translated": "数据版本：[旧版]",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Color",
+      "Context": "System.Void VfxEditor.AvfxFormat.AvfxCurveKey::DrawColor(VfxEditor.Formats.AvfxFormat.Curve.Lines.LineEditorGroup)",
+      "Role": "UI",
+      "Translated": "颜色",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "WARNING: CYCLICAL",
+      "Context": "System.Void VfxEditor.AvfxFormat.UiNodeGraphView::Draw()",
+      "Role": "UI",
+      "Translated": "警告：存在循环连接",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[Replaced]",
+      "Context": "System.Void VfxEditor.Formats.TextureFormat.Textures.TextureReplace::DrawControls()",
+      "Role": "UI",
+      "Translated": "[已替换]",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Pass Indexes:",
+      "Context": "System.Void VfxEditor.Formats.ShpkFormat.Nodes.ShpkNode::DrawParameters()",
+      "Role": "UI",
+      "Translated": "渲染通道索引：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[NO DYE VALUE]",
+      "Context": "System.Void VfxEditor.Formats.MtrlFormat.Data.Color.MtrlColorRowLegacy::DrawPreview(System.Boolean)",
+      "Role": "UI",
+      "Translated": "[无染色值]",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The current value of Lua variables can be found in the \"Lua Variables\" tab of File > Tools",
+      "Context": "System.Void VfxEditor.TmbFormat.Tmtr::DrawLua()",
+      "Role": "UI",
+      "Translated": "在「文件 > 工具」的「Lua 变量」页签中可以查看 Lua 变量的当前值。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "These values are hard-coded in the game's MotionTimeline sheet, and are based on the animation name",
+      "Context": "System.Void VfxEditor.PapFormat.PapAnimation::Draw()",
+      "Role": "UI",
+      "Translated": "这些数值在游戏的 MotionTimeline 数据表中固定写入，取决于动画名称。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Revised scale, position, and rotation only work on effects which are not attached to a binder. See the \"Binders\" tab for more information.",
+      "Context": "System.Void VfxEditor.AvfxFormat.AvfxMain::Draw()",
+      "Role": "UI",
+      "Translated": "调整后的缩放、位置和旋转只对未附加到绑定器的特效生效。详情见「绑定器」页签。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Exports the selected items, as well as any dependencies they have (such as particles depending on textures). It is recommended to leave this selected.",
+      "Context": "System.Void VfxEditor.AvfxFormat.Dialogs.AvfxExport::Draw()",
+      "Role": "UI",
+      "Translated": "导出所选项目及其依赖项，例如粒子所用的纹理。建议保持勾选。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Ctrl+Left Click",
+      "Context": "System.Void VfxEditor.Formats.AvfxFormat.Curve.Lines.LineEditorGroup::DrawControls(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "Ctrl + 左键单击",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "to add a new point",
+      "Context": "System.Void VfxEditor.Formats.AvfxFormat.Curve.Lines.LineEditorGroup::DrawControls(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "添加一个新点",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "to selected a point",
+      "Context": "System.Void VfxEditor.Formats.AvfxFormat.Curve.Lines.LineEditorGroup::DrawControls(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "选中一个点",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Hold",
+      "Context": "System.Void VfxEditor.Formats.AvfxFormat.Curve.Lines.LineEditorGroup::DrawControls(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "按住",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "to select multiple points",
+      "Context": "System.Void VfxEditor.Formats.AvfxFormat.Curve.Lines.LineEditorGroup::DrawControls(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "可选中多个点",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Context": "ToolsDialog.DrawBody",
+      "Original": "Lua Variables",
+      "PreserveID": true,
+      "Role": "UI",
+      "RoleReason": "→ ImGui.BeginTabItem",
+      "Source": "library",
+      "Translated": "Lua 变量"
+    },
+    {
+      "Context": "AvfxModel.Draw",
+      "Original": "Replace Emitters",
+      "PreserveID": true,
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Button",
+      "Source": "library",
+      "Translated": "替换发射器"
+    },
+    {
+      "Context": "AvfxModel.DrawModel3D",
+      "Original": "Show Edges",
+      "PreserveID": true,
+      "Role": "UI",
+      "RoleReason": "→ ImGui.Checkbox",
+      "Source": "library",
+      "Translated": "显示边缘"
     }
   ],
   "resources": [],

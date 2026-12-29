@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "AnoMech",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-03"
   },
   "entries": [
     {
@@ -2159,6 +2159,331 @@
       "RoleReason": "→ ImGui.TableSetupColumn",
       "Translated": "名称",
       "Source": "library"
+    },
+    {
+      "Original": "Multiplayer server",
+      "Translated": "多人联机服务器",
+      "Context": "AnoMech.Windows.ConfigWindow.DrawMultiplayerServer",
+      "Source": "library",
+      "Role": "UI",
+      "PreserveID": false,
+      "RoleReason": "ImGui.TextUnformatted, IL_000A"
+    },
+    {
+      "Original": "Changes apply the next time you host or join.",
+      "Translated": "更改将在下次创建或加入房间时生效。",
+      "Context": "AnoMech.Windows.ConfigWindow.DrawMultiplayerServer",
+      "Source": "library",
+      "Role": "UI",
+      "PreserveID": false,
+      "RoleReason": "ImGui.TextDisabled, IL_0025"
+    },
+    {
+      "Original": "No address set",
+      "Translated": "尚未设置地址",
+      "Context": "AnoMech.Windows.MultiplayerUi.DrawServer",
+      "Source": "library",
+      "Role": "UI",
+      "PreserveID": false,
+      "RoleReason": "ImGui.TextColored, IL_00A6"
+    },
+    {
+      "Original": "Custom server",
+      "Translated": "自定义服务器",
+      "Context": "AnoMech.Windows.MultiplayerUi.DrawServer",
+      "Source": "library",
+      "Role": "UI",
+      "PreserveID": false,
+      "RoleReason": "ImGui.TextDisabled, IL_011A"
+    },
+    {
+      "Original": "This server needs a password. Enter it in Settings.",
+      "Translated": "此服务器需要密码。请在设置中输入。",
+      "Context": "AnoMech.Windows.MultiplayerUi.DrawServer",
+      "Source": "library",
+      "Role": "UI",
+      "PreserveID": false,
+      "RoleReason": "ImGui.TextColored, IL_0149"
+    },
+    {
+      "Original": "Server",
+      "Context": "System.String AnoMech.Windows.MultiplayerUi::DrawServer()",
+      "Role": "UI",
+      "Translated": "服务器",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "● Online",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawServerStatus(AnoMech.Windows.RelayServerStatus/Reachability)",
+      "Role": "UI",
+      "Translated": "● 在线",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "● Can't reach",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawServerStatus(AnoMech.Windows.RelayServerStatus/Reachability)",
+      "Role": "UI",
+      "Translated": "● 无法连接",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "● Checking...",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawServerStatus(AnoMech.Windows.RelayServerStatus/Reachability)",
+      "Role": "UI",
+      "Translated": "● 正在检查……",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Locations:",
+      "Context": "System.Void AnoMech.Windows.ConfigWindow::DrawLocations(System.String)",
+      "Role": "UI",
+      "Translated": "服务器地区：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Host on",
+      "Context": "System.Void AnoMech.Windows.ConfigWindow::DrawHostOn()",
+      "Role": "UI",
+      "Translated": "创建房间时使用的服务器",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Titan jumps to:",
+      "Context": "System.Void AnoMech.Scenarios.Uwu.P3TitanGaols.UwuP3TitanGaolsSettingsWindow::Draw()",
+      "Role": "UI",
+      "Translated": "泰坦跳向：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Doesn't look like a valid server address.",
+      "Context": "System.Void AnoMech.Windows.ConfigWindow::DrawMultiplayerServer()",
+      "Role": "UI",
+      "Translated": "请输入有效的服务器地址。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Multiplayer",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawSetupScreen(System.Action)",
+      "Role": "UI",
+      "Translated": "多人模式",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Starting session...",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawSessionStrip(AnoMech.Windows.PartyPanelWindow)",
+      "Role": "UI",
+      "Translated": "正在创建会话……",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Hosting",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawSessionStrip(AnoMech.Windows.PartyPanelWindow)",
+      "Role": "UI",
+      "Translated": "正在主持会话",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "⚠ Different AnoMech build than the host -- update before taking a seat.",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawSessionMessages(AnoMech.ScenarioSelection)",
+      "Role": "UI",
+      "Translated": "⚠ 你的 AnoMech 版本与房主不同，请先更新再入座。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Set by the host -- everything random.",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawScenarioSettings(AnoMech.Scenarios.IScenario)",
+      "Role": "UI",
+      "Translated": "由房主设置；各项均为随机。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This scenario doesn't support multiplayer.",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawScenarioSettings(AnoMech.Scenarios.IScenario)",
+      "Role": "UI",
+      "Translated": "此场景不支持多人模式。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Pick a seat, then what that player gets. Anyone left on Auto gets the fight's own roll.",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawAssignMechanicsButton(AnoMech.Scenarios.IScenario,System.Boolean,System.String)",
+      "Role": "UI",
+      "Translated": "先选一个座位，再指定该玩家的机制分配。保留为「自动」的玩家会按战斗机制随机分配。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "bot",
+      "Context": "System.Void AnoMech.Windows.PartyPanelWindow::DrawSeats()",
+      "Role": "UI",
+      "Translated": "机器人",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No seat yet",
+      "Context": "System.Void AnoMech.Windows.PartyPanelWindow::DrawLobby()",
+      "Role": "UI",
+      "Translated": "尚未入座",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "They stay out of this session until you unban them.",
+      "Context": "System.Void AnoMech.Windows.PartyPanelWindow::DrawConfirmPopup()",
+      "Role": "UI",
+      "Translated": "解除封禁后，对方才能重新加入此会话。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Thunder III plan (planning tank bots will follow):",
+      "Context": "System.Void AnoMech.Scenarios.Umad.P3LimitCut.UmadP3LimitCutSettingsWindow::DrawThunderIIIPlan()",
+      "Role": "UI",
+      "Translated": "暴雷应对方案（由机器人操控的坦克会按此执行）：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Everything here is per player -- use the button below.",
+      "Context": "System.Void AnoMech.Scenarios.Umad.P3BlackHole.UmadP3BlackHoleSettingsWindow::Draw()",
+      "Role": "UI",
+      "Translated": "这里的设置需按玩家分别配置，请使用下方按钮。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Asks the default server which locations it has.",
+      "Context": "System.Void AnoMech.Windows.ConfigWindow::DrawLocations(System.String)",
+      "Role": "UI",
+      "Translated": "查询默认服务器提供的可用位置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Where sessions you host run. Players who join are connected there automatically.",
+      "Context": "System.Void AnoMech.Windows.ConfigWindow::DrawHostOn()",
+      "Role": "UI",
+      "Translated": "由你创建的会话会在所选服务器上运行。加入的玩家会自动连接该服务器。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The host picks the scenario.",
+      "Context": "System.Void AnoMech.Windows.MainWindow::DrawZoneScenarios(AnoMech.Scenarios.IZone,System.Single)",
+      "Role": "UI",
+      "Translated": "由房主选择场景。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Takes the whole party back to the inn. Everyone stays in the session.",
+      "Context": "System.Void AnoMech.Windows.MainWindow::DrawPrimaryActions(AnoMech.Core.Game.Game,System.Boolean)",
+      "Role": "UI",
+      "Translated": "将全队送回旅馆房间，所有人仍留在当前会话中。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Disabled in a multiplayer session.",
+      "Context": "System.Void AnoMech.Windows.MainWindow::DrawRunOptions(AnoMech.Core.Game.Game,AnoMech.Core.Game.PracticeLoop,System.Boolean)",
+      "Role": "UI",
+      "Translated": "多人会话中禁用此选项。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Only the host's selection is used in multiplayer.",
+      "Context": "System.Void AnoMech.Windows.MainWindow::DrawStratSelector(System.Boolean)",
+      "Role": "UI",
+      "Translated": "多人模式下以房主选择的打法为准。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Run the server on this PC and host a session on it.",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawSetupScreen(System.Action)",
+      "Role": "UI",
+      "Translated": "在这台电脑上运行服务器，并在该服务器上创建会话。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Choose the server in Settings.",
+      "Context": "System.String AnoMech.Windows.MultiplayerUi::DrawServer()",
+      "Role": "UI",
+      "Translated": "在设置中选择服务器。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No answer from this server. Check the address, or try again later.",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawServerStatus(AnoMech.Windows.RelayServerStatus/Reachability)",
+      "Role": "UI",
+      "Translated": "此服务器未响应。请检查地址，或稍后重试。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "End the session for everyone and go back to solo play.",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawSessionStrip(AnoMech.Windows.PartyPanelWindow)",
+      "Role": "UI",
+      "Translated": "为所有玩家结束当前会话，然后返回单人模式。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Locked while the fight is running -- changes apply to the next start.",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawScenarioSettings(AnoMech.Scenarios.IScenario)",
+      "Role": "UI",
+      "Translated": "战斗期间锁定，改动会在下次开始战斗时生效。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The main tank is never gaoled, so this does nothing when you play main tank.",
+      "Context": "System.Void AnoMech.Scenarios.Uwu.P3TitanGaols.UwuP3TitanGaolsSettingsWindow::Draw()",
+      "Role": "UI",
+      "Translated": "主坦不会被关进石牢，因此你担任主坦时，此选项不会生效。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Sessions you host run on this server. Players who join are connected to it automatically.\nPick a different server in Settings.",
+      "Context": "System.Void AnoMech.Windows.MultiplayerUi::DrawHostTarget(AnoMech.Multiplayer.RelayGroupInfo)",
+      "Role": "UI",
+      "Translated": "你主持的会话在此服务器上运行。加入的玩家会自动连接到它。\n可在设置中切换服务器。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Connect to see available locations",
+      "Context": "System.Void AnoMech.Windows.ConfigWindow::DrawLocations(System.String)",
+      "Role": "UI",
+      "Translated": "连接后查看可用地点",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Change...",
+      "Context": "System.String AnoMech.Windows.MultiplayerUi::DrawServer()",
+      "Role": "UI",
+      "Translated": "更改……",
+      "Source": "library",
+      "PreserveID": true
     }
   ],
   "resources": [],

@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "Orbwalker",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-03"
   },
   "entries": [
     {
@@ -669,6 +669,24 @@
       "Role": "UI",
       "RoleReason": "→ ImGui.Checkbox",
       "Translated": "纵向排列",
+      "Source": "library"
+    },
+    {
+      "Original": "Movement Release Button:",
+      "Context": "Orbwalker.UI.DrawKeybind(String,GamepadButtons&)",
+      "PreserveID": false,
+      "Role": "UI",
+      "RoleReason": "DrawKeybind IL_000E/0013/0018 → ImGuiEx.Text → ImGui.TextUnformatted",
+      "Translated": "解除移动限制的手柄按键：",
+      "Source": "library"
+    },
+    {
+      "Original": "Movement Release Key:",
+      "Context": "Orbwalker.UI.DrawKeybind(String,Keys&)",
+      "PreserveID": false,
+      "Role": "UI",
+      "RoleReason": "DrawKeybind IL_000E/0013/0018 → ImGuiEx.Text → ImGui.TextUnformatted",
+      "Translated": "解除移动限制的键鼠按键：",
       "Source": "library"
     }
   ],

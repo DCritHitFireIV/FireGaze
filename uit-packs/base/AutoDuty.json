@@ -488,7 +488,7 @@
       "PreserveID": true,
       "Role": "UI",
       "RoleReason": "→ ImGui.Button",
-      "Translated": "停止",
+      "Translated": "停止###Stop1",
       "Source": "library"
     },
     {
@@ -694,6 +694,54 @@
       "RoleReason": "→ ImGuiEx.EnumCombo",
       "Translated": "目标",
       "Source": "library"
+    },
+    {
+      "Original": "You need to do the basic setup below. Enjoy",
+      "Context": "System.Void AutoDuty.Windows.MainWindow::EzTabBar(System.String,System.String,System.String,Dalamud.Bindings.ImGui.ImGuiTabBarFlags,System.ValueTuple`4<System.String,System.Action,System.Nullable`1<System.Numerics.Vector4>,System.Boolean>[])",
+      "Role": "UI",
+      "Translated": "请先完成下方的基本设置。祝你玩得开心！",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "There is a camp before the next fight",
+      "Context": "System.Void AutoDuty.Managers.CrucibleBoardWindow::Draw()",
+      "Role": "UI",
+      "Translated": "下一场战斗前有帐篷可休息",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "There is no camp before the next fight",
+      "Context": "System.Void AutoDuty.Managers.CrucibleBoardWindow::Draw()",
+      "Role": "UI",
+      "Translated": "下一场战斗前没有帐篷可休息",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Right-click to clear filters.",
+      "Context": "System.Boolean AutoDuty.Logging.ColumnFlags`2::DrawFilter()",
+      "Role": "UI",
+      "Translated": "右键点击可清除筛选条件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Position##originPosition",
+      "Context": "System.Void AutoDuty.Data.PathActionConditionDistance::DrawConfig()",
+      "Role": "UI",
+      "Translated": "取当前位置##originPosition",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Position##targetPosition",
+      "Context": "System.Void AutoDuty.Data.PathActionConditionDistance::DrawConfig()",
+      "Role": "UI",
+      "Translated": "取当前位置##targetPosition",
+      "Source": "library",
+      "PreserveID": true
     }
   ],
   "resources": [

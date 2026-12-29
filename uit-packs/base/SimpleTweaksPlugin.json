@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "SimpleTweaksPlugin",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-03"
   },
   "entries": [
     {
@@ -2232,6 +2232,677 @@
       "RoleReason": "→ ImGui.TreeNode",
       "Translated": "下一步 ",
       "Source": "library"
+    },
+    {
+      "Original": "Select which direction relative to Currency Display to show new items",
+      "Translated": "以货币栏为基准，选择新增物品的显示方向。",
+      "Context": "ExpandedCurrencyDisplay.DrawDirectionComboBox",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Expanded Currency Display → ImGui.TextUnformatted IL_000A",
+      "PreserveID": false
+    },
+    {
+      "Original": "Grid Spacing: ",
+      "Translated": "网格间距： ",
+      "Context": "ExpandedCurrencyDisplay.DrawGridConfig",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Expanded Currency Display → ImGui.Text IL_020F",
+      "PreserveID": false
+    },
+    {
+      "Original": "Search and select items to display",
+      "Translated": "搜索并选择要显示的物品",
+      "Context": "ExpandedCurrencyDisplay.DrawAddCurrency",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Expanded Currency Display → ImGui.TextUnformatted IL_000A",
+      "PreserveID": false
+    },
+    {
+      "Original": "Search for Items Above",
+      "Translated": "请在上方搜索物品",
+      "Context": "ExpandedCurrencyDisplay.DrawAddCurrency",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Expanded Currency Display → ImGui.TextUnformatted IL_011C",
+      "PreserveID": false
+    },
+    {
+      "Original": "Items being displayed:\n",
+      "Translated": "当前显示的物品：\n",
+      "Context": "ExpandedCurrencyDisplay.DrawCurrencies",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Expanded Currency Display → ImGui.TextUnformatted IL_000A",
+      "PreserveID": false
+    },
+    {
+      "Original": "Manage Locked Windows",
+      "Translated": "管理已锁定的窗口",
+      "Context": "LockWindowPosition.DrawConfig",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Lock Window Positions → ImGui.Text IL_000A",
+      "PreserveID": false
+    },
+    {
+      "Original": "You can also manage locked windows through their context menus.",
+      "Translated": "也可以通过窗口的右键菜单管理锁定状态。",
+      "Context": "LockWindowPosition.DrawConfig",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Lock Window Positions → ImGui.TextDisabled IL_0019",
+      "PreserveID": false
+    },
+    {
+      "Original": "Add FC:",
+      "Translated": "添加部队：",
+      "Context": "CustomFreeCompanyTags.DrawConfig",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Add PC:",
+      "Translated": "添加玩家角色：",
+      "Context": "CustomFreeCompanyTags.DrawConfig",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Equipment will be searched for in the armoury chest and main inventory.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.EquipFromHotbar::DrawConfig()",
+      "Role": "UI",
+      "Translated": "将在兵装库和物品栏中查找装备。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "If multiple matching items are in your inventory, the first in inventory will be used.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.EquipFromHotbar::DrawConfig()",
+      "Role": "UI",
+      "Translated": "如果物品栏里有多件符合条件的物品，将使用其中第一件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "When equipping a ring, hold the SHIFT key to equip to left finger.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.EquipFromHotbar::DrawConfig()",
+      "Role": "UI",
+      "Translated": "装备戒指时，按住 Shift 键可将其装备到左手。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This tweak will increase the resolution of screenshots taken in game. It will NOT increase the scale of your HUD/plugin windows.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.HighResScreenshots::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "此项微调可提高游戏截图的分辨率，界面元素和插件窗口的缩放比例保持不变。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Your HUD will appear smaller while the screenshot is processing.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.HighResScreenshots::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "处理截图期间，界面元素看起来会变小。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Higher scale will take longer and use more resources.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.HighResScreenshots::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "缩放倍率越高，处理时间越长，占用的资源也越多。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The higher the scale is, the longer the delay lasts. Experiment with these settings to find the best options for your system.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.HighResScreenshots::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "倍率越高，延迟越久。你可以调整这些设置，找到适合自己电脑的配置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The game WILL crash if you set the scale too high.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.HighResScreenshots::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "倍率过高会导致游戏崩溃。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Locked Items:",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.NoSellList::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "已锁定的物品：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Modifier Keys to Auto Sell:",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.QuickSellItems::DrawConfig()",
+      "Role": "UI",
+      "Translated": "自动出售时使用的修饰键：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Select bars to sync between jobs.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.SyncCrafterBars::DrawConfig()",
+      "Role": "UI",
+      "Translated": "选择要在各制作职业之间同步的快捷栏和十字热键栏。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Select bars to sync between miner and botanist.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.SyncGathererBars::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "选择要在采矿工与园艺工之间同步的热键栏。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Do not change default if dialog text contains:",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.AlwaysYes::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "对话框文字包含以下内容时，保留默认选项：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Note: Map colors will only update upon closing and re-opening the map. The minimap will update instantly. Actual displayed colors may differ slightly due to transparency effects.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.ChangeMapAreaColors::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "更改后的颜色会在重新打开地图时生效，小地图会立即更新。受透明度影响，实际显示的颜色可能略有不同。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Begin and end Italics.",
+      "Context": "SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomFreeCompanyTags/ChangeType SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomFreeCompanyTags::TagCustomizationEditor(System.String&,SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomFreeCompanyTags/TagCustomization,System.Boolean,System.Boolean)",
+      "Role": "UI",
+      "Translated": "设置斜体文本的起止位置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The character's existing FC tag.",
+      "Context": "SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomFreeCompanyTags/ChangeType SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomFreeCompanyTags::TagCustomizationEditor(System.String&,SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomFreeCompanyTags/TagCustomization,System.Boolean,System.Boolean)",
+      "Role": "UI",
+      "Translated": "角色当前的部队简称。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The character's current job level.",
+      "Context": "SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomFreeCompanyTags/ChangeType SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomFreeCompanyTags::TagCustomizationEditor(System.String&,SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomFreeCompanyTags/TagCustomization,System.Boolean,System.Boolean)",
+      "Role": "UI",
+      "Translated": "角色当前职业的等级。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The name of the character's homeworld.",
+      "Context": "SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomFreeCompanyTags/ChangeType SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomFreeCompanyTags::TagCustomizationEditor(System.String&,SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomFreeCompanyTags/TagCustomization,System.Boolean,System.Boolean)",
+      "Role": "UI",
+      "Translated": "角色所属服务器的名称。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Format Invalid",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomTimeFormat::DrawClockConfig(System.Int32,System.String,System.String,System.Boolean&,System.Boolean&,System.String&,SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomTimeFormat/MoveAction&,System.DateTimeOffset)",
+      "Role": "UI",
+      "Translated": "格式无效",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Select which direction relative to Cast Bar to show interrupt icon",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.ImprovedInterruptableCastbars::DrawConfig()",
+      "Role": "UI",
+      "Translated": "选择打断图标相对于咏唱条的显示方向",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Windows to keep open when accessing retainers, shops or market board:",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.KeepOpen::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "与雇员交互或打开商店、市场布告板时保持打开的窗口：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Hide toast if text contains:",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.NotificationToastAdjustments::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "隐藏含有以下文字的弹出提示：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Free company data is not available.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.RenameFreeCompanyChestTabs::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "暂时无法获取部队数据。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Ability name vertical offset",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.ShiftTargetCastBarText::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "技能名称的垂直偏移量",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[Disabled]",
+      "Context": "System.Void SimpleTweaksPlugin.SimpleTweaksPluginConfig::DrawConfigUI()",
+      "Role": "UI",
+      "Translated": "[已禁用]",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Image Loading...",
+      "Context": "System.Void SimpleTweaksPlugin.TweakSystem.BaseTweak::DrawCommon()",
+      "Role": "UI",
+      "Translated": "正在加载图片...",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This Tweak will allow FFXIV to read all keystrokes from your computer while it is running. While care has been taken to ensure that this is done safely (and the game does nothing when it's not in focus), this may trigger certain antivirus or security software. In rare conditions, this Tweak may also cause input lag in other applications while FFXIV is open.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.KeyInterrupt::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "启用此微调后，最终幻想14运行期间可以读取电脑上的所有按键输入。此功能已采取安全措施，游戏窗口不在前台时也不会响应按键，但仍可能触发某些杀毒或安全软件。在少数情况下，游戏运行时此微调也可能导致其他应用出现输入延迟。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Enable for:",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.AlwaysYes::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "适用范围：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Duty Selection",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.ColoredDutyRoulette::DrawConfig()",
+      "Role": "UI",
+      "Translated": "副本选择",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Error: Failed to get ET config.",
+      "Context": "System.Boolean SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomTimeFormat::DrawClockConfig(System.Int32,System.Int32,System.String[],System.Boolean&,SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomTimeFormat/MoveAction&)",
+      "Role": "UI",
+      "Translated": "错误：无法读取艾欧泽亚时间设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Error: Failed to get LT config.",
+      "Context": "System.Boolean SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomTimeFormat::DrawClockConfig(System.Int32,System.Int32,System.String[],System.Boolean&,SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomTimeFormat/MoveAction&)",
+      "Role": "UI",
+      "Translated": "错误：无法读取本地时间设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Error: Failed to get ST config.",
+      "Context": "System.Boolean SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomTimeFormat::DrawClockConfig(System.Int32,System.Int32,System.String[],System.Boolean&,SimpleTweaksPlugin.Tweaks.UiAdjustment.CustomTimeFormat/MoveAction&)",
+      "Role": "UI",
+      "Translated": "错误：无法读取服务器时间设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Banners will be displayed here if they are detected. Come back when you see one you want to block.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.HideUnwantedBanner::DrawConfig()",
+      "Role": "UI",
+      "Translated": "检测到的横幅会显示在这里。看到想屏蔽的横幅后，请回到此处进行设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Limiting:",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.LimitTargetStatusEffects::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "显示数量限制：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Filtering:",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.LimitTargetStatusEffects::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "状态筛选：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Note: Your status effects will never be filtered and the filtering is disabled in PvP and on you.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.LimitTargetStatusEffects::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "注意：自身的状态效果始终不会被筛除。PvP 中也不会筛除状态效果。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Custom filtered status (added to the setting above):",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.LimitTargetStatusEffects::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "额外筛除的状态效果（在上方设置的基础上追加）：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Could not load status sheet, custom filtered status are unavailable.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.LimitTargetStatusEffects::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "无法加载状态效果数据表，不能设置额外筛除的状态效果。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "All Other Channels",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.Chat.ChatNameColours::DrawChannelConfig(Dalamud.Game.Text.XivChatType,SimpleTweaksPlugin.Tweaks.Chat.ChatNameColours/ChannelConfig&)",
+      "Role": "UI",
+      "Translated": "其他所有频道",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Please close the character config window to make changes to this tweak.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.Chat.ImprovedFontSizes::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "请先关闭角色设置窗口，再修改此微调的设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Command must not contain any spaces.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.AbstractTweaks.CommandTweak::DrawCommandEditor(System.Boolean)",
+      "Role": "UI",
+      "Translated": "指令中不能包含空格。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Main Command",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.AbstractTweaks.CommandTweak::DrawCommandEditor(System.Boolean)",
+      "Role": "UI",
+      "Translated": "主指令",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": " + RIGHT CLICK",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.QuickSellItems::DrawConfig()",
+      "Role": "UI",
+      "Translated": " + 右键单击",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Tweak managers contain additional tweaks. If the manager is disabled all tweaks it contains will also be disabled until the manager is enabled again.",
+      "Context": "System.Void SimpleTweaksPlugin.SimpleTweaksPluginConfig::DrawConfigUI()",
+      "Role": "UI",
+      "Translated": "微调管理器包含更多微调功能。停用管理器会一并停用其中的所有微调，重新启用管理器后即可恢复。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Tweak providers allow for loading tweaks from other sources. Only use providers created by someone you trust.",
+      "Context": "System.Void SimpleTweaksPlugin.SimpleTweaksPluginConfig::DrawConfigUI()",
+      "Role": "UI",
+      "Translated": "微调提供程序可从其他来源加载微调。请只使用你信任的人制作的提供程序。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Use an alternative method to send the alias.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.CommandAlias::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "改用另一种方式发送别名命令。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Failed to locate address needed for this option.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.HighResScreenshots::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "未能定位此选项所需的游戏地址。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Hold SHIFT to confirm delete.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.NoSellList::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "按住 Shift 键确认删除。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Loads list of items from clipboard. One item per line, supports Teamcraft item list format.",
+      "Context": "System.Boolean SimpleTweaksPlugin.Tweaks.NoSellList::<DrawConfig>g__ShowList|9_0(System.Collections.Generic.HashSet`1<System.UInt32>)",
+      "Role": "UI",
+      "Translated": "从剪贴板载入物品列表，每行一件物品。支持 Teamcraft 的物品列表格式。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Shared Hotbars will not be synced",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.SyncCrafterBars::DrawConfig()",
+      "Role": "UI",
+      "Translated": "不会同步共享热键栏。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Shared Cross Hotbars will not be synced",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.SyncCrafterBars::DrawConfig()",
+      "Role": "UI",
+      "Translated": "不会同步共享十字热键栏。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Remove Column",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.ExpandedCurrencyDisplay::DrawGridConfig()",
+      "Role": "UI",
+      "Translated": "移除此列",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "To track HQ items such as Tinctures or Foods, enable 'HQ Item'",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.ExpandedCurrencyDisplay::DrawAddCurrency()",
+      "Role": "UI",
+      "Translated": "要追踪幻药、食物等高品质物品，请启用「高品质物品」。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "To track Collectible items.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.ExpandedCurrencyDisplay::DrawAddCurrency()",
+      "Role": "UI",
+      "Translated": "用于追踪收藏品。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Return to main layout",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.ExpandedCurrencyDisplay::DrawCurrencies()",
+      "Role": "UI",
+      "Translated": "返回主布局",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "If enabled, grand company seals will be automatically adjusted to show your current grand company.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.ExpandedCurrencyDisplay::DrawCurrencies()",
+      "Role": "UI",
+      "Translated": "启用后，军票的显示会自动切换为角色当前所属大国防联军的军票。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "CTRL+Click to set exact value.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.MinimapAdjustments::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "按住 Ctrl 键并单击，可输入精确数值。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Above progress bar",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.ShiftTargetCastBarText::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "进度条上方",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Original Position",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.ShiftTargetCastBarText::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "原始位置",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Below progress bar",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.ShiftTargetCastBarText::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "进度条下方",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Saves the current chat message to history when recalling history, preventing you from losing a message you wrote.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.Chat.ImprovedSentMessageHistory::DrawConfig()",
+      "Role": "UI",
+      "Translated": "翻阅聊天输入历史时，会先把当前输入的消息保存到历史记录，避免丢失尚未发送的内容。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The normal style with a white background.",
+      "Context": "System.Void SimpleTweaksPlugin.TweakSystem.BaseTweak::DrawAutoConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "白色背景的普通样式。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "A style with lights on the top and bottom border.",
+      "Context": "System.Void SimpleTweaksPlugin.TweakSystem.BaseTweak::DrawAutoConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "上下边缘带灯光的样式。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "A style used for when characters are shouting.",
+      "Context": "System.Void SimpleTweaksPlugin.TweakSystem.BaseTweak::DrawAutoConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "角色喊叫时使用的样式。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Shout but with flatter edges.",
+      "Context": "System.Void SimpleTweaksPlugin.TweakSystem.BaseTweak::DrawAutoConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "边缘更平直的喊话样式。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The style used when dragons (and some other NPCs) talk.",
+      "Context": "System.Void SimpleTweaksPlugin.TweakSystem.BaseTweak::DrawAutoConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "龙族及部分其他 NPC 说话时使用的样式。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The style used for Allagan machinery.",
+      "Context": "System.Void SimpleTweaksPlugin.TweakSystem.BaseTweak::DrawAutoConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "亚拉戈机械使用的样式。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The style used for system messages.",
+      "Context": "System.Void SimpleTweaksPlugin.TweakSystem.BaseTweak::DrawAutoConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "系统消息使用的样式。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "A mixture of the system message style and the dragon style.",
+      "Context": "System.Void SimpleTweaksPlugin.TweakSystem.BaseTweak::DrawAutoConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "结合系统消息与龙族对话的样式。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The system message style with a purple background.",
+      "Context": "System.Void SimpleTweaksPlugin.TweakSystem.BaseTweak::DrawAutoConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "紫色背景的系统消息样式。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "A style with drips on the side.",
+      "Context": "System.Void SimpleTweaksPlugin.TweakSystem.BaseTweak::DrawAutoConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "侧边带水滴的样式。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Blue system message used by robots on the moon.",
+      "Context": "System.Void SimpleTweaksPlugin.TweakSystem.BaseTweak::DrawAutoConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "月面机器人使用的蓝色系统消息样式。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Any equipment with a special action, such as the teleport with Eternity Ring, will not equip from hotbars.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.EquipFromHotbar::DrawConfig()",
+      "Role": "UI",
+      "Translated": "具有特殊效果的装备（如可用于传送的同心戒指）无法从快捷栏装备。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The game option 'Display achievements nearing completion as login notification' should be enabled to completely hide the on-login achievement reccomendations. It is currently disabled.",
+      "Context": "System.Void SimpleTweaksPlugin.Tweaks.UiAdjustment.HideAchievementsNotifications::DrawConfig(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "如需完全隐藏上线时的成就推荐，请启用游戏选项「上线时在通知情报中显示接近达成的成就」。该选项目前已关闭。",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

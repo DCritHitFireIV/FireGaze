@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "InventoryTools",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-02"
   },
   "entries": [
     {
@@ -11150,6 +11150,945 @@
       "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对",
       "Translated": "加载中…",
       "Source": "library"
+    },
+    {
+      "Original": "When HQ:",
+      "Translated": "高品质时：",
+      "Context": "InventoryTools.Services.ImGuiTooltipService.DrawItemTooltip(AllaganLib.GameSheets.Sheets.Rows.ItemRow)",
+      "Role": "Text",
+      "RoleReason": "ImGui.Text",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Ctrl: Link",
+      "Translated": "Ctrl：物品链接",
+      "Context": "InventoryTools.Services.ImGuiTooltipService.DrawItemTooltip(AllaganLib.GameSheets.Sheets.Rows.ItemRow)",
+      "Role": "Text",
+      "RoleReason": "ImGui.TextUnformatted",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Shift: Try on",
+      "Translated": "Shift：试穿",
+      "Context": "InventoryTools.Services.ImGuiTooltipService.DrawItemTooltip(AllaganLib.GameSheets.Sheets.Rows.ItemRow)",
+      "Role": "Text",
+      "RoleReason": "ImGui.TextUnformatted",
+      "PreserveID": false,
+      "Source": "library"
+    },
+    {
+      "Original": "Character Scope Editor",
+      "Context": "System.Boolean CharacterTools.Logic.Editors.CharacterScopePicker::Draw(System.String,System.Collections.Generic.List`1<CharacterTools.Logic.Editors.CharacterSearchScope>)",
+      "Role": "UI",
+      "Translated": "角色搜索范围编辑器",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Search Scope:",
+      "Context": "System.Boolean CharacterTools.Logic.Editors.CharacterScopePicker::Draw(System.String,System.Collections.Generic.List`1<CharacterTools.Logic.Editors.CharacterSearchScope>)",
+      "Role": "UI",
+      "Translated": "搜索范围：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Invalid Icon ID",
+      "Context": "System.Void InventoryTools.Services.ImGuiService::DrawIcon(System.UInt32,FFXIVClientStructs.FFXIV.Common.Math.Vector2,System.Boolean)",
+      "Role": "UI",
+      "Translated": "图标 ID 无效",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Related Items:",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Services.ItemInfoRenderService::DrawItemSource(InventoryTools.Logic.ItemRenderers.RendererType,System.String,System.Collections.Generic.List`1<AllaganLib.GameSheets.ItemSources.ItemSource>,FFXIVClientStructs.FFXIV.Common.Math.Vector2)",
+      "Role": "UI",
+      "Translated": "相关物品：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Related Items",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Services.ItemInfoRenderService::DrawItemSource(InventoryTools.Logic.ItemRenderers.RendererType,System.String,System.Collections.Generic.List`1<AllaganLib.GameSheets.ItemSources.ItemSource>,FFXIVClientStructs.FFXIV.Common.Math.Vector2)",
+      "Role": "UI",
+      "Translated": "相关物品",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Extra Filters",
+      "Context": "System.Boolean InventoryTools.Logic.FilterTable::DrawFilter(InventoryTools.Logic.ColumnConfiguration,System.String,System.Int32)",
+      "Role": "UI",
+      "Translated": "额外筛选条件",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Click to open colour selector.",
+      "Context": "System.Void InventoryTools.Logic.Settings.Abstract.GameColorSetting::Draw(InventoryTools.InventoryToolsConfiguration,System.String,System.Nullable`1<System.Boolean>,System.Nullable`1<System.Boolean>)",
+      "Role": "UI",
+      "Translated": "点击打开颜色选择器。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Items that can be purchased:",
+      "Context": "System.Void InventoryTools.Logic.ItemRenderers.ItemCollectablesShopUseRenderer::<get_DrawTooltipGrouped>b__5_0(System.Collections.Generic.List`1<AllaganLib.GameSheets.ItemSources.ItemSource>)",
+      "Role": "UI",
+      "Translated": "可购买的物品：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Reward Items: ",
+      "Context": "System.Void InventoryTools.Logic.ItemRenderers.ItemCraftLeveUseRenderer::<get_DrawTooltip>b__22_0(AllaganLib.GameSheets.ItemSources.ItemSource)",
+      "Role": "UI",
+      "Translated": "奖励物品： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Unknown Npc",
+      "Context": "System.Void InventoryTools.Logic.ItemRenderers.ItemCustomDeliverySourceRenderer::<get_DrawTooltip>b__16_0(AllaganLib.GameSheets.ItemSources.ItemSource)",
+      "Role": "UI",
+      "Translated": "未知 NPC",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Costs:",
+      "Context": "System.Void InventoryTools.Logic.ItemRenderers.ItemFateShopSourceRenderer::<get_DrawTooltip>b__25_0(AllaganLib.GameSheets.ItemSources.ItemSource)",
+      "Role": "UI",
+      "Translated": "所需费用：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Crossbreeds:",
+      "Context": "System.Void InventoryTools.Logic.ItemRenderers.ItemGardeningCrossbreedSourceRenderer::<get_DrawTooltipGrouped>b__17_0(System.Collections.Generic.List`1<AllaganLib.GameSheets.ItemSources.ItemSource>)",
+      "Role": "UI",
+      "Translated": "杂交组合：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Maps:",
+      "Context": "System.Void InventoryTools.Logic.ItemRenderers.ItemGatheringSourceRenderer`1::<get_DrawTooltip>b__11_0(AllaganLib.GameSheets.ItemSources.ItemSource)",
+      "Role": "UI",
+      "Translated": "地图：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Unknown rewards",
+      "Context": "System.Void InventoryTools.Logic.ItemRenderers.ItemGcSupplyDutySourceRenderer::<get_DrawTooltip>b__12_0(AllaganLib.GameSheets.ItemSources.ItemSource)",
+      "Role": "UI",
+      "Translated": "奖励未知",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Set Items:",
+      "Context": "System.Void InventoryTools.Logic.ItemRenderers.ItemGlamourReadySetSourceRenderer::<get_DrawTooltip>b__12_0(AllaganLib.GameSheets.ItemSources.ItemSource)",
+      "Role": "UI",
+      "Translated": "套装物品：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Start typing to search...",
+      "Context": "System.Void InventoryTools.Logic.Filters.ColumnsFilter::Draw(InventoryTools.Logic.FilterConfiguration)",
+      "Role": "UI",
+      "Translated": "输入文字开始搜索……",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Current Columns:",
+      "Context": "System.Void InventoryTools.Logic.Filters.ColumnsFilter::Draw(InventoryTools.Logic.FilterConfiguration)",
+      "Role": "UI",
+      "Translated": "当前列：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Click and drag to reorder",
+      "Context": "System.Void InventoryTools.Logic.Filters.CraftIngredientPreferenceFilter::DrawTable(InventoryTools.Logic.FilterConfiguration)",
+      "Role": "UI",
+      "Translated": "点击并拖动可调整顺序",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No per-item overrides set.",
+      "Context": "System.Void InventoryTools.Logic.Filters.CraftItemIngredientOverridesFilter::Draw(InventoryTools.Logic.FilterConfiguration)",
+      "Role": "UI",
+      "Translated": "尚未为单个物品设置例外。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Destination Information: ",
+      "Context": "System.Void InventoryTools.Logic.Filters.DestinationsFilter::Draw(InventoryTools.Logic.FilterConfiguration)",
+      "Role": "UI",
+      "Translated": "目标信息： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Source Information: ",
+      "Context": "System.Void InventoryTools.Logic.Filters.SourcesFilter::Draw(InventoryTools.Logic.FilterConfiguration)",
+      "Role": "UI",
+      "Translated": "来源信息： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The following characters will be searched in: ",
+      "Context": "System.Void InventoryTools.Logic.Filters.Abstract.CharacterScopeFilter::Draw(InventoryTools.Logic.FilterConfiguration)",
+      "Role": "UI",
+      "Translated": "将在以下角色中搜索： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Inventory Scope Editor",
+      "Context": "System.Boolean InventoryTools.Logic.Editors.InventoryScopePicker::Draw(System.String,System.Collections.Generic.List`1<InventoryTools.Logic.Editors.InventorySearchScope>)",
+      "Role": "UI",
+      "Translated": "物品栏搜索范围编辑器",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Configure Sourcing:",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Logic.Columns.CraftSettingsColumn::Draw(InventoryTools.Logic.FilterConfiguration,InventoryTools.Logic.ColumnConfiguration,InventoryTools.Logic.SearchResult,System.Int32,System.Int32)",
+      "Role": "UI",
+      "Translated": "设置获取方式：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Configure Recipe:",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Logic.Columns.CraftSettingsColumn::Draw(InventoryTools.Logic.FilterConfiguration,InventoryTools.Logic.ColumnConfiguration,InventoryTools.Logic.SearchResult,System.Int32,System.Int32)",
+      "Role": "UI",
+      "Translated": "设置配方：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Configure HQ Required:",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Logic.Columns.CraftSettingsColumn::Draw(InventoryTools.Logic.FilterConfiguration,InventoryTools.Logic.ColumnConfiguration,InventoryTools.Logic.SearchResult,System.Int32,System.Int32)",
+      "Role": "UI",
+      "Translated": "设置高品质要求：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Retrieve from Retainer:",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Logic.Columns.CraftSettingsColumn::Draw(InventoryTools.Logic.FilterConfiguration,InventoryTools.Logic.ColumnConfiguration,InventoryTools.Logic.SearchResult,System.Int32,System.Int32)",
+      "Role": "UI",
+      "Translated": "从雇员处取回：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Prefer Market World:",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Logic.Columns.CraftSettingsColumn::Draw(InventoryTools.Logic.FilterConfiguration,InventoryTools.Logic.ColumnConfiguration,InventoryTools.Logic.SearchResult,System.Int32,System.Int32)",
+      "Role": "UI",
+      "Translated": "优先查询的市场服务器：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Market Price:",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Logic.Columns.CraftSettingsColumn::Draw(InventoryTools.Logic.FilterConfiguration,InventoryTools.Logic.ColumnConfiguration,InventoryTools.Logic.SearchResult,System.Int32,System.Int32)",
+      "Role": "UI",
+      "Translated": "市场价格：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Retainer Retrieval: ",
+      "Context": "System.Void InventoryTools.Logic.Columns.CraftSettingsColumn::DrawRetainerIcon(InventoryTools.Logic.FilterConfiguration,System.Int32,CriticalCommonLib.Crafting.CraftItem,System.Nullable`1<CriticalCommonLib.Crafting.CraftRetainerRetrieval>,CriticalCommonLib.Crafting.CraftRetainerRetrieval)",
+      "Role": "UI",
+      "Translated": "从雇员处取回： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Item Quality: ",
+      "Context": "System.Void InventoryTools.Logic.Columns.CraftSettingsColumn::DrawHqIcon(InventoryTools.Logic.FilterConfiguration,System.Int32,CriticalCommonLib.Crafting.CraftItem)",
+      "Role": "UI",
+      "Translated": "物品品质： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "HQ Only (Overridden)",
+      "Context": "System.Void InventoryTools.Logic.Columns.CraftSettingsColumn::DrawHqIcon(InventoryTools.Logic.FilterConfiguration,System.Int32,CriticalCommonLib.Crafting.CraftItem)",
+      "Role": "UI",
+      "Translated": "仅高品质（已单独指定）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "NQ Only (Overridden)",
+      "Context": "System.Void InventoryTools.Logic.Columns.CraftSettingsColumn::DrawHqIcon(InventoryTools.Logic.FilterConfiguration,System.Int32,CriticalCommonLib.Crafting.CraftItem)",
+      "Role": "UI",
+      "Translated": "仅普通品质（已单独指定）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "NQ Only (List Default)",
+      "Context": "System.Void InventoryTools.Logic.Columns.CraftSettingsColumn::DrawHqIcon(InventoryTools.Logic.FilterConfiguration,System.Int32,CriticalCommonLib.Crafting.CraftItem)",
+      "Role": "UI",
+      "Translated": "仅普通品质（清单默认）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Left Click: Next Recipe",
+      "Context": "System.Void InventoryTools.Logic.Columns.CraftSettingsColumn::DrawRecipeIcon(InventoryTools.Logic.FilterConfiguration,System.Int32,CriticalCommonLib.Crafting.CraftItem)",
+      "Role": "UI",
+      "Translated": "左键：下一个配方",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Right Click: Select Recipe",
+      "Context": "System.Void InventoryTools.Logic.Columns.CraftSettingsColumn::DrawRecipeIcon(InventoryTools.Logic.FilterConfiguration,System.Int32,CriticalCommonLib.Crafting.CraftItem)",
+      "Role": "UI",
+      "Translated": "右键：选择配方",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Source Preference:",
+      "Context": "System.Boolean InventoryTools.Logic.Columns.CraftSettingsColumn::DrawSourceSelector(InventoryTools.Logic.FilterConfiguration,CriticalCommonLib.Crafting.CraftItem,System.Int32)",
+      "Role": "UI",
+      "Translated": "优先获取方式：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Market Price Override:",
+      "Context": "System.Boolean InventoryTools.Logic.Columns.CraftSettingsColumn::DrawMarketPriceSelector(InventoryTools.Logic.FilterConfiguration,CriticalCommonLib.Crafting.CraftItem,System.Int32)",
+      "Role": "UI",
+      "Translated": "手动指定市场价格：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Market World Preference:",
+      "Context": "System.Boolean InventoryTools.Logic.Columns.CraftSettingsColumn::DrawMarketWorldSelector(InventoryTools.Logic.FilterConfiguration,CriticalCommonLib.Crafting.CraftItem,System.Int32)",
+      "Role": "UI",
+      "Translated": "优先查询的市场服务器：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Zone Preference:",
+      "Context": "System.Boolean InventoryTools.Logic.Columns.CraftSettingsColumn::DrawZoneSelector(InventoryTools.Logic.FilterConfiguration,CriticalCommonLib.Crafting.CraftItem,System.Int32)",
+      "Role": "UI",
+      "Translated": "优先区域：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "HQ Required:",
+      "Context": "System.Boolean InventoryTools.Logic.Columns.CraftSettingsColumn::DrawHqSelector(InventoryTools.Logic.FilterConfiguration,CriticalCommonLib.Crafting.CraftItem,System.Int32)",
+      "Role": "UI",
+      "Translated": "需要高品质：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Missing Ingredients: ",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Logic.Columns.CraftSimpleColumn::Draw(InventoryTools.Logic.FilterConfiguration,InventoryTools.Logic.ColumnConfiguration,InventoryTools.Logic.SearchResult,System.Int32,System.Int32)",
+      "Role": "UI",
+      "Translated": "缺少的素材： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The following inventories will be searched in: ",
+      "Context": "System.Boolean InventoryTools.Logic.Columns.ColumnSettings.ScopePickerColumnSetting::Draw(InventoryTools.Logic.ColumnConfiguration,System.String)",
+      "Role": "UI",
+      "Translated": "将在以下物品栏中搜索： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Current Colour",
+      "Context": "System.Void InventoryTools.Ui.ChocoboColourWindow::DrawCurrentPanel(System.Single)",
+      "Role": "UI",
+      "Translated": "当前羽色",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Log in first.",
+      "Context": "System.Void InventoryTools.Ui.ChocoboColourWindow::DrawCurrentPanel(System.Single)",
+      "Role": "UI",
+      "Translated": "请先登录。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Or pick manually:",
+      "Context": "System.Void InventoryTools.Ui.ChocoboColourWindow::DrawCurrentPanel(System.Single)",
+      "Role": "UI",
+      "Translated": "或手动选择：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Target Colour",
+      "Context": "System.Void InventoryTools.Ui.ChocoboColourWindow::DrawTargetPanel(System.Single)",
+      "Role": "UI",
+      "Translated": "目标羽色",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Pick a target colour:",
+      "Context": "System.Void InventoryTools.Ui.ChocoboColourWindow::DrawTargetPanel(System.Single)",
+      "Role": "UI",
+      "Translated": "选择目标羽色：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Fruit Sequence",
+      "Context": "System.Void InventoryTools.Ui.ChocoboColourWindow::DrawResultPanel()",
+      "Role": "UI",
+      "Translated": "水果喂食顺序",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Lock in this sequence to track feeding progress.",
+      "Context": "System.Void InventoryTools.Ui.ChocoboColourWindow::DrawResultBody()",
+      "Role": "UI",
+      "Translated": "锁定此顺序后即可记录喂食进度。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Check off each fruit as you feed it to your chocobo.",
+      "Context": "System.Void InventoryTools.Ui.ChocoboColourWindow::DrawResultBody()",
+      "Role": "UI",
+      "Translated": "每给陆行鸟喂一个水果，就勾选对应的一项。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Chocobo colour data provided by Lulu.",
+      "Context": "System.Void InventoryTools.Ui.ChocoboColourWindow::DrawFooterMenuPopup()",
+      "Role": "UI",
+      "Translated": "陆行鸟羽色数据由 Lulu 提供。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Clear the locked sequence and reset all feeding progress.",
+      "Context": "System.Void InventoryTools.Ui.ChocoboColourWindow::DrawTrackingBody()",
+      "Role": "UI",
+      "Translated": "清除已锁定的喂食顺序，并重置全部喂食进度。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Reset tracking progress?",
+      "Context": "System.Void InventoryTools.Ui.ChocoboColourWindow::DrawConfirmResetPopup()",
+      "Role": "UI",
+      "Translated": "重置喂食进度？",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Item Lists",
+      "Context": "System.Void InventoryTools.Ui.ConfigurationWindow::DrawSideBar()",
+      "Role": "UI",
+      "Translated": "物品清单",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Welcome back to the Allagan Tools configuration wizard.",
+      "Context": "System.Void InventoryTools.Ui.ConfigurationWizard::DrawWelcome()",
+      "Role": "UI",
+      "Translated": "欢迎再次使用 Allagan Tools 配置向导。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "There are new features available to configure and you elected to show this window when that occurs.",
+      "Context": "System.Void InventoryTools.Ui.ConfigurationWizard::DrawWelcome()",
+      "Role": "UI",
+      "Translated": "有新功能可供设置。你此前选择了在这种情况下显示此窗口。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "You can also go back through the introduction covering what the plugin does.",
+      "Context": "System.Void InventoryTools.Ui.ConfigurationWizard::DrawWelcome()",
+      "Role": "UI",
+      "Translated": "你也可以返回简介，回顾插件的功能。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Welcome to the Allagan Tools configuration wizard.",
+      "Context": "System.Void InventoryTools.Ui.ConfigurationWizard::DrawWelcome()",
+      "Role": "UI",
+      "Translated": "欢迎使用 Allagan Tools 配置向导。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This will guide you through what the plugin does and then help you set up the most commonly used features. It takes a couple of minutes, and everything here can be changed later in the settings window.",
+      "Context": "System.Void InventoryTools.Ui.ConfigurationWizard::DrawWelcome()",
+      "Role": "UI",
+      "Translated": "本向导将介绍插件的功能，并帮助你设置常用功能。整个过程约需几分钟，所有选项都可以稍后在设置窗口中更改。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "If you are a returning user, feel free to close this window.",
+      "Context": "System.Void InventoryTools.Ui.ConfigurationWizard::DrawWelcome()",
+      "Role": "UI",
+      "Translated": "如果你已经用过此插件，可以直接关闭此窗口。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Right Click: Menu",
+      "Context": "System.Void InventoryTools.Ui.CraftOverlayWindow::DrawWindow()",
+      "Role": "UI",
+      "Translated": "右键：打开菜单",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Nothing to do.",
+      "Context": "System.Void InventoryTools.Ui.CraftOverlayWindow::DrawWindow()",
+      "Role": "UI",
+      "Translated": "当前没有待办事项。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No craft list active.",
+      "Context": "System.Void InventoryTools.Ui.CraftOverlayWindow::DrawWindow()",
+      "Role": "UI",
+      "Translated": "当前没有启用的制作清单。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This menu appears because Allagan Tools detected a supported game window open",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow::DrawAddFromGameMenu()",
+      "Role": "UI",
+      "Translated": "Allagan Tools 检测到已打开受支持的游戏窗口，因此显示了此菜单。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Each option adds its items to the currently selected craft list.",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow::DrawAddFromGameMenu()",
+      "Role": "UI",
+      "Translated": "每个选项都会将对应的物品添加到当前选中的制作清单。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Get started by adding a craft list by hitting the + button on the bottom left.",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow::DrawMainWindow()",
+      "Role": "UI",
+      "Translated": "点击左下角的 + 按钮，添加第一份制作清单。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Missing Requirements",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow::DrawMissingRequirementsBar()",
+      "Role": "UI",
+      "Translated": "未满足的要求",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No missing requirements detected.",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow::DrawMissingRequirementsBar()",
+      "Role": "UI",
+      "Translated": "所有要求均已满足。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No craft data available.",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow::DrawTreeView(InventoryTools.Logic.FilterConfiguration)",
+      "Role": "UI",
+      "Translated": "暂无制作数据。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No craft lists created.",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow::DrawSidebar()",
+      "Role": "UI",
+      "Translated": "尚未创建制作清单。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This is the default configuration for new craft lists. Any new craft list will inherit this lists settings.",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow::DrawSettingsPanel(InventoryTools.Logic.FilterConfiguration)",
+      "Role": "UI",
+      "Translated": "这是新制作清单的默认配置。新建的制作清单都会继承这里的设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No other configurations available to copy from.",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow::DrawSettingsPanel(InventoryTools.Logic.FilterConfiguration)",
+      "Role": "UI",
+      "Translated": "没有其他可供复制的配置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Craft System Notice",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow/<>c::<DrawWindow>b__83_0()",
+      "Role": "UI",
+      "Translated": "制作系统通知",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The craft system has received an update, and your default configuration has been reset. Please readjust it according to your preferences.",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow/<>c::<DrawWindow>b__83_0()",
+      "Role": "UI",
+      "Translated": "制作系统已更新，默认配置已重置。请按自己的偏好重新设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Shops: ",
+      "Context": "System.Boolean InventoryTools.Ui.ItemWindow::DrawVendors()",
+      "Role": "UI",
+      "Translated": "商店： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No locations known.",
+      "Context": "System.Void InventoryTools.Ui.ItemWindow::DrawMobDrops()",
+      "Role": "UI",
+      "Translated": "暂无已知地点。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Import to Craft List: ",
+      "Context": "System.Void InventoryTools.Ui.TeamCraftImportWindow::DrawWindow()",
+      "Role": "UI",
+      "Translated": "导入到制作清单： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Paste text here",
+      "Context": "System.Void InventoryTools.Ui.TeamCraftImportWindow::DrawWindow()",
+      "Role": "UI",
+      "Translated": "在此粘贴文本",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Owners: ",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Ui.Pages.CharacterRetainerPage::Draw()",
+      "Role": "UI",
+      "Translated": "所属角色： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Related Characters: ",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Ui.Pages.CharacterRetainerPage::Draw()",
+      "Role": "UI",
+      "Translated": "关联角色： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No inventories found.",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Ui.Pages.CharacterRetainerPage::Draw()",
+      "Role": "UI",
+      "Translated": "未找到物品栏。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Invalid character selected.",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Ui.Pages.CharacterRetainerPage::Draw()",
+      "Role": "UI",
+      "Translated": "选中的角色无效。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No item lists created yet!",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Ui.Pages.ListsPage::Draw()",
+      "Role": "UI",
+      "Translated": "尚未创建物品清单！",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No craft lists created yet!",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Ui.Pages.ListsPage::Draw()",
+      "Role": "UI",
+      "Translated": "尚未创建制作清单！",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Compendium Entries",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Services.ItemInfoRenderService::DrawItemSource(InventoryTools.Logic.ItemRenderers.RendererType,System.String,System.Collections.Generic.List`1<AllaganLib.GameSheets.ItemSources.ItemSource>,FFXIVClientStructs.FFXIV.Common.Math.Vector2)",
+      "Role": "UI",
+      "Translated": "图鉴条目",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "(Drops 1)",
+      "Context": "System.Void InventoryTools.Logic.ItemRenderers.ItemFieldOpCofferSourceRenderer`1::<get_DrawTooltip>b__9_0(AllaganLib.GameSheets.ItemSources.ItemSource)",
+      "Role": "UI",
+      "Translated": "（掉落 1 个）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Listings: ",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Logic.Columns.MarketBoardPriceColumn::DoDraw(InventoryTools.Logic.SearchResult,System.Nullable`1<System.ValueTuple`2<System.Int32,System.Int32>>,System.Int32,InventoryTools.Logic.FilterConfiguration,InventoryTools.Logic.ColumnConfiguration)",
+      "Role": "UI",
+      "Translated": "在售列表： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This will paste the contents of items copied via the 'Copy List Contents' menu above, it also will attempt to parse Teamcraft lists if one is in your clipboard. If you have a garland tools URL in your clipboard that points to a group, it will also attempt to parse that add it to your craft list.",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow::DrawMenuBar()",
+      "Role": "UI",
+      "Translated": "粘贴通过上方「复制清单内容」菜单复制的物品。如果剪贴板中有 Teamcraft 清单，插件也会尝试解析。如果剪贴板中有指向分组的 Garland Tools 链接，插件会尝试解析该分组，并将其中的物品添加到制作清单。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Unknown Content Type",
+      "Context": "System.Void InventoryTools.Ui.DutyWindow::DrawWindow()",
+      "Role": "UI",
+      "Translated": "未知的副本类型",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This item has been combined into a single outfit glamour item.",
+      "Context": "System.Void InventoryTools.Ui.ItemWindow::DrawOwnedItem(CriticalCommonLib.Models.InventoryItem)",
+      "Role": "UI",
+      "Translated": "这件装备已与同套部件合并为一个套装幻影。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Housing Vendor",
+      "Context": "System.Void InventoryTools.Ui.ItemWindow::DrawSupplierRow(System.ValueTuple`3<AllaganLib.GameSheets.Model.IShop,AllaganLib.GameSheets.Sheets.Rows.ENpcResidentRow,AllaganLib.GameSheets.Model.ILocation>)",
+      "Role": "UI",
+      "Translated": "可安置在住宅内的商人",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Only press this if you have been instructed to, it will generate a zip file containing your inventory, the allagan tools configuration, and your logs. If you are attempting to provide this information to help fix a bug, turn on Verbose Logging in File, replicate the bug and then generate this dump. Proceed?",
+      "Context": "System.Void InventoryTools.Ui.SupportDumpWindow::DrawWindow()",
+      "Role": "UI",
+      "Translated": "请仅在收到指示时使用此功能。它会生成一个 ZIP 文件，内含你的物品持有情况、Allagan Tools 配置和日志。如果是为了协助排查问题，请在「文件」菜单中开启详细日志，重现问题后再生成诊断包。是否继续？",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Orphaned Retainers:",
+      "Context": "System.Collections.Generic.List`1<DalaMock.Host.Mediator.MessageBase> InventoryTools.Ui.Pages.CharacterRetainerPage::Draw()",
+      "Role": "UI",
+      "Translated": "未关联角色的雇员：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Stable: Training food for a stabled Chocobo companion.",
+      "Context": "System.Void InventoryTools.Logic.ItemRenderers.ItemBuddySourceRenderer::<get_DrawTooltip>b__12_0(AllaganLib.GameSheets.ItemSources.ItemSource)",
+      "Role": "UI",
+      "Translated": "陆行鸟房：用于训练寄养在陆行鸟房里的陆行鸟搭档。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Dying: Used in Chocobo Dyeing.",
+      "Context": "System.Void InventoryTools.Logic.ItemRenderers.ItemBuddySourceRenderer::<get_DrawTooltip>b__12_0(AllaganLib.GameSheets.ItemSources.ItemSource)",
+      "Role": "UI",
+      "Translated": "染色：用于改变陆行鸟的羽色。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Not default in any house.",
+      "Context": "System.Void InventoryTools.Logic.ItemRenderers.ItemHouseSourceRenderer`1/<>c::<get_DrawTooltip>b__11_0(AllaganLib.GameSheets.ItemSources.ItemSource)",
+      "Role": "UI",
+      "Translated": "任何房屋均不会默认配备。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Feed to your chocobo to reset its colour",
+      "Context": "System.Void InventoryTools.Ui.ChocoboColourWindow::DrawFooterMenuPopup()",
+      "Role": "UI",
+      "Translated": "喂给陆行鸟后，可将它的羽色",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "back to Desert Yellow (default),",
+      "Context": "System.Void InventoryTools.Ui.ChocoboColourWindow::DrawFooterMenuPopup()",
+      "Role": "UI",
+      "Translated": "恢复为默认的陆行鸟黄，",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "so you can begin recolouring again.",
+      "Context": "System.Void InventoryTools.Ui.ChocoboColourWindow::DrawFooterMenuPopup()",
+      "Role": "UI",
+      "Translated": "之后即可重新为它染色。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Unique",
+      "Context": "System.Void InventoryTools.Services.ImGuiTooltipService::DrawBaseAttributes(AllaganLib.GameSheets.Sheets.Rows.ItemRow)",
+      "Role": "UI",
+      "Translated": "只能持有一个",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Base",
+      "Context": "System.Void InventoryTools.Ui.ItemWindow::DrawIshgardRestoration()",
+      "Role": "UI",
+      "Translated": "基础",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Mid",
+      "Context": "System.Void InventoryTools.Ui.ItemWindow::DrawIshgardRestoration()",
+      "Role": "UI",
+      "Translated": "中档",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "High",
+      "Context": "System.Void InventoryTools.Ui.ItemWindow::DrawIshgardRestoration()",
+      "Role": "UI",
+      "Translated": "高档",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Compendium is a WIP feature, expect more here soon!",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow::DrawMenuBar()",
+      "Role": "UI",
+      "Translated": "图鉴功能还在开发中，后续会加入更多内容。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Contents",
+      "Context": "System.Void InventoryTools.Compendium.Types.CofferCompendiumType::BuildViewFields(InventoryTools.Compendium.Services.CompendiumViewBuilder,InventoryTools.Compendium.Types.Extra.CofferContents)",
+      "Role": "UI",
+      "Translated": "内容物",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Sell to Vendor Price",
+      "Context": "System.Void InventoryTools.Compendium.Types.ItemCompendiumType::BuildViewFields(InventoryTools.Compendium.Services.CompendiumViewBuilder,AllaganLib.GameSheets.Sheets.Rows.ItemRow)",
+      "Role": "UI",
+      "Translated": "商店收购价",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Family",
+      "Context": "System.Void InventoryTools.Compendium.Types.XBMPetCompendiumType::BuildViewFields(InventoryTools.Compendium.Services.CompendiumViewBuilder,AllaganLib.GameSheets.LuminaSheets.XBMPet)",
+      "Role": "UI",
+      "Translated": "种系",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Location Type",
+      "Context": "System.Void InventoryTools.Compendium.Types.XBMPetCompendiumType::BuildViewFields(InventoryTools.Compendium.Services.CompendiumViewBuilder,AllaganLib.GameSheets.LuminaSheets.XBMPet)",
+      "Role": "UI",
+      "Translated": "地点类型",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Auto-attack",
+      "Context": "System.Void InventoryTools.Compendium.Types.XBMPetCompendiumType::BuildViewFields(InventoryTools.Compendium.Services.CompendiumViewBuilder,AllaganLib.GameSheets.LuminaSheets.XBMPet)",
+      "Role": "UI",
+      "Translated": "自动攻击",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "You are currently editing default craft list configuration.",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow::DrawSettingsPanel(InventoryTools.Logic.FilterConfiguration)",
+      "Role": "UI",
+      "Translated": "您当前正在编辑默认制作列表配置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "You are currently editing the craft list's configuration. Press the tick on the right hand side to save configuration.",
+      "Context": "System.Void InventoryTools.Ui.CraftsWindow::DrawSettingsPanel(InventoryTools.Logic.FilterConfiguration)",
+      "Role": "UI",
+      "Translated": "您当前正在编辑制作列表的配置。按右侧的对勾保存配置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "You are currently editing the list's configuration. Press the tick on the right hand side to save configuration.",
+      "Context": "System.Void InventoryTools.Ui.FiltersWindow::DrawSettingsPanel(InventoryTools.Logic.FilterConfiguration)",
+      "Role": "UI",
+      "Translated": "你正在编辑列表配置。点击右侧的对勾以保存配置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Owned means unlocked, or in the inventories of the current character, their retainers, free company or housing.",
+      "Context": "System.String InventoryTools.Compendium.Types.CofferCompendiumType/<>c::<BuildViewFields>b__38_1()",
+      "Role": "UI",
+      "Translated": "已解锁的物品，或存放在当前角色、其雇员、部队或房屋物品栏中的物品，均视为已持有。",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

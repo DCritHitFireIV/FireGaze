@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "BazookaLens",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-03"
   },
   "entries": [
     {
@@ -425,6 +425,166 @@
       "RoleReason": "→ BazookaLensWindow.DrawSectionTitle",
       "Translated": "拍摄",
       "Source": "library"
+    },
+    {
+      "Original": "Custom",
+      "Translated": "自定义",
+      "Context": "BazookaLens.Windows.BazookaLensWindow.DrawScaleControls",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Region capture active",
+      "Translated": "已启用区域截图",
+      "Context": "BazookaLens.Windows.BazookaLensWindow.DrawRegionAndGuidesControls",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Region exceeds current viewport and will be clamped.",
+      "Translated": "所选区域超出当前视口，将调整至视口范围内。",
+      "Context": "BazookaLens.Windows.BazookaLensWindow.DrawRegionAndGuidesControls",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Overlay Guides",
+      "Translated": "构图参考线",
+      "Context": "BazookaLens.Windows.BazookaLensWindow.DrawGuideControls",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Focus recovery is automatic. Usually no adjustment is needed.",
+      "Translated": "焦点会自动恢复，通常无需调整。",
+      "Context": "BazookaLens.Windows.BazookaLensWindow.DrawAdvancedControls",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Default: 0. Adds a delay after automatic focus recovery for unusual presets.",
+      "Translated": "默认值为 0。某些预设需要在焦点自动恢复后稍作等待，可在此设置延迟。",
+      "Context": "BazookaLens.Windows.BazookaLensWindow.DrawAdvancedControls",
+      "Role": "UI",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Press a new shortcut",
+      "Context": "System.Void BazookaLens.Windows.ShortcutCaptureOverlayWindow::Draw()",
+      "Role": "UI",
+      "Translated": "请按下新的快捷键",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Ctrl / Shift / Alt + key (max 2 modifiers), or F1-F24 alone.",
+      "Context": "System.Void BazookaLens.Windows.ShortcutCaptureOverlayWindow::Draw()",
+      "Role": "UI",
+      "Translated": "按住 Ctrl、Shift 或 Alt 再按其他键（最多两个修饰键），也可单独按 F1 至 F24。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Esc cancels · Backspace / Delete clears.",
+      "Context": "System.Void BazookaLens.Windows.ShortcutCaptureOverlayWindow::Draw()",
+      "Role": "UI",
+      "Translated": "按 Esc 取消，按 Backspace 或 Delete 清除快捷键。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Copy saved file path to clipboard",
+      "Context": "System.Void BazookaLens.Windows.BazookaLensWindow::DrawCaptureFeedbackBanner()",
+      "Role": "UI",
+      "Translated": "将已保存文件的路径复制到剪贴板",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Toggle click-through framing preview overlay while posing in GPose.",
+      "Context": "System.Void BazookaLens.Windows.BazookaLensWindow::DrawRegionAndGuidesControls(System.Int32,System.Int32,BazookaLens.Capture.CaptureOutputSummary,System.Boolean&)",
+      "Role": "UI",
+      "Translated": "在集体动作模式下开关构图预览叠层。鼠标点击可穿透叠层。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Shown in Region Overlay and Framing Preview. Never captured.",
+      "Context": "System.Void BazookaLens.Windows.BazookaLensWindow::DrawGuideControls(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "参考线会显示在区域叠层和构图预览中，不会出现在截图里。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Select Folder",
+      "Context": "System.Void BazookaLens.Windows.BazookaLensWindow::DrawSavePathControls(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "选择文件夹",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Play FF14 native screenshot sound (SE 33)",
+      "Context": "System.Void BazookaLens.Windows.BazookaLensWindow::DrawFeedbackControls()",
+      "Role": "UI",
+      "Translated": "播放 FF14 原生截图音效（SE 33）",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Set Shortcut",
+      "Context": "System.Void BazookaLens.Windows.BazookaLensWindow::DrawShortcutControls()",
+      "Role": "UI",
+      "Translated": "设置快捷键",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Clear Shortcut",
+      "Context": "System.Void BazookaLens.Windows.BazookaLensWindow::DrawShortcutControls()",
+      "Role": "UI",
+      "Translated": "清除快捷键",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Use Default##SavePath",
+      "Context": "System.Void BazookaLens.Windows.BazookaLensWindow::DrawSavePathControls(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "使用默认路径##SavePath",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Open Folder##SavePath",
+      "Context": "System.Void BazookaLens.Windows.BazookaLensWindow::DrawSavePathControls(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "打开文件夹##SavePath",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Revert##SavePath",
+      "Context": "System.Void BazookaLens.Windows.BazookaLensWindow::DrawSavePathControls(System.Boolean&)",
+      "Role": "UI",
+      "Translated": "还原路径##SavePath",
+      "Source": "library",
+      "PreserveID": true
+    },
+    {
+      "Original": "Cancel##ShortcutCapture",
+      "Context": "System.Void BazookaLens.Windows.ShortcutCaptureOverlayWindow::Draw()",
+      "Role": "UI",
+      "Translated": "取消##ShortcutCapture",
+      "Source": "library",
+      "PreserveID": true
     }
   ],
   "resources": [],

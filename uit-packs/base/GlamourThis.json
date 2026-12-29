@@ -540,6 +540,22 @@
       "RoleReason": "→ ImGui.SetTooltip",
       "Translated": "已集齐：你持有套装的所有部件，可以整套存入投影台。\n已存放：该套装已合并，在投影台中占用一个栏位。\nx/y：你目前持有的部件数／套装总件数。\n\n勾选「可整套存放」后，此处只列出已集齐且尚未整套存放的套装。\n整套存放后，套装会从列表中移除。",
       "Source": "library"
+    },
+    {
+      "Original": "[set]",
+      "Context": "System.Void GlamourThis.Windows.MainWindow::DrawItemRow(GlamourThis.Models.GlamourItemInfo)",
+      "Role": "UI",
+      "Translated": "[可套装幻影化]",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[stored]",
+      "Context": "System.Void GlamourThis.Windows.MainWindow::DrawSetGroup(GlamourThis.Models.OutfitSetInfo)",
+      "Role": "UI",
+      "Translated": "[已整套保存]",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "PvpStats",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-03"
   },
   "entries": [
     {
@@ -996,6 +996,466 @@
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.TableSetupColumn",
       "Translated": "数值",
       "Source": "library"
+    },
+    {
+      "Context": "System.Void PvpStats.Windows.ConfigWindow::DrawInterfaceSettings()",
+      "Source": "library",
+      "PreserveID": false,
+      "Original": "Tracker Window",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.TextColored IL_00FB",
+      "Translated": "战绩追踪窗口"
+    },
+    {
+      "Context": "System.Void PvpStats.Windows.ConfigWindow::DrawInterfaceSettings()",
+      "Source": "library",
+      "PreserveID": false,
+      "Original": "Match Details Window",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.TextColored IL_03FF",
+      "Translated": "对局详情窗口"
+    },
+    {
+      "Original": "No matches for given filters.",
+      "Translated": "没有符合筛选条件的对局。",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictSummary::Draw()",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.TextDisabled, IL_001B -> IL_0025",
+      "PreserveID": false
+    },
+    {
+      "Original": "Jobs Played:",
+      "Translated": "使用过的职业：",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictSummary::Draw()",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.TextColored, IL_0055 -> IL_005F",
+      "PreserveID": false
+    },
+    {
+      "Original": "Average Performance:",
+      "Translated": "平均表现：",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictSummary::Draw()",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.TextColored, IL_00A3 -> IL_00AD",
+      "PreserveID": false
+    },
+    {
+      "Original": "Arenas:",
+      "Translated": "对战地图：",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictSummary::Draw()",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.TextColored, IL_0212 -> IL_021C",
+      "PreserveID": false
+    },
+    {
+      "Original": "Teammates' Jobs Played:",
+      "Translated": "队友使用过的职业：",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictSummary::Draw()",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.TextColored, IL_0258 -> IL_0262",
+      "PreserveID": false
+    },
+    {
+      "Original": "Opponents' Jobs Played:",
+      "Translated": "对手使用过的职业：",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictSummary::Draw()",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.TextColored, IL_029E -> IL_02A8",
+      "PreserveID": false
+    },
+    {
+      "Original": "Top Teammates:",
+      "Translated": "队友胜负差排行：",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictSummary::Draw()",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.TextColored, IL_02E4 -> IL_02EE",
+      "PreserveID": false
+    },
+    {
+      "Original": "Top Opponents:",
+      "Translated": "对手胜负差排行：",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictSummary::Draw()",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.TextColored, IL_032A -> IL_0334",
+      "PreserveID": false
+    },
+    {
+      "Original": "Show team contributions",
+      "Translated": "显示队伍贡献占比",
+      "Context": "System.Void PvpStats.Windows.Detail.CrystallineConflictMatchDetail::DrawScoreboard()",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.Text, IL_006B -> IL_0075",
+      "PreserveID": false
+    },
+    {
+      "Original": "Show team totals",
+      "Translated": "显示队伍总计",
+      "Context": "System.Void PvpStats.Windows.Detail.CrystallineConflictMatchDetail::DrawScoreboard()",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "Direct ImGui.Text, IL_00D9 -> IL_00E3",
+      "PreserveID": false
+    },
+    {
+      "Original": "Match Caching",
+      "Context": "System.Void PvpStats.Windows.ConfigWindow::DrawPerformanceSettings()",
+      "Role": "UI",
+      "Translated": "对局缓存",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Enhanced Tracking Features",
+      "Context": "System.Void PvpStats.Windows.ConfigWindow::DrawPerformanceSettings()",
+      "Role": "UI",
+      "Translated": "增强追踪功能",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Current Ranked Season:",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictPvPProfile::Draw()",
+      "Role": "UI",
+      "Translated": "当前排位赛季：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Current Rank: ",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictPvPProfile::Draw()",
+      "Role": "UI",
+      "Translated": "当前段位： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Matches: ",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictPvPProfile::DrawTable(System.Int32,System.Int32)",
+      "Role": "UI",
+      "Translated": "对局场数： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Wins: ",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictPvPProfile::DrawTable(System.Int32,System.Int32)",
+      "Role": "UI",
+      "Translated": "获胜场数： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No ranked matches for given filters.",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictRankGraph::Draw()",
+      "Role": "UI",
+      "Translated": "没有符合当前筛选条件的排位赛对局。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Kill Participation Rate: ",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictSummary::Draw()",
+      "Role": "UI",
+      "Translated": "击杀参与率： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Overall Performance:",
+      "Context": "System.Void PvpStats.Windows.Summary.FrontlinePvPProfile::Draw()",
+      "Role": "UI",
+      "Translated": "总体表现：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Weekly Performance:",
+      "Context": "System.Void PvpStats.Windows.Summary.FrontlinePvPProfile::Draw()",
+      "Role": "UI",
+      "Translated": "每周表现：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "First places: ",
+      "Context": "System.Void PvpStats.Windows.Summary.FrontlinePvPProfile::DrawTable(System.UInt32,System.UInt32,System.UInt32,System.UInt32)",
+      "Role": "UI",
+      "Translated": "第一名次数： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Second places: ",
+      "Context": "System.Void PvpStats.Windows.Summary.FrontlinePvPProfile::DrawTable(System.UInt32,System.UInt32,System.UInt32,System.UInt32)",
+      "Role": "UI",
+      "Translated": "第二名次数： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Third places: ",
+      "Context": "System.Void PvpStats.Windows.Summary.FrontlinePvPProfile::DrawTable(System.UInt32,System.UInt32,System.UInt32,System.UInt32)",
+      "Role": "UI",
+      "Translated": "第三名次数： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Average place: ",
+      "Context": "System.Void PvpStats.Windows.Summary.FrontlinePvPProfile::DrawTable(System.UInt32,System.UInt32,System.UInt32,System.UInt32)",
+      "Role": "UI",
+      "Translated": "平均名次： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Maps:",
+      "Context": "System.Void PvpStats.Windows.Summary.FrontlineSummary::Draw()",
+      "Role": "UI",
+      "Translated": "地图：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Include stats from:",
+      "Context": "System.Void PvpStats.Windows.List.JobStatsList`2::PreTableDraw()",
+      "Role": "UI",
+      "Translated": "纳入统计的数据来源：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "End:",
+      "Context": "System.Void PvpStats.Windows.Filter.TimeFilter::Draw()",
+      "Role": "UI",
+      "Translated": "结束：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Post game statistics unavailable.",
+      "Context": "System.Void PvpStats.Windows.Detail.CrystallineConflictMatchDetail::Draw()",
+      "Role": "UI",
+      "Translated": "暂无赛后统计数据。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Timeline incomplete due to duty joined in progress.",
+      "Context": "System.Void PvpStats.Windows.Detail.CrystallineConflictMatchDetail::DrawTimeline()",
+      "Role": "UI",
+      "Translated": "此局为中途加入，时间轴记录不完整。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Overtime has started.",
+      "Context": "System.Void PvpStats.Windows.Detail.CrystallineConflictMatchDetail::DrawEvent(PvpStats.Types.Event.CrystallineConflict.GenericMatchEvent)",
+      "Role": "UI",
+      "Translated": "加时赛开始了。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The match has ended...",
+      "Context": "System.Void PvpStats.Windows.Detail.CrystallineConflictMatchDetail::DrawEvent(PvpStats.Types.Event.CrystallineConflict.GenericMatchEvent)",
+      "Role": "UI",
+      "Translated": "对局已结束……",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "A special map event has occurred.",
+      "Context": "System.Void PvpStats.Windows.Detail.CrystallineConflictMatchDetail::DrawEvent(PvpStats.Types.Event.CrystallineConflict.GenericMatchEvent)",
+      "Role": "UI",
+      "Translated": "地图上发生了特殊事件。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No actions by actor.",
+      "Context": "System.Void PvpStats.Windows.Detail.CrystallineConflictMatchDetail::DrawCasts()",
+      "Role": "UI",
+      "Translated": "没有该参战者的行动记录。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Full timeline incomplete due to duty joined in progress.",
+      "Context": "System.Void PvpStats.Windows.Detail.RivalWingsMatchDetail::DrawTimeline()",
+      "Role": "UI",
+      "Translated": "此局为中途加入，完整时间轴中有部分记录缺失。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Players with auto-linked aliases: ",
+      "Context": "System.Void PvpStats.Windows.ConfigWindow::DrawAutoPlayerLinkSettings()",
+      "Role": "UI",
+      "Translated": "已自动关联别名的玩家： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Trackers:",
+      "Context": "System.Void PvpStats.Windows.SplashWindow::Draw()",
+      "Role": "UI",
+      "Translated": "战绩追踪：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Gini coeff.",
+      "Context": "System.Void PvpStats.Windows.Summary.FrontlineMeta::DrawMetaStatsTable()",
+      "Role": "UI",
+      "Translated": "基尼系数",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Casual:",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictPvPProfile::Draw()",
+      "Role": "UI",
+      "Translated": "练习赛：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "KDA: ",
+      "Context": "System.Void PvpStats.Windows.Summary.CrystallineConflictSummary::Draw()",
+      "Role": "UI",
+      "Translated": "击倒／阵亡／助攻： ",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Personal Mech Uptime:",
+      "Context": "System.Void PvpStats.Windows.Summary.RivalWingsSummary::Draw()",
+      "Role": "UI",
+      "Translated": "个人驾驶机工兵器的时间占比：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Objective Win Rate:",
+      "Context": "System.Void PvpStats.Windows.Summary.RivalWingsSummary::Draw()",
+      "Role": "UI",
+      "Translated": "目标争夺胜率：",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The crystal has been unchained.",
+      "Context": "System.Void PvpStats.Windows.Detail.CrystallineConflictMatchDetail::DrawEvent(PvpStats.Types.Event.CrystallineConflict.GenericMatchEvent)",
+      "Role": "UI",
+      "Translated": "水晶的束缚解除了！",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Top 1 Team Contrib.",
+      "Context": "System.Void PvpStats.Windows.Summary.FrontlineMeta::DrawMetaStatsTable()",
+      "Role": "UI",
+      "Translated": "队内第 1 名贡献占比",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Top 4 Team Contrib.",
+      "Context": "System.Void PvpStats.Windows.Summary.FrontlineMeta::DrawMetaStatsTable()",
+      "Role": "UI",
+      "Translated": "队内前 4 名贡献占比",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Igneous matter spews forth!",
+      "Context": "System.Void PvpStats.Windows.Detail.CrystallineConflictMatchDetail::DrawEvent(PvpStats.Types.Event.CrystallineConflict.GenericMatchEvent)",
+      "Role": "UI",
+      "Translated": "火山喷发了！",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The winds whip and churn!",
+      "Context": "System.Void PvpStats.Windows.Detail.CrystallineConflictMatchDetail::DrawEvent(PvpStats.Types.Event.CrystallineConflict.GenericMatchEvent)",
+      "Role": "UI",
+      "Translated": "湍流形成了！",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The desert heat intensifies!",
+      "Context": "System.Void PvpStats.Windows.Detail.CrystallineConflictMatchDetail::DrawEvent(PvpStats.Types.Event.CrystallineConflict.GenericMatchEvent)",
+      "Role": "UI",
+      "Translated": "热浪来袭！",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The pneumatic parade is underway!",
+      "Context": "System.Void PvpStats.Windows.Detail.CrystallineConflictMatchDetail::DrawEvent(PvpStats.Types.Event.CrystallineConflict.GenericMatchEvent)",
+      "Role": "UI",
+      "Translated": "机关狂欢开始了！",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Medicine Kits",
+      "Context": "System.Void PvpStats.Windows.Detail.CrystallineConflictMatchDetail::DrawActionTable(System.Collections.Generic.Dictionary`2<System.UInt32,PvpStats.Types.Display.Action.FlattenedActionAnalytics>,System.Collections.Generic.Dictionary`2<System.UInt32,PvpStats.Types.Action.TargetedActionAnalytics>)",
+      "Role": "UI",
+      "Translated": "医疗道具包",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Flying High!",
+      "Context": "System.Void PvpStats.Windows.Detail.RivalWingsMatchDetail::DrawEvent(PvpStats.Types.Event.RivalWings.AllianceSoaringEvent)",
+      "Role": "UI",
+      "Translated": "气势高昂！",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Falcons",
+      "Context": "System.Void PvpStats.Windows.Detail.RivalWingsMatchDetail::DrawTeamHeader(PvpStats.Types.Match.RivalWingsTeamName)",
+      "Role": "UI",
+      "Translated": "猎隼",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Ravens",
+      "Context": "System.Void PvpStats.Windows.Detail.RivalWingsMatchDetail::DrawTeamHeader(PvpStats.Types.Match.RivalWingsTeamName)",
+      "Role": "UI",
+      "Translated": "渡鸦",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Casual",
+      "Context": "System.Void PvpStats.Windows.List.CrystallineConflictMatchList::DrawListItem(PvpStats.Types.Match.CrystallineConflictMatch)",
+      "Role": "UI",
+      "Translated": "练习赛",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Ranked",
+      "Context": "System.Void PvpStats.Windows.List.CrystallineConflictMatchList::DrawListItem(PvpStats.Types.Match.CrystallineConflictMatch)",
+      "Role": "UI",
+      "Translated": "段位赛",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

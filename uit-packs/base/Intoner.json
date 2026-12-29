@@ -2401,6 +2401,86 @@
       "RoleReason": "→ ImGui.CalcTextSize",
       "Translated": "可见",
       "Source": "library"
+    },
+    {
+      "Original": "Target and Bounds",
+      "Context": "System.Void Intoner.Objects.UI.EditorToolbar::DrawBoundsOptionsPopup()",
+      "Role": "UI",
+      "Translated": "目标与边界",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No settings match the current search.",
+      "Context": "System.Void Intoner.Objects.UI.Settings.Components.SectionPanel/<>c::<DrawEmptyResults>b__9_0()",
+      "Role": "UI",
+      "Translated": "没有与当前搜索条件匹配的设置。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No matching dyes",
+      "Context": "System.Nullable`1<Intoner.Objects.Models.FurnitureStainOption> Intoner.Objects.UI.Components.FurnitureStainSelector::DrawPalette(System.Boolean,System.Int32,System.Single,System.Byte)",
+      "Role": "UI",
+      "Translated": "没有匹配的染剂",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Layouts",
+      "Context": "System.Void Intoner.Objects.UI.LayoutWorkspace::DrawLayoutHeaderActions(Intoner.Objects.Models.ObjectLayoutSnapshot,System.Single)",
+      "Role": "UI",
+      "Translated": "布局",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "New Objects Go To",
+      "Context": "System.Void Intoner.Objects.UI.LayoutWorkspace::DrawPlacementDestinationMenu(Intoner.Objects.Models.ObjectLayoutSnapshot)",
+      "Role": "UI",
+      "Translated": "新物体的放置位置",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Scene Tools",
+      "Context": "System.Void Intoner.Objects.UI.SceneWorkspace::DrawSceneHeaderActions(System.Collections.Generic.IReadOnlyList`1<Intoner.Objects.UI.SceneWorkspace/SceneListState>,System.Single)",
+      "Role": "UI",
+      "Translated": "场景工具",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No layouts available",
+      "Context": "System.Void Intoner.Objects.UI.Components.ObjectDestinationMenu::Draw(System.Collections.Generic.IReadOnlyList`1<Intoner.Objects.Models.ObjectLayoutSnapshot>,System.Func`2<System.Nullable`1<System.Guid>,System.Collections.Generic.IReadOnlyList`1<System.String>>,System.Nullable`1<System.Guid>,System.String,System.Action`2<System.Nullable`1<System.Guid>,System.String>)",
+      "Role": "UI",
+      "Translated": "没有可用的布局",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "No matching worlds",
+      "Context": "System.Boolean Intoner.Objects.UI.Components.SceneWorldSelector::Draw(System.String)",
+      "Role": "UI",
+      "Translated": "没有匹配的服务器",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This permanently removes all undo, redo, and checkpoint entries. Placed objects are not changed.",
+      "Context": "System.Void Intoner.Objects.UI.HistoryWorkspace::OpenClearHistoryDialog()",
+      "Role": "UI",
+      "Translated": "这会永久删除所有撤销、重做和检查点记录。已摆放的物体不会改变。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This removes every placed object from the current workspace. You can undo the clear from History.",
+      "Context": "System.Void Intoner.Objects.UI.SceneWorkspace::OpenClearPlacedObjectsDialog(Intoner.Objects.UI.SceneWorkspace/SceneListState)",
+      "Role": "UI",
+      "Translated": "这会移除当前工作区内所有已摆放的物体。你可以在「历史记录」中撤销本次清除。",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

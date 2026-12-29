@@ -4,7 +4,7 @@
     "source": "library",
     "internalName": "QoLBar",
     "targetLanguage": "zh-CN",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-03"
   },
   "entries": [
     {
@@ -999,6 +999,38 @@
       "RoleReason": "→ ImGuiEx.IconButton",
       "Translated": "图标",
       "Source": "library"
+    },
+    {
+      "Original": "Pie Settings",
+      "Translated": "径向菜单设置",
+      "Context": "PluginUI.DrawSettingsMenu",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "ImGui.TextUnformatted, IL_0218"
+    },
+    {
+      "Original": "Opt out of Dalamud settings for hiding UI",
+      "Translated": "以下情况不随卫月隐藏界面",
+      "Context": "PluginUI.DrawSettingsMenu",
+      "Source": "library",
+      "Role": "UI",
+      "RoleReason": "ImGui.TextUnformatted, IL_03D7"
+    },
+    {
+      "Original": "QoL Bar has a new feature where categories may now run commands like a normal shortcut, this may cause problems for people who were using the plugin BEFORE JANUARY 4TH, due to the command setting being used for tooltips. Please verify that you understand the risks and that YOU MAY ACCIDENTALLY SEND CHAT MESSAGES WHEN CLICKING CATEGORIES. Additionally, YOU MAY DELETE ALL COMMANDS FROM ALL CATEGORIES AFTERWARDS if you are worried. Selecting YES will remove EVERY command from EVERY category in your config, note that this has no real downside if you have not started to utilize this feature. Selecting NO will close this popup permanently, you may also change your mind after selecting YES if you restore the version backup from the config, please be aware that old configs will possibly contain commands again if you do reload one of them.",
+      "Context": "System.Void QoLBar.Configuration::DrawUpdateWindow()",
+      "Role": "UI",
+      "Translated": "QoL Bar 新增了分类执行命令的功能，分类现在可以像普通快捷项一样运行命令。如果你在 1 月 4 日以前就已使用本插件，原来填写在命令栏里的提示文字可能受到影响。请确认你了解此风险：点击分类时，可能会意外发送聊天消息。若有顾虑，也可在之后清除所有分类中的命令。选择「是」会清除配置中所有分类的全部命令；如果你还没开始使用这项新功能，清除通常不会影响使用。选择「否」会永久关闭此提示。选择「是」后仍可在设置中恢复版本备份；重新载入旧配置可能会带回原有命令。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Temporary settings, ENABLE AT OWN RISK",
+      "Context": "System.Void QoLBar.PluginUI::DrawSettingsMenu()",
+      "Role": "UI",
+      "Translated": "临时设置，请自行承担启用风险",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],

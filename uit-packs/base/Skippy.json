@@ -455,6 +455,142 @@
       "RoleReason": "direct string argument 0 to Dalamud.Bindings.ImGui.ImGui.Button",
       "Translated": "开启",
       "Source": "library"
+    },
+    {
+      "Original": "The contents of README.md couldn't be read.",
+      "Context": "System.Void Skippy.UI.Menu::UIAbout()",
+      "Role": "UI",
+      "Translated": "无法读取 README.md 的内容。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "When you queue for an MSQ Roulette duty in a premade party of 4 and the queue pops, the MSQ Roulette Skip will be enabled automatically. Once you leave the instance, it will be disabled again — that way, you don't have to take any risk of skipping cutscenes without people you trust!",
+      "Context": "System.Void Skippy.UI.Menu::UIAutoParty()",
+      "Role": "UI",
+      "Translated": "四人预组队伍报名「随机任务：主线任务」并匹配成功时，会自动启用该类别的过场跳过。离开副本后会再次关闭，免得在没有可信队友的情况下误跳过场！",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This section covers the Companion Feeding animation cutscene that plays when you feed your Chocobo in a Chocobo Stable in housing districts.",
+      "Context": "System.Void Skippy.UI.Menu::UIFeedBuddy()",
+      "Role": "UI",
+      "Translated": "本节适用于在住宅区陆行鸟房喂养陆行鸟时播放的搭档喂养动画。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This section covers the cutscenes that play inside the Gold Saucer minigames. I've still yet to test out if anything more is contained in this group, but I do believe all of them should be listed below.",
+      "Context": "System.Void Skippy.UI.Menu::UIGoldSaucer()",
+      "Role": "UI",
+      "Translated": "本节适用于金碟游乐场小游戏中的过场。我还没有逐个确认是否还有遗漏，目前认为下方已列出全部。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "There shouldn't be anything extra needed for this category, but feel free to let me know if you notice one that isn't listed or skipped. Any ticked entries in this section will be skipped individually, should you only want to skip certain minigames, otherwise use the global setting above.",
+      "Context": "System.Void Skippy.UI.Menu::UIGoldSaucer()",
+      "Role": "UI",
+      "Translated": "这一类别应该无需额外设置。如果发现有过场遗漏或未被跳过，欢迎反馈。若只想跳过部分小游戏的过场，可以单独勾选对应项目。若要全部跳过，请使用上方的总开关。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This section quickly allows you to export your Dalamud Log File to your Desktop for troubleshooting. You may then send this file to developers when reporting issues, so that they can look into any kind of log message that may help them help you out. (this goes for Skippy too!)",
+      "Context": "System.Void Skippy.UI.Menu::UILogger()",
+      "Role": "UI",
+      "Translated": "这里可以快速将 Dalamud 日志导出到桌面。反馈问题时，可以把该文件发给开发者，方便他们根据相关日志排查问题。反馈 Skippy 的问题时也可以这样做。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Directly copies your dalamud.log to your Desktop for easy access.",
+      "Context": "System.Void Skippy.UI.Menu::UILogger()",
+      "Role": "UI",
+      "Translated": "将 dalamud.log 直接复制到桌面，方便查看。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Invite Link to the Puni.sh Discord Server — Contact @Boxu for any kind of inquiries related to Skippy.",
+      "Context": "System.Void Skippy.UI.Menu::UILogger()",
+      "Role": "UI",
+      "Translated": "这是 Puni.sh Discord 服务器的邀请链接。若有 Skippy 相关问题，请联系 @Boxu。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Any enabled entries in this category will be exempt from the global skip above and cutscenes will play as normal in those instances.",
+      "Context": "System.Void Skippy.UI.Menu::UIMassivePC()",
+      "Role": "UI",
+      "Translated": "本类别中勾选的项目会排除在上方的统一跳过设置之外。进入对应副本时，过场将照常播放。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This feature is not yet available.",
+      "Context": "System.Void Skippy.UI.Menu::WipToggle(System.String)",
+      "Role": "UI",
+      "Translated": "此功能暂未开放。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Any enabled entries in this category will be skipped individually in case you want to only skip specific instances, rather than all of them by using the toggle in the above section.",
+      "Context": "System.Void Skippy.UI.Menu::UIMSQRoulette()",
+      "Role": "UI",
+      "Translated": "若只想跳过特定副本的过场，可以勾选本类别中的对应项目。若要全部跳过，请使用上方的总开关。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "When loading into Crystalline Conflict, the camera pans around the entire map then displays each team one by one and shows the player cards of everyone in the lobby, this skip allows you to skip that entirely.",
+      "Context": "System.Void Skippy.UI.Menu::UIRiskySkips()",
+      "Role": "UI",
+      "Translated": "进入水晶冲突时，镜头会环绕整张地图，随后依次展示双方队伍和全体参赛者的肖像。启用此项可跳过整段过场。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "This skip is by far the riskiest the game \"tolerates\", as it completely bypasses the Inn Login Sequence.",
+      "Context": "System.Void Skippy.UI.Menu::UIRiskySkips()",
+      "Role": "UI",
+      "Translated": "此项会完全跳过旅馆内的登录演出，是游戏仍能容许的各项跳过操作中风险最高的一项。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "Support Skippy on Ko-fi",
+      "Context": "System.Void Skippy.UI.Menu/<>c::<.ctor>b__30_0()",
+      "Role": "UI",
+      "Translated": "在 Ko-fi 支持 Skippy",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "The very first cutscene in Ocean Fishing allows you to start directly when skipped, however the next two will only let you move around the boat, though the timer won't start (so on not letting you fish), until the moment everyone is ready.",
+      "Context": "System.Void Skippy.UI.Menu::UIRiskySkips()",
+      "Role": "UI",
+      "Translated": "跳过海钓的第一段过场后，可以直接进入活动。跳过后两段时，你只能先在船上走动。要等所有人都准备就绪，倒计时才会开始，届时才能钓鱼。",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[DISABLED] — Click to Enable Skippy",
+      "Context": "System.Void Skippy.UI.Menu::DrawPowerButton()",
+      "Role": "UI",
+      "Translated": "[已停用] — 点击启用 Skippy",
+      "Source": "library",
+      "PreserveID": false
+    },
+    {
+      "Original": "[ENABLED] — Click to Disable Skippy",
+      "Context": "System.Void Skippy.UI.Menu::DrawPowerButton()",
+      "Role": "UI",
+      "Translated": "[已启用] — 点击停用 Skippy",
+      "Source": "library",
+      "PreserveID": false
     }
   ],
   "resources": [],
