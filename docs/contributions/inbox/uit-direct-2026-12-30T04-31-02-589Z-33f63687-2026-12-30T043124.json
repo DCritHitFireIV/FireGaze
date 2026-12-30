@@ -1,0 +1,3113 @@
+{
+  "issue": "direct-2026-12-30T04-31-02-589Z-33f63687",
+  "receivedAt": "2026-12-30 04:31:24",
+  "author": "匿名直传",
+  "plugin": "Artisan",
+  "fingerprint": "853e5f0fb0208c33",
+  "packFile": "Artisan@user-853e5f.json",
+  "accepted": 367,
+  "filled": 367,
+  "overwritten": 0,
+  "kept": 0,
+  "rejected": [],
+  "payload": {
+    "type": "uit-contribution",
+    "plugin": "Artisan",
+    "kinds": [
+      "free"
+    ],
+    "entries": [
+      {
+        "Original": "Artisan",
+        "Translated": "工匠",
+        "Context": "PluginUI.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Macros",
+        "Translated": "模板",
+        "Context": "PluginUI.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "SolverType",
+        "Translated": "求解类型",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "SolverFlavour",
+        "Translated": "求解器类型",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "RecipeNote",
+        "Translated": "食谱备注",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Craft X Times:",
+        "Translated": "合成 X 次：",
+        "Context": "RecipeWindowUI.DrawCosmicEnduranceCounter",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CalcTextSize"
+      },
+      {
+        "Original": "Create Crafting List",
+        "Translated": "创建合成清单",
+        "Context": "RecipeWindowUI.DrawSupplyMissionOverlay",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Crafting List Created",
+        "Translated": "已创建制作清单",
+        "Context": "RecipeWindowUI.CreateGCListAgent",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ Notify.Success"
+      },
+      {
+        "Original": "Create crafting list for this phase",
+        "Translated": "为此阶段创建制作清单",
+        "Context": "RecipeWindowUI.DrawWorkshopOverlay",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CalcTextSize"
+      },
+      {
+        "Original": "FC Workshop List Created",
+        "Translated": "FC 研讨会列表已创建",
+        "Context": "RecipeWindowUI.DrawWorkshopOverlay",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ Notify.Success"
+      },
+      {
+        "Original": "Create crafting list for this phase (including precrafts)",
+        "Translated": "为此阶段创建制作列表（包括预制）",
+        "Context": "RecipeWindowUI.DrawWorkshopOverlay",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "This tab allows you to quickly assign solvers and consumables to recipes based on recipe criteria.",
+        "Translated": "此选项卡允许您根据配方条件快速将溶剂和耗材分配给配方。",
+        "Context": "AssignerUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextWrapped"
+      },
+      {
+        "Original": "Criteria",
+        "Translated": "标准",
+        "Context": "AssignerUI.DrawCriteria",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextCentered"
+      },
+      {
+        "Original": "Show which crafts have been assigned as a notification",
+        "Translated": "显示已分配为通知的工种",
+        "Context": "AssignerUI.DrawAssignables",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Assign To All",
+        "Translated": "分配给所有人？：",
+        "Context": "AssignerUI.DrawAssignables",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Artisan Crafting Window###MainCraftWindow",
+        "Translated": "工匠制作窗口",
+        "Context": "CraftingWindow..ctor",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ 窗口标题"
+      },
+      {
+        "Original": "Raphael is generating. Please wait...",
+        "Translated": "Raphael 正在生成。请稍候……",
+        "Context": "CraftingWindow.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextWrapped"
+      },
+      {
+        "Original": "Emergency Cancel Button",
+        "Translated": "紧急取消按钮",
+        "Context": "CraftingWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "This is a current level master recipe. Your success rate may vary so it is recommended to use an Artisan macro or manually solve this.",
+        "Translated": "这是当前等级的主配方。您的成功率可能会有所不同，因此建议使用工匠宏或手动解决此问题。",
+        "Context": "CraftingWindow.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextWrapped"
+      },
+      {
+        "Original": "Auto Action Mode",
+        "Translated": "自动操作模式",
+        "Context": "CraftingWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Set delay (ms)",
+        "Translated": "延迟（毫秒）",
+        "Context": "CraftingWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderInt"
+      },
+      {
+        "Original": "Disable Endurance",
+        "Translated": "禁用耐力",
+        "Context": "CraftingWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Trial Craft Repeat",
+        "Translated": "试炼工艺重复",
+        "Context": "CraftingWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Remaining Crafts: ",
+        "Translated": "剩余工艺：",
+        "Context": "CraftingWindow.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Approximate Remaining Duration: ",
+        "Translated": "大约剩余时长：",
+        "Context": "CraftingWindow.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Semi-Manual Mode",
+        "Translated": "半手动模式",
+        "Context": "CraftingWindow.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Processing action ",
+        "Translated": "正在处理操作",
+        "Context": "CraftingWindow.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Text"
+      },
+      {
+        "Original": "Execute recommended action",
+        "Translated": "执行建议的操作",
+        "Context": "CraftingWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Fetch Recommendation",
+        "Translated": "获取推荐",
+        "Context": "CraftingWindow.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Open Config",
+        "Translated": "打开配置：",
+        "Context": ".ctor",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.SetTooltip"
+      },
+      {
+        "Original": "Automatic Action Execution Mode",
+        "Translated": "自动操作执行模式",
+        "Context": "CraftMenuWindowUI.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Endurance Mode Toggle",
+        "Translated": "耐力模式切换",
+        "Context": "CraftMenuWindowUI.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Missing Ingredients:\r\n- ",
+        "Translated": "缺少的食材：\n-",
+        "Context": "CraftMenuWindowUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Text"
+      },
+      {
+        "Original": "These settings are overridden by your current expert profile.\r\nDisable that option to set it for each recipe.",
+        "Translated": "这些设置会被您当前的专家资料覆盖。\n禁用该选项，以便为每个配方进行设置。",
+        "Context": "CraftMenuWindowUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "To change Raphael solver usage, go to Settings > Raphael Solver Settings.",
+        "Translated": "要更改 Raphael 求解器的使用情况，请转到“设置”>“Raphael 求解器设置”。",
+        "Context": "CraftMenuWindowUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "This setting only applies to the expert solver.\r\n",
+        "Translated": "此设置仅适用于专家求解器。",
+        "Context": "CraftMenuWindowUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "This will switch the Standard Recipe Solver over to the Expert Solver for the duration of the buff.\r\n",
+        "Translated": "这将使标准配方求解器在增益持续时间内切换到专家求解器。",
+        "Context": "CraftMenuWindowUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Use after this many steps:",
+        "Translated": "经过以下步数后使用：",
+        "Context": "CraftMenuWindowUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "This setting is overridden by your current expert profile.\r\nDisable that option to set it for each recipe.",
+        "Translated": "此设置已被您当前的专家个人资料覆盖。\n禁用该选项，以便为每个配方进行设置。",
+        "Context": "CraftMenuWindowUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "This setting only applies to the expert solver.\r\nTo change Raphael solver usage, go to Settings > Raphael Solver Settings.",
+        "Translated": "此设置仅适用于专家求解器。\n要更改Raphael求解器的使用，请转到“设置”>“Raphael求解器设置”。",
+        "Context": "CraftMenuWindowUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "This mission supports ",
+        "Translated": "此任务支持",
+        "Context": "CraftMenuWindowUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": ". To configure its usage for the Raphael solver, go to Settings > Raphael Solver Settings.",
+        "Translated": "。要配置其在Raphael求解器中的使用，请转到“设置”>“Raphael求解器设置”。",
+        "Context": "CraftMenuWindowUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Warning: You have the \"Auto Focus Recipe Search\" SimpleTweak enabled. This is highly incompatible with Artisan and is recommended to disable it.",
+        "Translated": "警告：您已启用“自动聚焦配方搜索” SimpleTweak。这与 Artisan 的兼容性极差，建议禁用。",
+        "Context": "CraftMenuWindowUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextWrapped"
+      },
+      {
+        "Original": "Debug logging",
+        "Translated": "调试日志记录",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Track expert conditions",
+        "Translated": "跟踪专家条件",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Crafter's food",
+        "Translated": "手工匠的食物",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Crafter's food in inventory",
+        "Translated": "合成器的食物库存",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Crafter's HQ food in inventory",
+        "Translated": "工匠总部库存中的食物",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Crafter's pots",
+        "Translated": "工匠的陶罐",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Crafter's pots in inventory",
+        "Translated": "库存中的合成师花盆",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Crafter's HQ pots in inventory",
+        "Translated": "库存中的工匠总部花盆",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Manuals",
+        "Translated": "手册",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Manuals in inventory",
+        "Translated": "库存中的手册",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Squadron Manuals",
+        "Translated": "中队手册",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "SquadronManuals in inventory",
+        "Translated": "库存中的中队手册",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Recipe Configs",
+        "Translated": "配方配置",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Clear (Hold Ctrl)",
+        "Translated": "清除（按住 Ctrl）",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Item",
+        "Translated": "物品",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "HQ?",
+        "Translated": "总公司",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "requiredSquadronManual",
+        "Translated": "所需中队手册",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Base Stats",
+        "Translated": "基础属性",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Crafting Stats",
+        "Translated": "制作统计数据",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Control: ",
+        "Translated": "控制：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Craftsmanship: ",
+        "Translated": "工艺美术",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Current Durability: ",
+        "Translated": "当前耐久度：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Max Durability: ",
+        "Translated": "最大耐久度：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Current Progress: ",
+        "Translated": "当前进度：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Max Progress: ",
+        "Translated": "最大进度：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Current Quality: ",
+        "Translated": "当前品质：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Max Quality: ",
+        "Translated": "最高画质：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Quality Percent: ",
+        "Translated": "质量百分比：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Item name: ",
+        "Translated": "商品名称：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Current Condition: ",
+        "Translated": "现状",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Current Step: ",
+        "Translated": "当前步骤",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Quick Synth: ",
+        "Translated": "一键合成",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "GS+ByregotCombo: ",
+        "Translated": "GS+ByregotCombo：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Base Quality: ",
+        "Translated": "基础品质：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Base Progress: ",
+        "Translated": "基地进度：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Predicted Quality: ",
+        "Translated": "预测质量：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Predicted Progress: ",
+        "Translated": "预计进度：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Collectibility Low: ",
+        "Translated": "可收回性低：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Collectibility Mid: ",
+        "Translated": "可收回性（中）：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Collectibility High: ",
+        "Translated": "可收回性高：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Crafting State: ",
+        "Translated": "合成状态：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Can Finish: ",
+        "Translated": "可完成：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Current Rec: ",
+        "Translated": "当前记录：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Previous Action: ",
+        "Translated": "上一个操作：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Can insta delicate: ",
+        "Translated": "可以即时呈现精致效果：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Flags: ",
+        "Translated": "表签：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Material Miracle Charges: ",
+        "Translated": "材料奇迹费用：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Steady Hand Charges: ",
+        "Translated": "稳健操作费用：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Steady Hand Stacks: ",
+        "Translated": "稳健之手叠加：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Spiritbonds",
+        "Translated": "灵魂纽带",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Weapon Spiritbond: ",
+        "Translated": "武器灵魂羁绊：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Off-hand Spiritbond: ",
+        "Translated": "副手灵魂羁绊：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Helm Spiritbond: ",
+        "Translated": "头盔灵魂纽带：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Body Spiritbond: ",
+        "Translated": "身体灵魂羁绊：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Hands Spiritbond: ",
+        "Translated": "手部灵魂羁绊：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Legs Spiritbond: ",
+        "Translated": "腿部灵缚：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Feet Spiritbond: ",
+        "Translated": "脚部灵魂羁绊：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Earring Spiritbond: ",
+        "Translated": "耳环灵魂羁绊：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Neck Spiritbond: ",
+        "Translated": "项链灵魂羁绊：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Wrist Spiritbond: ",
+        "Translated": "腕部灵魂羁绊：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Ring 1 Spiritbond: ",
+        "Translated": "1号戒指灵魂羁绊：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Ring 2 Spiritbond: ",
+        "Translated": "戒指 2 灵魂羁绊：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Spiritbond Ready Any: ",
+        "Translated": "灵魂羁绊就绪 任意：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Quests",
+        "Translated": "任 务",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Quest ID: ",
+        "Translated": "任务 ID：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": ", Sequence: ",
+        "Translated": "序号:",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": ", Name: ",
+        "Translated": "姓名：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": ", Flags: ",
+        "Translated": "标志:",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "AutoRetainer: ",
+        "Translated": "AutoRetainer：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Suppress",
+        "Translated": "讨伐",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Unsuppress",
+        "Translated": "取消隐藏",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Endurance IPC: ",
+        "Translated": "耐力 IPC：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "List IPC: ",
+        "Translated": "列出 IPC：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Enable",
+        "Translated": "启用",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Disable",
+        "Translated": "禁用",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Send Stop Request (true)",
+        "Translated": "发送停止请求（真）",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Send Stop Request (false)",
+        "Translated": "发送停止请求（错误）",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "ATools Installed: ",
+        "Translated": "已安装的 ATools：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "ATools Enabled: ",
+        "Translated": "已启用 ATools：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "ATools Allowed: ",
+        "Translated": "允许的 ATools：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Artisan Craft X",
+        "Translated": "工匠手艺 X",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "IPC Override: ",
+        "Translated": "IPC 覆盖：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Change Current Craft To Raphael (Temp)",
+        "Translated": "将当前坐骑更改为拉斐尔（临时）",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Change Current Craft To Raphael Only (Permanent)",
+        "Translated": "将当前坐骑更改为仅拉斐尔（永久）",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Reset back to non-temp solver",
+        "Translated": "重置回非临时解决者",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Collectables",
+        "Translated": "收藏品",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Selected ",
+        "Translated": "已选择",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TreeNode"
+      },
+      {
+        "Original": "Null: ",
+        "Translated": "Null (空)：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Gear",
+        "Translated": "齿轮",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "In-game stats: ",
+        "Translated": "游戏内统计数据：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Repairs",
+        "Translated": "修复",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Repair all",
+        "Translated": "全部维修",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Gear condition: ",
+        "Translated": "齿轮状态：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Text"
+      },
+      {
+        "Original": "Can Repair: ",
+        "Translated": "可维修：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Can Repair Any: ",
+        "Translated": "可以维修任何：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Repair NPC Nearby: ",
+        "Translated": "附近的维修NPC：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Interact with RepairNPC",
+        "Translated": "与维修NPC互动",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Repair Price: ",
+        "Translated": "维修价格：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Recipe Level Completion",
+        "Translated": "配方等级完成度",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Expert Condition Data",
+        "Translated": "专家状态数据",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Load File",
+        "Translated": "加载文件",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Refresh",
+        "Translated": "重新整理",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Copy Combined",
+        "Translated": "复制合并内容",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Combined condition data copied to clipboard",
+        "Translated": "组合条件数据已复制到剪贴板",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ Notify.Success"
+      },
+      {
+        "Original": "Combined:",
+        "Translated": "已合并",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Conditions",
+        "Translated": "条件",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Flags",
+        "Translated": "标志",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Dura/Prog/Qual",
+        "Translated": "久期/进度/质量",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Note",
+        "Translated": "备注",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Total",
+        "Translated": "合计 / TOTAL",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Normal",
+        "Translated": "普通",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Good",
+        "Translated": "良好",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Centered",
+        "Translated": "居中",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Sturdy",
+        "Translated": "体魄",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Pliant",
+        "Translated": "无骨",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Malleable",
+        "Translated": "延性",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Primed",
+        "Translated": "已涂底漆",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Good Omen",
+        "Translated": "好兆头",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Robust",
+        "Translated": "磐石",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Quest Data",
+        "Translated": "任务数据",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Endurance Item: ",
+        "Translated": "耐力道具：",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Debug Value",
+        "Translated": "调试值:",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.InputInt"
+      },
+      {
+        "Original": "Item Count? ",
+        "Translated": "项目计数",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Completed Recipe? ",
+        "Translated": "已完成食谱？",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Debug Equip Item",
+        "Translated": "调试装备物品",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Toggle Walk",
+        "Translated": "切换步行",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "dov",
+        "Translated": "投反对票",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ Int32>.Get"
+      },
+      {
+        "Original": "Set Ingredients",
+        "Translated": "设置食材",
+        "Context": "DebugTab.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Ingredient ",
+        "Translated": "添加原料",
+        "Context": "DebugTab.DrawRecipeEntry",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TreeNode"
+      },
+      {
+        "Original": ", hq=",
+        "Translated": "总公司",
+        "Context": "DebugTab.DrawRecipeEntry",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TreeNode"
+      },
+      {
+        "Original": "), max=",
+        "Translated": "（最大）",
+        "Context": "DebugTab.DrawRecipeEntry",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TreeNode"
+      },
+      {
+        "Original": ", nq=",
+        "Translated": "NQ",
+        "Context": "DebugTab.DrawRecipeEntry",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TreeNode"
+      },
+      {
+        "Original": "NQ Mats",
+        "Translated": "NQ垫板",
+        "Context": "DebugTab.DrawRecipeEntry",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.InputInt"
+      },
+      {
+        "Original": "HQ Mats",
+        "Translated": "总部地垫",
+        "Context": "DebugTab.DrawRecipeEntry",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.InputInt"
+      },
+      {
+        "Original": "Set Specific",
+        "Translated": "设置特定天数",
+        "Context": "DebugTab.DrawRecipeEntry",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Set Max HQ",
+        "Translated": "设置最高总部",
+        "Context": "DebugTab.DrawRecipeEntry",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Set Max NQ",
+        "Translated": "设置最大 NQ",
+        "Context": "DebugTab.DrawRecipeEntry",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Starting quality: ",
+        "Translated": "初始质量：",
+        "Context": "DebugTab.DrawRecipeEntry",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TreeNode"
+      },
+      {
+        "Original": "Equipped gear",
+        "Translated": "已装备的装备",
+        "Context": "DebugTab.DrawEquippedGear",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TreeNode"
+      },
+      {
+        "Original": "Total stats: ",
+        "Translated": "总统计数据：",
+        "Context": "DebugTab.DrawEquippedGear",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "): crs=",
+        "Translated": "CRS",
+        "Context": "DebugTab.DrawEquippedGear",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TreeNode"
+      },
+      {
+        "Original": ", ctrl=",
+        "Translated": "Ctrl键",
+        "Context": "DebugTab.DrawEquippedGear",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TreeNode"
+      },
+      {
+        "Original": ", cp=",
+        "Translated": "<g id=\"Bold\">学分</g>",
+        "Context": "DebugTab.DrawEquippedGear",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TreeNode"
+      },
+      {
+        "Original": "Gearset ",
+        "Translated": "齿轮组",
+        "Context": "DebugTab.DrawGearset",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImRaii.TreeNode"
+      },
+      {
+        "Original": "Name:",
+        "Translated": "姓名：",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextV"
+      },
+      {
+        "Original": "Reset to Global Expert Settings",
+        "Translated": "重置为全局专家设置",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.ButtonCtrl"
+      },
+      {
+        "Original": " (Hold CTRL)",
+        "Translated": "（按住 CTRL）",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.ButtonCtrl"
+      },
+      {
+        "Original": "Reset to Artisan Default Expert Settings",
+        "Translated": "重置为 Artisan 默认专家设置",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.ButtonCtrl"
+      },
+      {
+        "Original": "An expert solver profile is a snapshot, or \"loadout\", of specific expert solver settings. Like macros, different profiles can be assigned to specific expert recipes.",
+        "Translated": "专家求解器配置文件是特定专家求解器设置的快照或“配置”。与宏一样，可以将不同的配置文件分配给特定的专家方案。",
+        "Context": "ExpertProfilesUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "IMPORTANT: These are not advanced settings or \"expert user\" profiles. They are exclusively for the expert recipe solver.",
+        "Translated": "重要提示：这些不是高级设置或“专家用户”配置文件。它们仅供专家配方求解器使用。",
+        "Context": "ExpertProfilesUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextWrapped"
+      },
+      {
+        "Original": "Expert recipes have this icon in the crafting log:",
+        "Translated": "专家配方在制作日志中带有此图标：",
+        "Context": "ExpertProfilesUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextWrapped"
+      },
+      {
+        "Original": "Edit Global Expert Solver Settings",
+        "Translated": "编辑全局专家求解器设置",
+        "Context": "ExpertProfilesUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IconButtons.IconTextButton"
+      },
+      {
+        "Original": "Left click a profile to edit. Right click a profile to select it without editing.",
+        "Translated": "左键单击配置文件进行编辑。右键单击配置文件，即可选择该配置文件而不进行编辑。",
+        "Context": "ExpertProfilesUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Ishgardian Restoration",
+        "Translated": "伊修加德重建",
+        "Context": "ExpertSolverSettingsUI.DrawGeneralSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Max out Ishgard Restoration recipes instead of just hitting max breakpoint",
+        "Translated": "将石加德重建配方提升至最高等级，而不仅仅是达到最高临界点",
+        "Context": "ExpertSolverSettingsUI.DrawGeneralSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "This will try to maximise quality to earn more Skyward points.",
+        "Translated": "这将尝试最大限度地提高质量，以赚取更多天合积分。",
+        "Context": "ExpertSolverSettingsUI.DrawGeneralSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Cosmic Exploration",
+        "Translated": "宇宙探索",
+        "Context": "ExpertSolverSettingsUI.DrawGeneralSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Max out Cosmic Exploration recipes instead of hitting third breakpoint",
+        "Translated": "将宇宙探索配方升至上限，而不是达到第三个临界点",
+        "Context": "ExpertSolverSettingsUI.DrawGeneralSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Override per-recipe Cosmic Exploration settings###overrideCosmic",
+        "Translated": "覆盖每个配方的“宇宙探索”设置",
+        "Context": "ExpertSolverSettingsUI.DrawGeneralSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "By default, Cosmic Exploration settings are tracked for each recipe. Enable this option to instead use the settings below.",
+        "Translated": "默认情况下，系统会跟踪每个配方的“宇宙探索”设置。启用此选项，以改用以下设置。",
+        "Context": "ExpertSolverSettingsUI.DrawGeneralSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "If being used more than once, the buff will be immediately re-applied when it runs out.",
+        "Translated": "如果使用超过一次，增益效果将在失效后立即重新施加。",
+        "Context": "ExpertSolverSettingsUI.DrawGeneralSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Opener action:",
+        "Translated": "开场动作：",
+        "Context": "ExpertSolverSettingsUI.DrawOpenerSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "The solver will still only use these skills under an appropriate ",
+        "Translated": "求解器仍将仅在适当情况下使用这些技能",
+        "Context": "ExpertSolverSettingsUI.DrawOpenerSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "These settings apply after the opener, but before reaching max ",
+        "Translated": "这些设置在开局后适用，但在达到上限之前适用",
+        "Context": "ExpertSolverSettingsUI.DrawPreQualitySettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextWrapped"
+      },
+      {
+        "Original": " stacks.",
+        "Translated": "层数",
+        "Context": "ExpertSolverSettingsUI.DrawPreQualitySettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextWrapped"
+      },
+      {
+        "Original": "General",
+        "Translated": "环境 / 通用",
+        "Context": "ExpertSolverSettingsUI.DrawPreQualitySettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "These settings apply after reaching max ",
+        "Translated": "这些设置在达到上限后适用",
+        "Context": "ExpertSolverSettingsUI.DrawQualitySettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextWrapped"
+      },
+      {
+        "Original": "These settings apply when close to max ",
+        "Translated": "这些设置适用于接近最大值时",
+        "Context": "ExpertSolverSettingsUI.DrawFinisherSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextWrapped"
+      },
+      {
+        "Original": " or when running out of other options.",
+        "Translated": "或者在用尽其他选项时。",
+        "Context": "ExpertSolverSettingsUI.DrawFinisherSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextWrapped"
+      },
+      {
+        "Original": "If disabled, the solver will do nothing instead, which may interrupt AFK expert crafting. Usually safe to enable, as it will only be invoked with no CP or ",
+        "Translated": "如果禁用，求解器将什么也不做，这可能会中断挂机专家合成。通常可以安全启用，因为它只会在没有CP或",
+        "Context": "ExpertSolverSettingsUI.DrawFinisherSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": " left.",
+        "Translated": "离开。",
+        "Context": "ExpertSolverSettingsUI.DrawFinisherSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "The expert recipe solver is not an alternative to the standard solver. This is used exclusively with expert recipes.",
+        "Translated": "专家配方求解器不是标准求解器的替代品。它仅用于专家配方。",
+        "Context": "ExpertSolverSettingsUI.DrawGlobalSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "This solver only applies to recipes with the",
+        "Translated": "此求解器仅适用于具有以下条件的配方：",
+        "Context": "ExpertSolverSettingsUI.DrawGlobalSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "icon in the crafting log.",
+        "Translated": "图标。",
+        "Context": "ExpertSolverSettingsUI.DrawGlobalSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "IMPORTANT: These settings have been selected for optimal performance. Changing them may make the solver significantly worse. Use at your own risk.",
+        "Translated": "重要提示：这些设置已针对最佳性能而选定。更改这些设置可能会使求解器的性能显著下降。使用需自行承担风险。",
+        "Context": "ExpertSolverSettingsUI.DrawGlobalSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextWrapped"
+      },
+      {
+        "Original": "I understand, let me in",
+        "Translated": "我明白了，让我进去。",
+        "Context": "ExpertSolverSettingsUI.DrawGlobalSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Expert Profiles",
+        "Translated": "专家档案",
+        "Context": "ExpertSolverSettingsUI.DrawGlobalSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Use expert solver profiles",
+        "Translated": "使用专家 solvers 个人资料",
+        "Context": "ExpertSolverSettingsUI.DrawGlobalSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Profiles let you set different expert solver settings for different recipes. This is for advanced users - the expert solver should \"just work\" for almost everything.",
+        "Translated": "通过配置文件，您可以为不同的配方设置不同的专家求解器设置。这是面向高级用户的设置 - 对于几乎所有情况，专家求解器都应该“直接有效”。",
+        "Context": "ExpertSolverSettingsUI.DrawGlobalSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Create/Edit Expert Solver Profiles",
+        "Translated": "创建/编辑专家解算器个人资料",
+        "Context": "ExpertSolverSettingsUI.DrawGlobalSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ IconButtons.IconTextButton"
+      },
+      {
+        "Original": "Reset Expert Solver Settings To Default",
+        "Translated": "将专家求解器设置重置为默认值",
+        "Context": "ExpertSolverSettingsUI.DrawGlobalSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.ButtonCtrl"
+      },
+      {
+        "Original": "Select List",
+        "Translated": "选择列表",
+        "Context": "ListEditor.DrawCopyFromList",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextWrapped"
+      },
+      {
+        "Original": "Please add other lists to copy from",
+        "Translated": "请添加要从中复制的其他清单",
+        "Context": "ListEditor.DrawCopyFromList",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "This will copy:",
+        "Translated": "这将复制：",
+        "Context": "ListEditor.DrawCopyFromList",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Ingredient",
+        "Translated": "添加原料",
+        "Context": "ListEditor.DrawRecipeSubTable",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Required",
+        "Translated": "必需项",
+        "Context": "ListEditor.DrawRecipeSubTable",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Inventory",
+        "Translated": "库存",
+        "Context": "ListEditor.DrawRecipeSubTable",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Retainers",
+        "Translated": "仆役？",
+        "Context": "ListEditor.DrawRecipeSubTable",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Show only recipes you have materials for (toggle to refresh)",
+        "Translated": "仅显示您有材料的配方（切换以刷新）",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Include Retainers",
+        "Translated": "包括预付律师费",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Select Recipe",
+        "Translated": "选择配方",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BeginCombo"
+      },
+      {
+        "Original": "Recipe Information",
+        "Translated": "菜谱的信息",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Raw Ingredients",
+        "Translated": "原料",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Raw Ingredients Required",
+        "Translated": "所需生鲜食材",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Number of times to add",
+        "Translated": "要添加的次数",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Add to List",
+        "Translated": "添加到列表",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Add to List (with all sub-crafts)",
+        "Translated": "添加到清单（包含所有子工种）",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Adjust all sub-crafts after changing quantities",
+        "Translated": "更改数量后调整所有子工种",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "This has been reworked! Having this enabled will adjust all quantities in your list rather than just removing unrequired crafts. It will now also add more crafts where required. It will also sort the list afterwards to make sure it's crafting in the right order in case you have removed items.\n\nQuick disclaimer: This will treat whatever item you have selected as a \"Final Craft\" and only adjust sub-crafts required for that item, and not anything this item may be used for e.g changing lumber won't update crafts that use that lumber.",
+        "Translated": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "This will sort your list by recipe depth, then difficulty. Recipe depth is defined by how many of the ingredients depend on other recipes on the list.\n\n",
+        "Translated": "这将按配方深度，然后按难度对您的列表进行排序。配方深度由有多少种配料依赖于列表中的其他配方来定义。",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Tooltip"
+      },
+      {
+        "Original": "For example: ",
+        "Translated": "例如：",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Tooltip"
+      },
+      {
+        "Original": " requires ",
+        "Translated": "要求",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Tooltip"
+      },
+      {
+        "Original": ", which in turn requires ",
+        "Translated": "，这反过来又需要",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Tooltip"
+      },
+      {
+        "Original": ", giving this recipe a depth of 3 if all these items are on the list.\n",
+        "Translated": "，如果所有这些食材都在清单上，则此食谱的深度为3。",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Tooltip"
+      },
+      {
+        "Original": "Items that do not have other recipe dependencies have a depth of 1, so go to the top of the list, e.g ",
+        "Translated": "没有其他配方依赖项的物品深度为1，因此位于列表顶部，例如：",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Tooltip"
+      },
+      {
+        "Original": "Finally, this is sorted by the in-game difficulty of the crafts, hopefully grouping together similar crafts.",
+        "Translated": "最后，这是按游戏中的合成难度排序的，希望能够将类似的合成归为一类。",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Tooltip"
+      },
+      {
+        "Original": "This will toggle all items in this list between being skipped and being enabled.",
+        "Translated": "这将使此列表中的所有项目在跳过和启用之间切换。",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Tooltip"
+      },
+      {
+        "Original": "Unknown",
+        "Translated": "未知",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Approximate List Time: ",
+        "Translated": "发布时间（约）：",
+        "Context": "ListEditor.DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Building Retainer Cache: ",
+        "Translated": "正在构建保留器缓存：",
+        "Context": "ListEditor.DrawRecipeList",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Building Craftable Items List: ",
+        "Translated": "正在生成可制作物品列表：",
+        "Context": "ListEditor.DrawRecipeList",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Search",
+        "Translated": "寻觅",
+        "Context": "ListEditor.DrawRecipeList",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Add all visible",
+        "Translated": "所有可见",
+        "Context": "ListEditor.DrawRecipeList",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Selectable"
+      },
+      {
+        "Original": "Add all visible (with sub-crafts)",
+        "Translated": "添加所有可见项（含子工种）",
+        "Context": "ListEditor.DrawRecipeList",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Selectable"
+      },
+      {
+        "Original": "Crafted by: ",
+        "Translated": "精心制作的项目",
+        "Context": "ListEditor.DrawRecipeOptions",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Method",
+        "Translated": "方法",
+        "Context": "ListEditor.DrawRecipeOptions",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Source",
+        "Translated": "人员来源",
+        "Context": "ListEditor.DrawRecipeOptions",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Gathered",
+        "Translated": "其它",
+        "Context": "ListEditor.DrawRecipeOptions",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Please add items to your list to populate the ingredients tab.",
+        "Translated": "请将商品添加到您的清单中，以便填充“食材”选项卡。",
+        "Context": "ListEditor.DrawIngredients",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Ingredient table is still populating. Please wait.",
+        "Translated": "成分表仍在填充中。请稍候。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "For ingredients that can be crafted, this will only show inventory",
+        "Translated": "对于可以合成的食材，此处仅显示库存",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": " and retainer",
+        "Translated": "和固定器",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": " counts that are HQ.",
+        "Translated": "总部账户。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Enable Colour Validation",
+        "Translated": "启用颜色验证",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Required items copied to clipboard.",
+        "Translated": "已将必填项目复制到剪贴板。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ Notify.Success"
+      },
+      {
+        "Original": "No items required to be copied.",
+        "Translated": "无需复制任何项目。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ Notify.Error"
+      },
+      {
+        "Original": "Remaining items copied to clipboard.",
+        "Translated": "剩余项目已复制到剪贴板。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ Notify.Success"
+      },
+      {
+        "Original": "No items remaining to be copied.",
+        "Translated": "没有剩余要复制的项目。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ Notify.Error"
+      },
+      {
+        "Original": "Hold shift to change from remaining to required.",
+        "Translated": "按住 Shift 键，即可从“剩余”切换为“所需”。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Tooltip"
+      },
+      {
+        "Original": "Need Help?",
+        "Translated": "需要协助？",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": " - Inventory has all required items ",
+        "Translated": "- 存货中有所有所需物品",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "or is not required due to owning crafted materials using this ingredient",
+        "Translated": "或由于拥有使用此配料制作的材料而无需提供",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": " - Combination of Retainer & Inventory has all required items",
+        "Translated": "- 预留金和库存的组合包含所有所需物品",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": " - Combination of Inventory & Craftable has all required items.",
+        "Translated": "- 物品栏和可合成物品的组合包含所有所需物品。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "This ingredients table shows you everything needed to craft the items on your list. The basic functionality of the table shows you information such as how many of an ingredient is in your inventory, sources of an ingredient, if it has a zone it can be gathered in etc.",
+        "Translated": "这张材料表显示了制作清单上物品所需的一切。该表格的基本功能向您显示各种信息，例如您的物品栏中有多少种材料、材料的来源、是否存在可以采集该材料的区域等。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "You can click on the column headers to filter the results, either through typing or on a pre-determined filter.",
+        "Translated": "您可以点击列标题来筛选结果，方法是通过输入或使用预先设定的筛选条件。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BulletText"
+      },
+      {
+        "Original": "Right clicking on a header will allow you to show/hide different columns or resize columns.",
+        "Translated": "右键单击表头，即可显示/隐藏不同列或调整列宽。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BulletText"
+      },
+      {
+        "Original": "Right clicking on an ingredient name opens a context menu with further options.",
+        "Translated": "右键单击配料名称将打开一个上下文菜单，其中包含更多选项。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BulletText"
+      },
+      {
+        "Original": "Clicking and dragging on the space on the headers between columns (as shown by it lighting up) allows you to re-order the columns.",
+        "Translated": "点击并拖动列标题之间的空格（如图所示，该空格会亮起），即可重新排列列的顺序。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BulletText"
+      },
+      {
+        "Original": "Don't see any items? Check the table headers for a red heading. This indicates this column is being filtered on. Right clicking the header will clear the filter.",
+        "Translated": "看不到任何项目？请检查表头是否有红色标题。这表示此列正在被筛选。右键单击表头将清除筛选条件。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BulletText"
+      },
+      {
+        "Original": "You can extend the functionality of the table by installing the following plugins:\n- Allagan Tools (Enables all retainer features)\n- Item Vendor Lookup\n- Gatherbuddy\n- Monster Loot Hunter",
+        "Translated": "您可以通过安装以下插件来扩展表格的功能：\n- 阿拉戈工具（启用所有雇员功能）\n- 物品商人查询\n- Gatherbuddy\n- 怪物战利品猎手",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BulletText"
+      },
+      {
+        "Original": "Tip: Filter on \"Remaining Needed\" and \"Sources\" when gathering to help filter on items missing, along with sorting by gathered zone\nto help reduce travel times.",
+        "Translated": "提示：在收集时按“剩余需求”和“来源”筛选，以便筛选缺失的商品，并按收集区域排序，\n以帮助缩短行走时间。",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BulletText"
+      },
+      {
+        "Original": "Close Help",
+        "Translated": "关闭帮助",
+        "Context": "ListEditor.DrawTotalIngredientsTable",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Skip Crafting Unnecessary Materials",
+        "Translated": "跳过制作不必要的材料",
+        "Context": "ListEditor.DrawListSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Will skip crafting any unnecessary materials required for your list.",
+        "Translated": "将跳过制作清单中不需要的任何材料。",
+        "Context": "ListEditor.DrawListSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Skip Up To List Amount",
+        "Translated": "跳至清单金额",
+        "Context": "ListEditor.DrawListSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Will continue to craft materials whilst your inventory has less of a material up to the amount the list would craft if starting from zero.\n\n[Recipe Amount Result] x [Number of Crafts] is less than [Inventory Amount].\n\nUse this when crafting materials for items not on your list (eg FC workshop projects)\n\nThis will also adjust the ingredient table's remaining column and colour validation to exclude checking for crafted items the ingredient may be used in.",
+        "Translated": "当您的库存中某种材料的数量少于清单中从零开始制作所需的数量时，将继续制作材料。\n\n[配方数量结果] x [合成次数] 小于 [库存数量]。\n\n在为不在您清单上的物品（例如FC工坊项目）制作材料时使用此选项。\n\n这还将调整配料表的剩余列和颜色验证，以排除对可能使用该配料的已制作物品的检查。",
+        "Context": "ListEditor.DrawListSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Automatically Extract Materia",
+        "Translated": "自动提取材质",
+        "Context": "ListEditor.DrawListSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "This character has not unlocked materia extraction. This setting will be ignored.",
+        "Translated": "该角色尚未解锁魔石提取。此设置将被忽略。",
+        "Context": "ListEditor.DrawListSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Will automatically extract materia from any equipped gear once it's spiritbond is 100%",
+        "Translated": "一旦精神纽带达到100%，将自动从任何已装备的装备中提取魔石。",
+        "Context": "ListEditor.DrawListSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Automatic Repairs",
+        "Translated": "自动维修",
+        "Context": "ListEditor.DrawListSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "If enabled, Artisan will automatically repair your gear when any piece reaches the configured repair threshold.\n\nCurrent min gear condition is ",
+        "Translated": "如果启用，当任何装备达到配置的维修阈值时，工匠将自动维修您的装备。\n\n当前最低装备状况为",
+        "Context": "ListEditor.DrawListSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "% and cost to repair at a vendor is ",
+        "Translated": "% ，在供应商处维修的费用为",
+        "Context": "ListEditor.DrawListSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": " gil.\n\nIf unable to repair with Dark Matter, will try for a nearby repair NPC.",
+        "Translated": "吉尔。\n\n如果无法使用暗物质进行维修，将尝试寻找附近的维修NPC。",
+        "Context": "ListEditor.DrawListSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Set new items added to list as quick synth",
+        "Translated": "将添加到列表的新项目设置为快速合成",
+        "Context": "ListEditor.DrawListSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Adjust Quantity",
+        "Translated": "调整数量",
+        "Context": "ListEditor.DrawRecipeSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Quick Synthesis this item",
+        "Translated": "快速合成此物品",
+        "Context": "ListEditor.DrawRecipeSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Apply To all###QuickSynthAll",
+        "Translated": "分享此页面",
+        "Context": "ListEditor.DrawRecipeSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Quick Synth applied to all list items.",
+        "Translated": "“快速合成”已应用于所有列表项。",
+        "Context": "ListEditor.DrawRecipeSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ Notify.Success"
+      },
+      {
+        "Original": "You do not have quick synth consumables enabled. Turn this on?",
+        "Translated": "您未启用快速合成消耗品。要启用吗？",
+        "Context": "ListEditor.DrawRecipeSettings",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "This item cannot be quick synthed.",
+        "Translated": "此物品无法快速合成。",
+        "Context": "ListEditor.DrawRecipeSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Switch crafted job",
+        "Translated": "切换定制工作",
+        "Context": "ListEditor.DrawRecipeSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Expert",
+        "Translated": "专家",
+        "Context": "RaphaelCacheTable.PreDraw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Requirements:",
+        "Translated": "创建条件：",
+        "Context": "ListEditor.DrawRecipeSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextV"
+      },
+      {
+        "Original": "Difficulty: ",
+        "Translated": "难度:",
+        "Context": "ListEditor.DrawRecipeSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": " | Durability: ",
+        "Translated": "耐久性 ：",
+        "Context": "ListEditor.DrawRecipeSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": " | Quality: ",
+        "Translated": "质量：",
+        "Context": "ListEditor.DrawRecipeSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Shows the crafting requirements: Progress needed to complete the craft, how much Durability the recipe has, and Quality target required to reach the highest Quality level (In case of a Collectible). Use this information to select an appropriate macro, if desired.",
+        "Translated": "显示制作要求：完成制作所需的进度、配方的耐久度以及达到最高品质等级所需的品质目标（如果是收藏品）。如果需要，请使用此信息选择合适的宏。",
+        "Context": "ListEditor.DrawRecipeSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Please run this recipe in the simulator for results.",
+        "Translated": "请在模拟器中运行此配方以获得结果。",
+        "Context": "ListEditor.DrawRecipeSettings",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextWrapped"
+      },
+      {
+        "Original": "REFRESHING LIST QUANTITIES",
+        "Translated": "正在刷新清单数量",
+        "Context": "DrawRecipeData",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextUnderlined"
+      },
+      {
+        "Original": "Begin Crafting List",
+        "Translated": "开始制作清单",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGuiHelpers.GetButtonSize"
+      },
+      {
+        "Original": "Export List",
+        "Translated": "导出列表",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGuiHelpers.GetButtonSize"
+      },
+      {
+        "Original": "List exported to clipboard.",
+        "Translated": "列表已导出到剪贴板。",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ Notify.Success"
+      },
+      {
+        "Original": "Restock From Retainers",
+        "Translated": "从留存者处补货",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Only Restock Non-Crafted Items",
+        "Translated": "仅补货非手工制作的商品",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Please install Allagan Tools for retainer features.",
+        "Translated": "请安装Allagan Tools以使用随从功能。",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Text"
+      },
+      {
+        "Original": "Please enable Allagan Tools for retainer features.",
+        "Translated": "请启用阿拉戈工具以使用随从功能。",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Text"
+      },
+      {
+        "Original": "You have turned off Allagan Tools integration.",
+        "Translated": "您已关闭 Allagan Tools 集成。",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Text"
+      },
+      {
+        "Original": "Recipes",
+        "Translated": "食谱",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BeginTabItem"
+      },
+      {
+        "Original": "Ingredients",
+        "Translated": "食材",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BeginTabItem"
+      },
+      {
+        "Original": "List Settings",
+        "Translated": "列表设置",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BeginTabItem"
+      },
+      {
+        "Original": "Copy From Other List",
+        "Translated": "从其他列表复制",
+        "Context": "Draw.MoveNext",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BeginTabItem"
+      },
+      {
+        "Original": "Right click to ",
+        "Translated": "右键单击编辑",
+        "Context": "RecipeSelector.OnDraw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Tooltip"
+      },
+      {
+        "Original": "skip",
+        "Translated": "跳过",
+        "Context": "RecipeSelector.OnDraw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Tooltip"
+      },
+      {
+        "Original": "enable",
+        "Translated": "启用",
+        "Context": "RecipeSelector.OnDraw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Tooltip"
+      },
+      {
+        "Original": " this recipe.",
+        "Translated": "这个食谱。",
+        "Context": "RecipeSelector.OnDraw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Tooltip"
+      },
+      {
+        "Original": "Selected Macro: ",
+        "Translated": "所选模板：",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Delete Macro (Hold Ctrl)",
+        "Translated": "删除宏（按住 Ctrl）",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Raw Editor",
+        "Translated": "RAW HTML编辑器",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Export Macro",
+        "Translated": "导出宏",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGuiHelpers.GetButtonSize"
+      },
+      {
+        "Original": "Export Macro###ExportButton",
+        "Translated": "导出宏",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Macro Copied to Clipboard.",
+        "Translated": "宏已复制到剪贴板。",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ Notify.Success"
+      },
+      {
+        "Original": "Skip quality actions if at 100%",
+        "Translated": "如果达到100%，则跳过质量行动",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Once you're at 100% quality, the macro will skip over all actions relating to quality, including buffs.",
+        "Translated": "当您达到100%品质时，宏将跳过与品质相关的所有操作，包括增益。",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Skip Observes If Not Poor",
+        "Translated": "如果不是贫困，则跳过观察",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Upgrade Quality Actions",
+        "Translated": "升级质量行动",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "If you get a Good or Excellent condition and your macro is on a step that increases quality (not including Byregot's Blessing) then it will upgrade the action to Precise Touch.",
+        "Translated": "如果您获得“良好”或“优秀”状态，并且您的宏处于提升品质的步骤（不包括比雷戈德的祝福），那么它将把该操作升级为“精准触感”。",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Upgrade Progress Actions",
+        "Translated": "升级进度操作",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "If you get a Good or Excellent condition and your macro is on a step that increases progress then it will upgrade the action to Intensive Synthesis.",
+        "Translated": "如果您获得“良好”或“优秀”状态，并且您的宏处于增加进度的步骤，那么它将把行动升级为“强化合成”。",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Minimum Craftsmanship",
+        "Translated": "简约工艺",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.InputInt"
+      },
+      {
+        "Original": "Artisan will not start crafting if you do not meet this minimum craftsmanship with this macro selected.",
+        "Translated": "如果您未达到此最低工艺水平，且已选择此宏，则工匠将不会开始制作。",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Minimum Control",
+        "Translated": "最小流量控制",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.InputInt"
+      },
+      {
+        "Original": "Artisan will not start crafting if you do not meet this minimum control with this macro selected.",
+        "Translated": "如果您在选择此宏的情况下未达到此最低控制要求，Artisan将不会开始制作。",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Minimum CP",
+        "Translated": "最低 CP",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.InputInt"
+      },
+      {
+        "Original": "Artisan will not start crafting if you do not meet this minimum CP with this macro selected.",
+        "Translated": "如果您未达到此最低CP要求，且选择了此宏，则工匠将不会开始制作。",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Skip on these conditions",
+        "Translated": "跳过这些条件",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.CenterColumnText"
+      },
+      {
+        "Original": "Exclude options",
+        "Translated": "排除选项",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.CenterColumnText"
+      },
+      {
+        "Original": "Uses a recommendation from the appropriate default solver, i.e Standard Recipe Solver for regular recipes, Expert Recipe Solver for expert recipes.",
+        "Translated": "使用来自相应默认求解器的建议，即常规配方使用标准配方求解器，专家配方使用专家配方求解器。",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "This will use the appropriate step of the 3-step touch combo, depending on the last action actually used. Useful if upgrading quality actions or skipping on conditions.",
+        "Translated": "这将根据实际使用的上一个操作，使用三步触摸组合的相应步骤。在升级品质操作或跳过条件时很有用。",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Similar to the other touch combo, this will alternate between Basic Touch & Refined Touch depending on the previous action used.",
+        "Translated": "与其他触球组合类似，这将在基本触球和精细触球之间交替，具体取决于之前使用的动作。",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Delete Action (Hold Ctrl)",
+        "Translated": "删除操作（按住 Ctrl 键）",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Replace Action",
+        "Translated": "替换操作",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BeginCombo"
+      },
+      {
+        "Original": "Re-order Action",
+        "Translated": "订单操作",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "Macro Actions (line per action)",
+        "Translated": "宏操作（每行一个操作）",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Text"
+      },
+      {
+        "Original": "You can either copy/paste macros directly as you would a normal game macro, or list each action on its own per line.\nFor example:\n/ac Muscle Memory\n\nis the same as\n\nMuscle Memory\n\nYou can also use * (asterisk) or 'Artisan Recommendation' to insert Artisan's recommendation as a step.",
+        "Translated": "您可以像使用普通游戏宏一样直接复制/粘贴宏，也可以将每个操作单独列在每一行。\n例如：\n/ac Muscle Memory\n\n与以下相同：\n\n肌肉记忆\n\n您还可以使用*（星号）或“Artisan推荐”将Artisan的推荐插入为一个步骤。",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiComponents.HelpMarker"
+      },
+      {
+        "Original": "Save",
+        "Translated": "保存",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Save and Close",
+        "Translated": "保存并关闭",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Close",
+        "Translated": "关闭",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Button"
+      },
+      {
+        "Original": "Artisan: ",
+        "Translated": "工匠",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Text"
+      },
+      {
+        "Original": " seconds",
+        "Translated": "秒",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Text"
+      },
+      {
+        "Original": "Normal Macro: ",
+        "Translated": "常规模板：",
+        "Context": "MacroEditor.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.Text"
+      },
+      {
+        "Original": "Macro Actions",
+        "Translated": "宏操作",
+        "Context": "Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextUnderlined"
+      },
+      {
+        "Original": "Estimated Macro Length",
+        "Translated": "预计宏长度",
+        "Context": "Draw",
+        "Source": "ai:mymemory",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGuiEx.TextUnderlined"
+      },
+      {
+        "Original": "This tab will allow you to add macros that Artisan can use instead of its own decisions. Once you create a new macro, click on it from the list below to open up the macro editor window for your macro.",
+        "Translated": "在此选项卡中，您可以添加 Artisan 可以使用的宏，以替代其自身的决策。创建新宏后，请在下方列表中点击该宏，以打开宏的宏编辑器窗口。",
+        "Context": "MacroUI.Draw",
+        "Source": "ai:mymemory",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      }
+    ],
+    "resources": [],
+    "attributes": []
+  }
+}
