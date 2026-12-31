@@ -1,0 +1,1171 @@
+{
+  "issue": "direct-2026-12-31T04-18-32-818Z-c07db117",
+  "receivedAt": "2026-12-31 04:18:52",
+  "author": "匿名直传",
+  "plugin": "CarnivaleMammet",
+  "fingerprint": "fa565e36d62fa61a",
+  "packFile": "CarnivaleMammet@user-fa565e.json",
+  "accepted": 140,
+  "filled": 140,
+  "overwritten": 0,
+  "kept": 0,
+  "rejected": [],
+  "payload": {
+    "type": "uit-contribution",
+    "plugin": "CarnivaleMammet",
+    "packName": "Carnivale Mammet",
+    "kinds": [
+      "llm"
+    ],
+    "entries": [
+      {
+        "Original": "Enemy",
+        "Translated": "敌人",
+        "Context": "TargetView.DrawEnemies",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Stage ",
+        "Translated": "关卡",
+        "Context": "TargetView.DrawTarget",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Stage",
+        "Translated": "关卡",
+        "Context": "MainWindow.DrawStages",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Spell",
+        "Translated": "技能",
+        "Context": "MainWindow.SpellTable",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Type",
+        "Translated": "类型",
+        "Context": "MainWindow.SpellTable",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "none yet",
+        "Translated": "暂无",
+        "Context": "GameState..ctor",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "result agent had no data",
+        "Translated": "结算界面无数据",
+        "Context": "GameState.ReadResult",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "\" → stage ",
+        "Translated": "\" → 关卡",
+        "Context": "GameState.ReadResult",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": ", score ",
+        "Translated": ", 得分",
+        "Context": "GameState.ReadResult",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": ", time ",
+        "Translated": ", 用时",
+        "Context": "GameState.ReadResult",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Carnivale Mammet###CarnivaleMammetMain",
+        "Translated": "假面狂欢人偶",
+        "Context": "MainWindow..ctor",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ 窗口标题"
+      },
+      {
+        "Original": "Log in to a character to see the Masked Carnivale.",
+        "Translated": "登录角色后即可查看假面狂欢。",
+        "Context": "MainWindow.Draw",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Only English game clients are supported for now: the plans and spell sets won't work on this one.",
+        "Translated": "目前仅支持英文客户端：当前客户端无法使用攻略方案和技能配置。",
+        "Context": "MainWindow.Draw",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Settings",
+        "Translated": "设置",
+        "Context": "MainWindow.Draw",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BeginTabItem"
+      },
+      {
+        "Original": "Resets Tuesday 08:00 UTC, in ",
+        "Translated": "每周二 08:00 UTC 重置，距离重置还有",
+        "Context": "MainWindow.DrawWeek",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "This week's targets aren't loaded yet.",
+        "Translated": "尚未加载本周目标。",
+        "Context": "MainWindow.DrawWeek",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Talk to the Masked Carnivale counter in Ul'dah - Steps of Thal and open the stage briefing once. Carnivale Mammet remembers the targets until the next reset, so you only need to do this once a week.",
+        "Translated": "与乌尔达哈来生回廊的假面狂欢柜台接待员对话，打开一次关卡简报。假面狂欢人偶会保存目标至下次重置，每周只需操作一次。",
+        "Context": "MainWindow.DrawWeek",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Read from the game ",
+        "Translated": "从游戏开始读取",
+        "Context": "MainWindow.DrawWeek",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "General tips",
+        "Translated": "通用技巧",
+        "Context": "MainWindow.DrawTips",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.CollapsingHeader"
+      },
+      {
+        "Original": "Source: Console Games Wiki, The Masked Carnivale",
+        "Translated": "来源：Console Games Wiki 的假面狂欢条目",
+        "Context": "MainWindow.DrawTips",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Blue Academy's basics",
+        "Translated": "Blue Academy 入门指南",
+        "Context": "MainWindow.DrawTips",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Source: Blue Academy, Basics & Spell Recommendations",
+        "Translated": "来源：Blue Academy《入门与技能推荐》",
+        "Context": "MainWindow.DrawTips",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "no conditions",
+        "Translated": "无条件",
+        "Context": "MainWindow.DrawStages",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BeginCombo"
+      },
+      {
+        "Original": "Try conditions",
+        "Translated": "尝试达成条件",
+        "Context": "MainWindow.DrawStages",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.BeginCombo"
+      },
+      {
+        "Original": "Learned ",
+        "Translated": "已习得",
+        "Context": "MainWindow.DrawSpellbook",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " of ",
+        "Translated": "/",
+        "Context": "MainWindow.DrawSpellbook",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": ". Active set: ",
+        "Translated": "。已装备：",
+        "Context": "MainWindow.DrawSpellbook",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " of 24 slots.",
+        "Translated": "/24 个栏位。",
+        "Context": "MainWindow.DrawSpellbook",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Missing only",
+        "Translated": "仅显示未习得",
+        "Context": "MainWindow.DrawSpellbook",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "For a Mastery condition, cast at least one spell from its list and none from the other elements' lists. Spells on none of the six element lists are always fine.",
+        "Translated": "要达成某项属性精通条件，至少施放一次该属性列表中的技能，且不能施放其他属性列表中的技能。不在六种属性列表中的技能可自由施放。",
+        "Context": "MainWindow.DrawMastery",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Rank",
+        "Translated": "星级",
+        "Context": "MainWindow.SpellTable",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Aspect / damage",
+        "Translated": "属性 / 伤害类型",
+        "Context": "MainWindow.SpellTable",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Inflicts",
+        "Translated": "附加效果",
+        "Context": "MainWindow.SpellTable",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Learned at",
+        "Translated": "习得地点",
+        "Context": "MainWindow.SpellTable",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Have",
+        "Translated": "已习得",
+        "Context": "MainWindow.SpellTable",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "✓ set",
+        "Translated": "✓ 已装备",
+        "Context": "MainWindow.SpellTable",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Show the widget",
+        "Translated": "显示小组件",
+        "Context": "MainWindow.DrawSettings",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Only while on Blue Mage or in the Carnivale",
+        "Translated": "仅在使用青魔法师或进入假面狂欢时显示",
+        "Context": "MainWindow.DrawSettings",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Hide targets already done",
+        "Translated": "隐藏已完成的目标",
+        "Context": "MainWindow.DrawSettings",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Lock widget position",
+        "Translated": "锁定小组件位置",
+        "Context": "MainWindow.DrawSettings",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Hide in combat",
+        "Translated": "战斗中隐藏",
+        "Context": "MainWindow.DrawSettings",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Hide in cutscenes",
+        "Translated": "过场动画中隐藏",
+        "Context": "MainWindow.DrawSettings",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Widget background",
+        "Translated": "小组件背景",
+        "Context": "MainWindow.DrawSettings",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SliderFloat"
+      },
+      {
+        "Original": "Show 'Carnivale n/3' in the server info bar",
+        "Translated": "在服务器信息栏显示“假面狂欢 n/3”",
+        "Context": "MainWindow.DrawSettings",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.Checkbox"
+      },
+      {
+        "Original": "Raw reads, for troubleshooting. Compare with the Carnivale briefing window.",
+        "Translated": "原始读取数据，用于排查问题。请与假面狂欢任务简报窗口对照。",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Reads: ",
+        "Translated": "读取次数：",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": ", last: ",
+        "Translated": "，上次：",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Weekly agent reads: ",
+        "Translated": "每周挑战代理读取次数：",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": ", of which empty (no stage ids): ",
+        "Translated": "，其中空数据（无关卡 ID）：",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": ", left over from an earlier week: ",
+        "Translated": "，往周残留数据：",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Territory ",
+        "Translated": "区域",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " (arena = ",
+        "Translated": "（竞技场 =",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "), job ",
+        "Translated": "），职业",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "WeeklyCompletion: 0x",
+        "Translated": "每周完成状态：0x",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " (Novice 2, Moderate 4, Advanced 8)",
+        "Translated": "（初级 2，中级 4，高级 8）",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "not found in this game version",
+        "Translated": "当前游戏版本中未找到",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "not read yet",
+        "Translated": "尚未读取",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " requirements: [",
+        "Translated": "条件：[",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "   title: \"",
+        "Translated": "标题：\"",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "\"   reward: ",
+        "Translated": "\"   奖励：",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "no content data",
+        "Translated": "无内容数据",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Unk bytes: [",
+        "Translated": "未知字节：[",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Remembered: week of ",
+        "Translated": "已记录：周起始于",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": ", read ",
+        "Translated": "，已读取",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": ", stages ",
+        "Translated": "，关卡",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": ", done ",
+        "Translated": "，已完成",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Remembered: nothing",
+        "Translated": "无记录",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Week start now: ",
+        "Translated": "本周起始时间：",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Last stage result: ",
+        "Translated": "上一关结果：",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Learned spells: ",
+        "Translated": "已习得的青魔法：",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Active set: ",
+        "Translated": "当前技能组：",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Unlocked stages: ",
+        "Translated": "已解锁关卡：",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Playbook: ",
+        "Translated": "攻略手册：",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " stages, ",
+        "Translated": "个关卡，",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": " problems; guides: ",
+        "Translated": "个问题；攻略：",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " weekly runs, ",
+        "Translated": "次周常挑战，",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": " problems",
+        "Translated": "个问题",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "Confirmed in game 2026-11-30: stage ids at login, requirement bytes = AOZScore rows, 20 = weak / 21 = resists, completion ticks, and a target only counts when its conditions are met in the clear.",
+        "Translated": "已于 2026-11-30 在游戏内确认：登录时的关卡 ID、条件字节对应 AOZScore 表的行、20 = 弱点 / 21 = 抗性，以及完成标记。只有在通关时满足目标条件，才计为完成。",
+        "Context": "MainWindow.DrawChecks",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextWrapped"
+      },
+      {
+        "Original": "Open Carnivale Mammet. '/carnivale widget' shows or hides the widget, '/carnivale config' opens the settings.",
+        "Translated": "打开假面狂欢助手。'/carnivale widget' 显示或隐藏小部件，'/carnivale config' 打开设置。",
+        "Context": "Plugin..ctor",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ CommandInfo.HelpMessage"
+      },
+      {
+        "Original": "60 s fallback",
+        "Translated": "60 秒兜底",
+        "Context": "Plugin.OnUpdate",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextUnformatted"
+      },
+      {
+        "Original": "\nIdeal ",
+        "Translated": "理想",
+        "Context": "TargetView.StageTooltip",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": " · standard ",
+        "Translated": "· 标准",
+        "Context": "TargetView.StageTooltip",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "✓ done this week",
+        "Translated": "✓ 本周已完成",
+        "Context": "TargetView.DrawTarget",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "✗ cleared ",
+        "Translated": "✗ 已通关",
+        "Context": "TargetView.DrawTarget",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": ", but it didn't count: a condition was missed",
+        "Translated": "，但未计入完成：有条件未满足",
+        "Context": "TargetView.DrawTarget",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "◐ cleared ",
+        "Translated": "◐ 已通关",
+        "Context": "TargetView.DrawTarget",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": ": open the Carnivale briefing to confirm it counted",
+        "Translated": "：打开假面狂欢简介，确认是否计入完成",
+        "Context": "TargetView.DrawTarget",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "not done",
+        "Translated": "未完成",
+        "Context": "TargetView.DrawTarget",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Weekly reward: ",
+        "Translated": "每周奖励：",
+        "Context": "TargetView.DrawTarget",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " gil · ",
+        "Translated": "金币 ·",
+        "Context": "TargetView.DrawTarget",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " Allied Seals · ",
+        "Translated": "同盟徽章 ·",
+        "Context": "TargetView.DrawTarget",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " tomestones",
+        "Translated": "神典石",
+        "Context": "TargetView.DrawTarget",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Game's label: ",
+        "Translated": "游戏内标签：",
+        "Context": "TargetView.DrawTarget",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Ideal ",
+        "Translated": "理想",
+        "Context": "TargetView.DrawStage",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " · first clear ",
+        "Translated": "· 首次通关",
+        "Context": "TargetView.DrawStage",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " gil / ",
+        "Translated": "金币 /",
+        "Context": "TargetView.DrawStage",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " seals / ",
+        "Translated": "同盟徽章 /",
+        "Context": "TargetView.DrawStage",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " tomes · ",
+        "Translated": "神典石 ·",
+        "Context": "TargetView.DrawStage",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "not unlocked yet",
+        "Translated": "尚未解锁",
+        "Context": "TargetView.DrawStage",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "unlocked",
+        "Translated": "已解锁",
+        "Context": "TargetView.DrawStage",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Act ",
+        "Translated": "幕",
+        "Context": "TargetView.DrawStage",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "Watch out",
+        "Translated": "注意事项",
+        "Context": "TargetView.DrawStage",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Alternatives",
+        "Translated": "备选方案",
+        "Context": "TargetView.DrawStage",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Blue Academy's stage guide",
+        "Translated": "Blue Academy 关卡攻略",
+        "Context": "TargetView.DrawStage",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Source: Blue Academy",
+        "Translated": "来源：Blue Academy",
+        "Context": "TargetView.DrawStage",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Source: Console Games Wiki",
+        "Translated": "来源：Console Games Wiki",
+        "Context": "TargetView.DrawStage",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Conditions",
+        "Translated": "达成条件",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "包含可翻译的独立显示位置；功能或未证明的位置保持原文，写入时逐位置核对"
+      },
+      {
+        "Original": "(all must be met in the same clear for the weekly to count)",
+        "Translated": "（必须在同一次通关中满足所有条件，才计入每周挑战）",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "None: just clear the stage.",
+        "Translated": "无：只需通关即可。",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Face spells",
+        "Translated": "必备青魔法",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Suggested set (",
+        "Translated": "推荐技能组合（",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "covers the guide's plan",
+        "Translated": "符合攻略方案",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "meets every condition",
+        "Translated": "满足所有条件",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "may meet every condition (see ?)",
+        "Translated": "可能满足所有条件（参见 ?）",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "can't meet everything with your spells",
+        "Translated": "已习得的青魔法无法满足所有条件",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": " · rank ",
+        "Translated": "· 等级",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "\nWhy: ",
+        "Translated": "原因：",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Role actions",
+        "Translated": "职能技能",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Learn",
+        "Translated": "学习",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Guides say",
+        "Translated": "攻略建议",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Blue Academy cleared this exact target:",
+        "Translated": "Blue Academy 已完成此目标：",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Video: ",
+        "Translated": "视频：",
+        "Context": "TargetView.DrawLoadout",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Not learned. Learn at: ",
+        "Translated": "未习得。学习地点：",
+        "Context": "TargetView.SpellRow",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Learned",
+        "Translated": "已习得",
+        "Context": "TargetView.SpellRow",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "\nIn your active set",
+        "Translated": "已加入当前技能组",
+        "Context": "TargetView.SpellRow",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "\nNot in your active set",
+        "Translated": "未加入当前技能组",
+        "Context": "TargetView.SpellRow",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Weak to",
+        "Translated": "弱点",
+        "Context": "TargetView.DrawEnemies",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Resists",
+        "Translated": "抗性",
+        "Context": "TargetView.DrawEnemies",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Vulnerable to",
+        "Translated": "可生效",
+        "Context": "TargetView.DrawEnemies",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TableSetupColumn"
+      },
+      {
+        "Original": "Carnivale Mammet###CarnivaleMammetWidget",
+        "Translated": "假面狂欢魔法人偶",
+        "Context": "Widget..ctor",
+        "Source": "ai:llm",
+        "PreserveID": true,
+        "Role": "UI",
+        "RoleReason": "→ 窗口标题"
+      },
+      {
+        "Original": "Carnivale weekly",
+        "Translated": "假面狂欢周常",
+        "Context": "Widget.Draw",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Click: open Carnivale Mammet",
+        "Translated": "点击：打开假面狂欢魔法人偶",
+        "Context": "Widget.Draw",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "resets in ",
+        "Translated": "距重置",
+        "Context": "Widget.Draw",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Targets not loaded yet.",
+        "Translated": "尚未加载目标。",
+        "Context": "Widget.Draw",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Open the Masked Carnivale briefing once\n(Ul'dah - Steps of Thal).",
+        "Translated": "请先打开一次假面狂欢任务说明\n（乌尔达哈来生回廊）。",
+        "Context": "Widget.Draw",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "You cleared this stage, but the briefing says it didn't count: a condition was missed.",
+        "Translated": "你已通关此关卡，但任务说明显示未计入完成：有条件未满足。",
+        "Context": "Widget.Draw",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "You cleared this stage this week. The game only counts it if every condition was met:\nopen the Masked Carnivale briefing to confirm.",
+        "Translated": "你本周已通关此关卡。游戏开始仅在所有条件均满足时才计入完成：\n请打开假面狂欢任务说明确认。",
+        "Context": "Widget.Draw",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.SetTooltip"
+      },
+      {
+        "Original": "Bring",
+        "Translated": "带来",
+        "Context": "Widget.Draw",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "Set",
+        "Translated": "设置",
+        "Context": "Widget.Draw",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      },
+      {
+        "Original": "✓ All set",
+        "Translated": "✓ 已就绪",
+        "Context": "Widget.Draw",
+        "Source": "ai:llm",
+        "Role": "UI",
+        "RoleReason": "→ ImGui.TextColored"
+      }
+    ],
+    "resources": [],
+    "attributes": []
+  }
+}
