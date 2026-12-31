@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "updatedAt": "2026-12-30"
+  "updatedAt": "2026-12-31"
  },
  "DalamudRepoBrowser": {
   "Punchline": {
@@ -214,7 +214,7 @@
   "Repo": "https://github.com/TheNickoos/FFXIVPluginRepo/raw/refs/heads/master/repo.json",
   "Author": "NightmareXIV, AsunaTsuki",
   "Icon": "https://raw.githubusercontent.com/NightmareXIV/DynamicBridge/main/DynamicBridge/images/icon.png",
-  "Updated": 1789879756,
+  "Updated": 1798616670,
   "ApiLevel": 15
  },
  "HuntTrainAssistant": {
@@ -1653,7 +1653,7 @@
   "Repo": "https://raw.githubusercontent.com/pnsdh/DalamudPlugins/main/pluginmaster.json",
   "Author": "veyn, xan_0, Enzyu",
   "Icon": "https://raw.githubusercontent.com/awgil/ffxiv_bossmod/f4efcb5dc279d21ee16185d5a9f2d09a3a2bc58b/Data/icon.png",
-  "Updated": 1798401322,
+  "Updated": 1798613534,
   "ApiLevel": 15
  },
  "vfallguy": {
@@ -2733,7 +2733,7 @@
   "Repo": "https://plugins.xivhub.net/pluginmaster.json",
   "Author": "xivhub",
   "Icon": "https://s3.puni.sh/media/plugin/6/icon-3h8wd5b9qr.png",
-  "Updated": 1797698043,
+  "Updated": 1798660740,
   "ApiLevel": 15
  },
  "DailyRoutines": {
@@ -2798,7 +2798,7 @@
   "Repo": "https://github.com/TheNickoos/FFXIVPluginRepo/raw/refs/heads/master/repo.json",
   "Author": "veyn, xan_0",
   "Icon": "https://puni.sh/api/plugins/icon/48",
-  "Updated": 1793814366,
+  "Updated": 1798657272,
   "ApiLevel": 15
  },
  "Telesto": {
@@ -3756,7 +3756,7 @@
   "Repo": "https://github.com/TheNickoos/FFXIVPluginRepo/raw/refs/heads/master/repo.json",
   "Author": "Ice",
   "Icon": "https://puni.sh/api/plugins/icon/70",
-  "Updated": 1798582517,
+  "Updated": 1798337059,
   "ApiLevel": 15
  },
  "SonarPlugin-preview-kr": {
@@ -5092,7 +5092,7 @@
   "Repo": "https://github.com/TheNickoos/FFXIVPluginRepo/raw/refs/heads/master/repo.json",
   "Author": "Zune",
   "Icon": "https://i.imgur.com/uFq8py7.png",
-  "Updated": 1798394667,
+  "Updated": 1798671953,
   "ApiLevel": 15
  },
  "TomestoneViewer": {
@@ -6977,7 +6977,7 @@
   "Repo": "https://github.com/TheNickoos/FFXIVPluginRepo/raw/refs/heads/master/repo.json",
   "Author": "erdelf, Herculezz",
   "Icon": "https://puni.sh/api/plugins/icon/54",
-  "Updated": 1797979301,
+  "Updated": 1798636301,
   "ApiLevel": 15
  },
  "FCTracker": {
@@ -9808,6 +9808,7 @@
   },
   "Repo": "https://aethertek.io/x.json",
   "Author": "Aethertek",
+  "Icon": "https://raw.githubusercontent.com/xa-io/Aethertek-Plugin-Manager/main/AethertekPluginManager/images/icon.png",
   "Updated": 1794358196,
   "ApiLevel": 15
  },
@@ -9829,6 +9830,7 @@
   },
   "Repo": "https://aethertek.io/x.json",
   "Author": "XA",
+  "Icon": "https://raw.githubusercontent.com/xa-io/XA-Database/master/XADatabase/images/icon.png",
   "Updated": 1795835563,
   "ApiLevel": 15
  },
@@ -9850,6 +9852,7 @@
   },
   "Repo": "https://aethertek.io/x.json",
   "Author": "XA",
+  "Icon": "https://raw.githubusercontent.com/xa-io/XA-Slave/master/XASlave/images/icon.png",
   "Updated": 1798285589,
   "ApiLevel": 15
  },
@@ -9871,7 +9874,7 @@
   },
   "Repo": "https://aethertek.io/x.json",
   "Author": "XA",
-  "Icon": "images/icon.png",
+  "Icon": "https://raw.githubusercontent.com/xa-io/XA-HUD-Navigator/main/XAHudNavigator/images/icon.png",
   "Updated": 1794429535,
   "ApiLevel": 15
  },
@@ -9893,6 +9896,7 @@
   },
   "Repo": "https://aethertek.io/x.json",
   "Author": "XA",
+  "Icon": "https://raw.githubusercontent.com/xa-io/XA-Zod/main/XAZod/images/icon.png",
   "Updated": 1798213147,
   "ApiLevel": 15
  },
@@ -10363,8 +10367,8 @@
    "Source": "ai"
   },
   "Description": {
-   "Original": "HealBot provides Off, Stand-alone, Helper and Newb roles. Stand-alone runs local automation; Helper pairs with an authenticated Newb for remote healing and chase, while Newb performs no local healing or attacking. Pairing traffic is authenticated but not encrypted, so names and coordinates remain visible on the network. Stand-alone provides guided setup for HealBot, Jacqueline of All Trades (JOAT), and PowerlevelBot. HealBot runs configurable WHM, SCH, AST, or SGE healing, raises, buffs, and pre-buffs for up to 20 watched friendly targets. Jacqueline of All Trades (JOAT) gives that healing absolute priority, then uses the equipped healer's highest available single-target filler spell only when the healing decision is idle and an eligible damaged enemy is already targeting FrenRider's configured visible Fren or the local healer. PowerlevelBot retains its BRD/MCH instant-action policy. Includes dependency/readiness checks, optional saved targets, and optional Rotation Solver Reborn isolation for HealBot and JOAT. Use /healbot to open.",
-   "Translated": "HealBot 提供关闭、独立、助手（Helper）和新手（Newb）四种模式。独立模式在本地运行自动化；助手与经过身份验证的新手配对，进行远程治疗和跟随，新手则不在本地进行治疗或攻击。配对通信经过身份验证但未加密，因此网络上仍可看到角色名与坐标。独立模式为 HealBot、Jacqueline of All Trades（JOAT）和 PowerlevelBot 提供设置向导。HealBot 可配置白魔法师、学者、占星术士或贤者的治疗、复活、增益及预先施加增益，对最多 20 个监视中的友方目标生效。Jacqueline of All Trades（JOAT）始终优先执行这些治疗；只有治疗决策空闲，且符合条件的受伤敌人正以 FrenRider 中配置的可见 Fren 或本地治疗角色为目标时，才使用当前治疗职业可用的最高级单体填充法术。PowerlevelBot 保留吟游诗人/机工士的瞬发动作策略。包含依赖与就绪检查、可选的目标保存，以及适用于 HealBot 和 JOAT 的可选 Rotation Solver Reborn 隔离功能。使用 /healbot 打开。",
+   "Original": "HealBot has four operating roles: Off, Stand-alone, Helper, and Newb. Stand-alone runs HealBot, healer-first JOAT, or BRD/MCH PowerlevelBot without networking. Helper listens for one authenticated Newb and activates JOAT for remote healing and chase; Newb connects asynchronously and performs no local healing or attacking. Pairing traffic is authenticated but not encrypted, so names and coordinates remain visible on the network. Use /healbot, /hb, or /copellia to open.",
+   "Translated": "HealBot 有四种运行角色：Off、Stand-alone、Helper 和 Newb。Stand-alone 无需联网即可运行 HealBot、治疗优先的 JOAT 或 BRD/MCH PowerlevelBot。Helper 监听一个经过身份验证的 Newb，并激活 JOAT 以进行远程治疗和跟随；Newb 异步连接，不执行本地治疗或攻击。配对流量经过身份验证但未加密，因此名称和坐标在网络上仍然可见。使用 /healbot、/hb 或 /copellia 打开。",
    "Source": "ai"
   },
   "Name": {
@@ -10372,10 +10376,9 @@
    "Translated": "HealBot",
    "Source": "ai"
   },
-  "Repo": "https://raw.githubusercontent.com/McVaxius/TheDumpsterFire/master/repo.json",
+  "Repo": "https://aethertek.io/x.json",
   "Author": "DhogGPT",
   "Icon": "https://raw.githubusercontent.com/McVaxius/Coppelia/main/Coppelia/images/icon.png",
-  "Updated": 1798333844,
   "ApiLevel": 15
  },
  "dad": {
@@ -13904,7 +13907,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/VimaFFXIV/DalamudPlugins/master/repo.json",
   "Author": "VimaFFXIV",
-  "Updated": 1798586492,
+  "Updated": 1798639090,
   "ApiLevel": 15
  },
  "ArtisanBuddy": {
@@ -14686,7 +14689,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/solona-m/plugins/main/repo.json",
   "Author": "Solona",
-  "Updated": 1798546194,
+  "Updated": 1798650832,
   "ApiLevel": 15
  },
  "Privacy": {
@@ -14879,7 +14882,7 @@
   "Repo": "https://raw.githubusercontent.com/solona-m/plugins/main/repo.json",
   "Author": "Solona",
   "Icon": "https://dl.solona.info/icon.png",
-  "Updated": 1798546193,
+  "Updated": 1798650831,
   "ApiLevel": 15
  },
  "Slackingway": {
@@ -15010,13 +15013,13 @@
  },
  "BazookaLens": {
   "Punchline": {
-   "Original": "Native high-resolution screenshots with region, hotkey, and ReShade post-effects support.",
-   "Translated": "原生高分辨率截图，支持区域截图、热键与 ReShade 后期效果。",
+   "Original": "Native high-resolution screenshots with GPose framing tools and ReShade support.",
+   "Translated": "原生高分辨率截图，带 GPose 构图工具和 ReShade 支持。",
    "Source": "ai"
   },
   "Description": {
-   "Original": "Adds /blens commands and a settings window for scaled full-frame or region screenshots, UI hide/restore, custom save paths, keyboard shortcuts, and ReShade post-effects capture when available.",
-   "Translated": "新增 /blens 命令与设置窗口，支持缩放后的全画面或区域截图、隐藏/恢复 UI、自定义保存路径、键盘快捷键，以及在可用时捕获 ReShade 后期效果。",
+   "Original": "Temporarily scales the game render target and hides UI to capture high-resolution full-frame or cropped screenshots, including ReShade effects. Includes a GPose mini bar, framing guides, profiles, fast PNG/JPEG sharing, and an in-game focus loupe.",
+   "Translated": "临时缩放游戏渲染目标并隐藏 UI，以捕获高分辨率全帧或裁剪截图，包括 ReShade 效果。包含 GPose 迷你栏、构图参考线、配置文件、快速 PNG/JPEG 分享，以及游戏内对焦放大镜。",
    "Source": "ai"
   },
   "Name": {
@@ -15026,7 +15029,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/bloooowfish/MyPluginMaster/main/repo.json",
   "Author": "bloooowfish",
-  "Updated": 1796147489,
+  "Updated": 1798655474,
   "ApiLevel": 15
  },
  "WhereIsMyHead": {
@@ -15047,7 +15050,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/bloooowfish/MyPluginMaster/main/repo.json",
   "Author": "bloooowfish",
-  "Updated": 1798114155,
+  "Updated": 1798650063,
   "ApiLevel": 15
  },
  "Mahjong.Plugin.Dalamud": {
@@ -15505,7 +15508,7 @@
   "Repo": "https://raw.githubusercontent.com/ofnature/SealBreaker/main/pluginmaster.json",
   "Author": "ofnature",
   "Icon": "https://raw.githubusercontent.com/ofnature/SealBreaker/main/SealBreaker/icon.png",
-  "Updated": 1797549586,
+  "Updated": 1798584188,
   "ApiLevel": 15
  },
  "Oracle": {
@@ -18334,7 +18337,7 @@
   "Repo": "https://puni.sh/api/repository/kage",
   "Author": "Kage",
   "Icon": "https://puni.sh/api/plugins/icon/159",
-  "Updated": 1798495658,
+  "Updated": 1798668342,
   "ApiLevel": 15
  },
  "HuntWalker": {
@@ -20001,9 +20004,9 @@
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompat/main/repo/pluginmaster.json",
-  "Author": "raynording",
+  "Author": "肥肥皇帝",
   "Icon": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompat/main/src/DalamudActCompat/images/icon.png",
-  "Updated": 1798516735,
+  "Updated": 1798588397,
   "ApiLevel": 15
  },
  "StockManager": {
@@ -24714,8 +24717,8 @@
  },
  "TouristMod": {
   "Punchline": {
-   "Original": "Finish your sightseeing log.",
-   "Translated": "完成你的探索笔记。",
+   "Original": "[INACTIVE] Finish your sightseeing log.",
+   "Translated": "[未启用] 完成你的探索笔记。",
    "Source": "ai"
   },
   "Description": {
@@ -24731,7 +24734,7 @@
   "Repo": "https://puni.sh/api/repository/aly",
   "Author": "alydev",
   "Icon": "https://puni.sh/api/plugins/icon/171",
-  "Updated": 1787079786,
+  "Updated": 1787079771,
   "ApiLevel": 15
  },
  "PlayerTrack": {
@@ -24981,7 +24984,7 @@
   "Repo": "https://raw.githubusercontent.com/n0way02/DalamudPlugins/main/pluginmaster.json",
   "Author": "n0way02",
   "Icon": "https://raw.githubusercontent.com/n0way02/FateFrenzy/main/FateFrenzy/Images/Icon.png",
-  "Updated": 1798561282,
+  "Updated": 1798653815,
   "ApiLevel": 15
  },
  "UMADAnoMech": {
@@ -26938,7 +26941,7 @@
   "Repo": "https://raw.githubusercontent.com/RaylaPetal/Rayla-Plugins/main/repo.json",
   "Author": "Rayla Petal",
   "Icon": "https://raw.githubusercontent.com/RaylaPetal/PoseKit/master/PoseKit/images/icon.png",
-  "Updated": 1798579462,
+  "Updated": 1798651410,
   "ApiLevel": 15
  },
  "Oathbound.Plugin": {
@@ -26960,7 +26963,7 @@
   "Repo": "https://raw.githubusercontent.com/RaylaPetal/Rayla-Plugins/main/repo.json",
   "Author": "Rayla Petal",
   "Icon": "https://raw.githubusercontent.com/RaylaPetal/Oathbound/master/Oathbound.Plugin/images/icon.png",
-  "Updated": 1798048834,
+  "Updated": 1798644871,
   "ApiLevel": 15
  },
  "KupoTradeMaster": {
@@ -27024,7 +27027,7 @@
   "Repo": "https://raw.githubusercontent.com/MarshalTitan/Sentinel/main/repo.json",
   "Author": "MTitan",
   "Icon": "https://raw.githubusercontent.com/MarshalTitan/ClassySentinel/main/assets/icon.png",
-  "Updated": 1798342485,
+  "Updated": 1798605258,
   "ApiLevel": 15
  },
  "PluginSync": {
@@ -27916,7 +27919,7 @@
   "Repo": "https://raw.githubusercontent.com/MarshalTitan/Sentinel/main/repo.json",
   "Author": "MTitan",
   "Icon": "https://raw.githubusercontent.com/MarshalTitan/SentinelProfiles/main/assets/icon.png",
-  "Updated": 1798348847,
+  "Updated": 1798594462,
   "ApiLevel": 15
  },
  "MasterBaiter": {
@@ -29586,7 +29589,7 @@
   "Repo": "https://raw.githubusercontent.com/ShoOtaku/DalamudPlugins/main/pluginmaster.json",
   "Author": "XSZYYS",
   "Icon": "https://raw.githubusercontent.com/ShoOtaku/DalamudPlugins/main/plugins/XSZToolbox/icon.png",
-  "Updated": 1798471878,
+  "Updated": 1798648055,
   "ApiLevel": 15
  },
  "XSZRemoteChatBridge": {
@@ -30964,7 +30967,7 @@
   "Repo": "https://raw.githubusercontent.com/ChanceRain0108/DalamudPlugins/main/pluginmaster.json",
   "Author": "ChanceRain, NiGuangOwO, QianChangUwU",
   "Icon": "https://raw.githubusercontent.com/ChanceRain0108/DalamudPlugins/main/icon.png",
-  "Updated": 1798549014,
+  "Updated": 1798644419,
   "ApiLevel": 15
  },
  "ItemVendorLocation": {
@@ -34534,7 +34537,7 @@
   "Repo": "https://raw.githubusercontent.com/Abelfreyja/Intoner/repo/repo.json",
   "Author": "abelfreyja",
   "Icon": "https://raw.githubusercontent.com/Abelfreyja/Intoner/main/Intoner/images/intoner.png",
-  "Updated": 1798395556,
+  "Updated": 1798639554,
   "ApiLevel": 15
  },
  "CycleOpener": {
@@ -35484,7 +35487,7 @@
   "Repo": "https://raw.githubusercontent.com/link-0402/DalamudPlugins/main/repo.json",
   "Author": "Luci",
   "Icon": "https://raw.githubusercontent.com/link-0402/Universal-Mod-Converter/main/images/icon.png",
-  "Updated": 1798057492,
+  "Updated": 1798605912,
   "ApiLevel": 15
  },
  "FFXIVTurkce": {
@@ -36980,7 +36983,7 @@
   "Repo": "https://raw.githubusercontent.com/MarshalTitan/Sentinel/main/repo.json",
   "Author": "MTitan",
   "Icon": "https://raw.githubusercontent.com/MarshalTitan/SentinelHUD/main/assets/icon.png",
-  "Updated": 1798348858,
+  "Updated": 1798605196,
   "ApiLevel": 15
  },
  "GearsetGallery": {
@@ -37693,8 +37696,8 @@
   },
   "Repo": "https://raw.githubusercontent.com/boloni96/Equinox-Companion/main/repo.json",
   "Author": "Boloni",
-  "Icon": "https://raw.githubusercontent.com/boloni96/Equinox-Companion/main/dist/v0.5.1.993/icon.png",
-  "Updated": 1798569974,
+  "Icon": "https://raw.githubusercontent.com/boloni96/Equinox-Companion/main/dist/v0.5.1.1023/icon.png",
+  "Updated": 1798658372,
   "ApiLevel": 15
  },
  "ChocoboRadio": {
@@ -38373,7 +38376,7 @@
   "Repo": "https://raw.githubusercontent.com/drakos-gg/drakos/main/pluginmaster.json",
   "Author": "Drakos Team",
   "Icon": "https://raw.githubusercontent.com/drakos-gg/drakos/main/icon.png",
-  "Updated": 1794510791,
+  "Updated": 1798610919,
   "ApiLevel": 15
  },
  "GoblinTweaks": {
@@ -38482,7 +38485,7 @@
   "Repo": "https://raw.githubusercontent.com/Jacob5800/DalamudPlugins/main/repo.json",
   "Author": "Jacob5800",
   "Icon": "https://raw.githubusercontent.com/Jacob5800/DalamudPlugins/main/plugins/RetainerPricer/images/icon.png",
-  "Updated": 1797350283,
+  "Updated": 1798577998,
   "ApiLevel": 15
  },
  "AutoJobQuest": {
@@ -44732,7 +44735,7 @@
   },
   "Official": true,
   "Author": "MidoriKami",
-  "Updated": 1798341764,
+  "Updated": 1798591084,
   "ApiLevel": 15
  },
  "VenueManager": {
@@ -47844,7 +47847,7 @@
   "Repo": "https://github.com/TheNickoos/FFXIVPluginRepo/raw/refs/heads/master/repo.json",
   "Author": "wah",
   "Icon": "https://puni.sh/api/plugins/icon/180",
-  "Updated": 1798489405,
+  "Updated": 1798660661,
   "ApiLevel": 15
  },
  "EmoteShelf": {
@@ -48059,7 +48062,7 @@
   "Repo": "https://raw.githubusercontent.com/nedris/xiv-plugins/main/repo.json",
   "Author": "Nedris",
   "Icon": "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Proximity/icon.png",
-  "Updated": 1798508783,
+  "Updated": 1798576145,
   "ApiLevel": 15
  },
  "SyncPriority": {
@@ -48081,7 +48084,7 @@
   "Repo": "https://raw.githubusercontent.com/nedris/xiv-plugins/main/repo.json",
   "Author": "Nedris",
   "Icon": "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/icon.png",
-  "Updated": 1798508783,
+  "Updated": 1798576145,
   "ApiLevel": 15
  },
  "Waypoint": {
@@ -48103,7 +48106,7 @@
   "Repo": "https://raw.githubusercontent.com/nedris/xiv-plugins/main/repo.json",
   "Author": "Nedris",
   "Icon": "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/icon.png",
-  "Updated": 1798508783,
+  "Updated": 1798576145,
   "ApiLevel": 15
  },
  "StoryMode": {
@@ -49410,7 +49413,7 @@
   },
   "Repo": "https://github.com/TheNickoos/FFXIVPluginRepo/raw/refs/heads/master/repo.json",
   "Author": "Nickoos",
-  "Updated": 1798582803,
+  "Updated": 1798672203,
   "ApiLevel": 13
  },
  "PovPlus": {
@@ -51346,7 +51349,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/forgefkcode/ff14-autotreasure-plugin/main/repo.json",
   "Author": "forgefk",
-  "Updated": 1798496692,
+  "Updated": 1798574121,
   "ApiLevel": 13
  },
  "QuickMove": {
@@ -51727,7 +51730,7 @@
   "Repo": "https://raw.githubusercontent.com/nedris/xiv-plugins/main/repo.json",
   "Author": "Nedris",
   "Icon": "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Chronicle/icon.png",
-  "Updated": 1798508783,
+  "Updated": 1798576145,
   "ApiLevel": 15
  },
  "CrowdMute": {
@@ -52051,7 +52054,7 @@
   "Repo": "https://raw.githubusercontent.com/MarshalTitan/Sentinel/main/repo.json",
   "Author": "MTitan",
   "Icon": "https://raw.githubusercontent.com/MarshalTitan/SentinelHub/main/assets/icon.png",
-  "Updated": 1798348927,
+  "Updated": 1798605268,
   "ApiLevel": 15
  },
  "DalamudMCP": {
@@ -53772,6 +53775,8 @@
   },
   "Repo": "https://aethertek.io/x.json",
   "Author": "McVaxius",
+  "Icon": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.1.3.36/icon.png",
+  "Updated": 1798658753,
   "ApiLevel": 15
  },
  "ICantBeHere": {
@@ -54094,7 +54099,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/Clair-songs/GilLedger/main/pluginmaster.json",
   "Author": "Clair-songs",
-  "Updated": 1798487408,
+  "Updated": 1798604119,
   "ApiLevel": 15
  },
  "MechanicWatch": {
@@ -55156,19 +55161,19 @@
    "Source": "ai"
   },
   "Punchline": {
-   "Original": "Shops, social tools, camera, loot, food and emotes for FFXIV Korea.",
-   "Translated": "为 FFXIV 韩服提供商店、社交工具、镜头、战利品、食物和表情功能。",
+   "Original": "Shops, achievements, chat, social tools, camera, loot, food and emotes for FFXIV Korea.",
+   "Translated": "面向 FFXIV 韩服的商店、成就、聊天、社交工具、镜头、战利品、食物和表情便利功能。",
    "Source": "ai"
   },
   "Description": {
-   "Original": "Small conveniences in the game's own UI, for FFXIV Korea.\n\n• Filter owned equipment and collectibles, or focus shop lists on collection items.\n• Calculate the current shop's currency requirements and shortages, with linked storage records.\n• Right-click loot items to view participant choices and publicly received roll results.\n• Enable PvP chat bubbles using your game's chat bubble settings.\n• Mark positional hits/misses and broken combos on your own damage numbers with game icons and colors.\n• Right-click a character in a looping emote to perform the same emote in time with them.\n• See playing emotes as status icons and hover to check their names and whether you own them.\n• Show food time in Ready Check and warn locally during Extreme, Savage and Ultimate countdowns, with adjustable thresholds.\n• Show destinations beside chat recruitment links or hover for details without opening Party Finder (experimental, off by default; simultaneous errors and late replies have correlation limits).\n• Adjust each mouse-wheel zoom step to 5–100% of the normal amount.\n• Hover member-list locations to see received duty names, estimates or candidates (experimental; no additional server requests).\n\nOpen settings: /dbtw or /duckbilltweak. Each feature starts disabled.\nRelease history: Settings → View updates, or /dbtw changelog.\n\nKorean client and Dalamud API 15 only. Loot numbers appear when the game publishes results. Stored inventory records may be incomplete or out of date.",
-   "Translated": "在游戏自带 UI 中提供一些便利功能，适用于 FFXIV 韩服。\n\n• 筛选已拥有的装备和收藏品，或将商店列表聚焦于收藏品。\n• 计算当前商店的货币需求和缺口，并关联存储记录。\n• 右键点击战利品可查看参与者选择及公开的掷骰结果。\n• 使用游戏聊天泡泡设置启用 PvP 聊天泡泡。\n• 使用游戏图标和颜色，在自己的伤害数字上标记身位命中/未命中及连击中断。\n• 右键点击正在循环表情的角色，与其同步执行相同表情。\n• 将正在播放的表情显示为状态图标，悬停可查看名称及是否已拥有。\n• 在准备确认中显示食物时间，并在绝境战、零式和高难度战倒计时期间于本地发出警告，阈值可调。\n• 在聊天招募链接旁显示目的地，或悬停查看详情而无需打开招募板（实验性，默认关闭；同时出现的错误和延迟回复存在关联限制）。\n• 将每个鼠标滚轮缩放步长调整为正常量的 5–100%。\n• 悬停成员列表位置可查看收到的副本名称、预估或候选（实验性；不发送额外服务器请求）。\n\n打开设置：/dbtw 或 /duckbilltweak。每项功能初始均为禁用。\n更新历史：设置 → 查看更新，或 /dbtw changelog。\n\n仅支持韩服客户端和 Dalamud API 15。战利品数字在游戏公布结果时显示。存储的库存记录可能不完整或已过期。",
+   "Original": "Small conveniences in the game's own UI, for FFXIV Korea.\n\n• Filter owned equipment and collectibles, or focus shop lists on collection items.\n• Calculate the current shop's currency requirements and shortages, with linked storage records.\n• Right-click loot items to view participant choices and publicly received roll results.\n• Enable PvP chat bubbles using your game's chat bubble settings.\n• Mark positional hits/misses and broken combos on your own damage numbers with game icons and colors.\n• Right-click a character in a looping emote to perform the same emote in time with them.\n• See playing emotes as status icons and hover to check their names and whether you own them.\n• Show food time in Ready Check and warn locally during Extreme, Savage and Ultimate countdowns, with adjustable thresholds.\n• Show destinations beside chat recruitment links or hover for details without opening Party Finder (experimental, off by default; simultaneous errors and late replies have correlation limits).\n• Adjust each mouse-wheel zoom step to 5–100% of the normal amount.\n• Hover member-list locations to see received duty names, estimates or candidates (experimental; no additional server requests).\n• Search achievement names, requirements, titles, rewards and categories inside the game's achievement window.\n• Hold a key to show owned quantities beside chat item links (saddlebags and retainers use Allagan Tools records).\n\nOpen settings: /dbtw or /duckbilltweak. Each feature starts disabled.\nRelease history: Settings → View updates, or /dbtw changelog.\n\nKorean client and Dalamud API 15 only. Loot numbers appear when the game publishes results. Stored inventory records may be incomplete or out of date.",
+   "Translated": "在游戏原生 UI 中提供的小型便利功能，面向 FFXIV 韩服。\n\n• 筛选已拥有的装备和收藏品，或将商店列表聚焦于收藏品。\n• 计算当前商店的货币需求与缺口，并关联存储记录。\n• 右键点击战利品可查看参与者选择及公开的掷骰结果。\n• 使用游戏自身的聊天气泡设置启用 PvP 聊天气泡。\n• 在自身伤害数字上用游戏图标和颜色标记身位命中/未命中及连击中断。\n• 右键点击正在循环做表情的角色，可与其同步做相同表情。\n• 将正在播放的表情显示为状态图标，悬停可查看名称及是否已拥有。\n• 在准备确认中显示食物时间，并在极神、零式和绝境战的倒计时期间本地提醒，阈值可调。\n• 在聊天招募链接旁显示目的地，或悬停查看详情而无需打开招募板（实验性，默认关闭；同时出现的错误和延迟回复存在关联限制）。\n• 将每次鼠标滚轮缩放步长调整为正常量的 5–100%。\n• 悬停小队列表位置可查看收到的副本名称、估算或候选（实验性；不发起额外服务器请求）。\n• 在游戏成就窗口内搜索成就名称、条件、称号、奖励和分类。\n• 按住按键可在聊天物品链接旁显示已拥有数量（鞍袋和雇员使用 Allagan Tools 记录）。\n\n打开设置：/dbtw 或 /duckbilltweak。每项功能初始均为禁用。\n更新历史：设置 → 查看更新，或 /dbtw changelog。\n\n仅限韩服客户端和 Dalamud API 15。战利品数字在游戏公布结果时显示。存储的物品记录可能不完整或已过期。",
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillRepo/main/pluginmaster.json",
   "Author": "PlatyDuckbill",
-  "Icon": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillTweak/v0.6.0.0/assets/duckbilltweak-icon.png",
-  "Updated": 1797251774,
+  "Icon": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillTweak/v0.7.0.0/assets/duckbilltweak-icon.png",
+  "Updated": 1798631730,
   "ApiLevel": 15
  },
  "BardSongTracker": {
@@ -56029,7 +56034,7 @@
   "Repo": "https://raw.githubusercontent.com/priestkos/PlogonYes/main/pluginmaster.json",
   "Author": "PriestKos",
   "Icon": "https://raw.githubusercontent.com/priestkos/Babel14/main/images/icon.png",
-  "Updated": 1798299954,
+  "Updated": 1798655345,
   "ApiLevel": 15
  },
  "Calc14": {
@@ -56139,7 +56144,7 @@
   "Repo": "https://raw.githubusercontent.com/priestkos/PlogonYes/main/pluginmaster.json",
   "Author": "PriestKos",
   "Icon": "https://raw.githubusercontent.com/priestkos/VenueLedger/main/images/icon.png",
-  "Updated": 1798474431,
+  "Updated": 1798655355,
   "ApiLevel": 15
  },
  "WorldClock14": {
@@ -56531,7 +56536,7 @@
   "Repo": "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/repo.json",
   "Author": "Auri",
   "Icon": "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Prisme/icon.png",
-  "Updated": 1798396979,
+  "Updated": 1798650729,
   "ApiLevel": 15
  },
  "BattlefieldFrontlineCollector": {
@@ -58207,7 +58212,7 @@
   "Repo": "https://raw.githubusercontent.com/Asunnya/AsuMech/refs/heads/master/pluginmaster.json",
   "Author": "Asunnya (fork of Anomek's AnoMech)",
   "Icon": "https://raw.githubusercontent.com/Asunnya/AsuMech/asunnya-release/images/icon6464.png",
-  "Updated": 1798525935,
+  "Updated": 1798635170,
   "ApiLevel": 15
  },
  "DippinDots": {
@@ -58336,7 +58341,7 @@
   "Repo": "https://raw.githubusercontent.com/sadoniaveletoria/velvetdairy/main/repo.json",
   "Author": "Sadonia",
   "Icon": "https://raw.githubusercontent.com/sadoniaveletoria/velvetdairy/main/VelvetDairy/images/icon.png",
-  "Updated": 1796771525,
+  "Updated": 1798658966,
   "ApiLevel": 15
  },
  "PartyPulse": {
@@ -58716,7 +58721,7 @@
   "Repo": "https://raw.githubusercontent.com/priestkos/PlogonYes/main/pluginmaster.json",
   "Author": "PriestKos",
   "Icon": "https://raw.githubusercontent.com/priestkos/StripDeathroll14/main/images/icon.png",
-  "Updated": 1798290564,
+  "Updated": 1798655355,
   "ApiLevel": 15
  },
  "Wardrobe14": {
@@ -58753,14 +58758,14 @@
    "Source": "ai"
   },
   "Description": {
-   "Original": "Earn XP and arousal when you and a nearby player with the plugin both play animations from mods you each picked in Penumbra. Level through corruption tiers, climax into Cummy layers, bond with a regular partner, earn and wear titles, spend Sins in the shop, and opt into a full pregnancy system. Everything runs locally.\nRequires Penumbra, SimpleHeels and a sync service such as Lightless. Cummy, Glamourer, Moodles and Intiface Central are optional. 18+ content.",
-   "Translated": "当你和附近同样安装了该插件的玩家播放各自在 Penumbra 中选定的模组动画时，获得经验和兴奋值。通过堕落等级升级，在高潮时进入 Cummy 图层，与固定搭档建立羁绊，赚取并佩戴称号，在商店中花费 Sins，并可选择加入完整的怀孕系统。一切均在本地运行。\n需要 Penumbra、SimpleHeels 以及 Lightless 等同步服务。Cummy、Glamourer、Moodles 和 Intiface Central 为可选。18+ 内容。",
+   "Original": "Earn XP and arousal when you and a nearby player with the plugin both play animations from mods you each picked in Penumbra. Level through corruption tiers, climax through Slappy & Grabby or into Cummy layers, bond with a regular partner, earn and wear titles, spend Sins in the shop, and opt into a full pregnancy system. Everything runs locally.\nRequires Penumbra, SimpleHeels, a sync service such as Lightless, and either Slappy & Grabby or Cummy. Glamourer, Moodles and Intiface Central are optional. 18+ content.",
+   "Translated": "当你和附近同样安装了该插件的玩家都在播放各自在 Penumbra 中选择的模组动画时，获得经验和兴奋值。通过堕落等级升级，通过 Slappy & Grabby 或进入 Cummy 层达到高潮，与固定伴侣建立羁绊，获得并佩戴称号，在商店中花费 Sins，并可选择加入完整的怀孕系统。一切都在本地运行。\n需要 Penumbra、SimpleHeels、一个同步服务（如 Lightless），以及 Slappy & Grabby 或 Cummy 之一。Glamourer、Moodles 和 Intiface Central 为可选。18+ 内容。",
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/RaylaPetal/Rayla-Plugins/main/repo.json",
   "Author": "Rayla Petal",
   "Icon": "https://raw.githubusercontent.com/RaylaPetal/corruption/main/Corruption/images/icon.png",
-  "Updated": 1797427598,
+  "Updated": 1798659161,
   "ApiLevel": 15
  },
  "ActionVoiceJP": {
@@ -59008,7 +59013,7 @@
   "Repo": "https://raw.githubusercontent.com/solona-m/plugins/main/repo.json",
   "Author": "Solona",
   "Icon": "https://dl.solona.info/milieu/icon.png",
-  "Updated": 1798546195,
+  "Updated": 1798650833,
   "ApiLevel": 15
  },
  "BozjaPilot": {
@@ -59353,7 +59358,7 @@
   "Repo": "https://raw.githubusercontent.com/NahjaUI/NahjaUI/master/repo.json",
   "Author": "Nahja Stark",
   "Icon": "https://raw.githubusercontent.com/NahjaUI/NahjaUI/master/NahjaUI/images/icon.png",
-  "Updated": 1798452016,
+  "Updated": 1798583439,
   "ApiLevel": 15
  },
  "LilisAutoPinch": {
@@ -60104,7 +60109,7 @@
   "Repo": "https://raw.githubusercontent.com/priestkos/PlogonYes/main/pluginmaster.json",
   "Author": "PriestKos",
   "Icon": "https://raw.githubusercontent.com/priestkos/Quill14/main/images/icon.png",
-  "Updated": 1798474428,
+  "Updated": 1798655354,
   "ApiLevel": 15
  },
  "ChatAnywhereCNReborn": {
@@ -60592,7 +60597,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/Laficia/DalamudPlugins/main/pluginmaster.json",
   "Author": "NiGuangOwO / Laficia",
-  "Updated": 1798185685,
+  "Updated": 1798574491,
   "ApiLevel": 15
  },
  "SrankFlag": {
@@ -60870,8 +60875,8 @@
   },
   "Repo": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillRepo/main/pluginmaster.json",
   "Author": "PlatyDuckbill",
-  "Icon": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillCalendar/v0.6.0.1/assets/duckbillcalendar-icon.png",
-  "Updated": 1797205990,
+  "Icon": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillCalendar/v0.6.0.2/assets/duckbillcalendar-icon.png",
+  "Updated": 1798659528,
   "ApiLevel": 15
  },
  "HealthBars": {
@@ -61181,7 +61186,7 @@
   "Repo": "https://raw.githubusercontent.com/SAD777A/1010/main/pluginmaster.json",
   "Author": "1010",
   "Icon": "https://raw.githubusercontent.com/SAD777A/1010/main/HuntSpawner/icon.png",
-  "Updated": 1798560620,
+  "Updated": 1798604073,
   "ApiLevel": 15
  },
  "GuanyuRequiem": {
@@ -61540,7 +61545,7 @@
   "Repo": "https://raw.githubusercontent.com/alizea1337/DalamudPlugins/main/repo.json",
   "Author": "alizea1337",
   "Icon": "https://raw.githubusercontent.com/alizea1337/DalamudPlugins/main/plugins/Provenance/images/icon.png",
-  "Updated": 1798515992,
+  "Updated": 1798625353,
   "ApiLevel": 15
  },
  "CraftMeThis": {
@@ -62129,7 +62134,7 @@
   "Repo": "https://raw.githubusercontent.com/priestkos/PlogonYes/main/pluginmaster.json",
   "Author": "PriestKos",
   "Icon": "https://raw.githubusercontent.com/priestkos/KosHome/main/images/icon.png",
-  "Updated": 1798290581,
+  "Updated": 1798655349,
   "ApiLevel": 15
  },
  "Navirific": {
@@ -62695,19 +62700,19 @@
    "Source": "ai"
   },
   "Punchline": {
-   "Original": "Blue Archive's MomoTalk in Eorzea — [Yuuka] Sen--se--i! I need you to work harder!",
-   "Translated": "艾欧泽亚的蔚蓝档案 MomoTalk——[优香] 老——师——！给我更努力一点！",
+   "Original": "Blue Archive's MomoTalk in Eorzea — friend, FC, Linkshell, and Static chat.",
+   "Translated": "艾欧泽亚的蔚蓝档案 MomoTalk——好友、部队、通讯贝和固定队聊天。",
    "Source": "ai"
   },
   "Description": {
-   "Original": "Bring Blue Archive's iconic MomoTalk into FINAL FANTASY XIV! Crafted for every Sensei in Eorzea, MomoTalk turns your in-game friend /tells, Free Company, Linkshells, Cross-world Linkshells, and Static party chats into a faithful Blue Archive messenger — complete with a draggable floating phone button, the signature bouncy opening splash, grouped chat bubbles, Lodestone avatars, editable friend and group notes, optional AI reply suggestions, and per-character local history. Open with /momotalk or tap the floating MomoTalk icon anytime.",
-   "Translated": "将蔚蓝档案标志性的 MomoTalk 带入《最终幻想14》！为艾欧泽亚的每一位老师打造，MomoTalk 将游戏内的好友 /tell、部队、通讯贝、跨服通讯贝和固定队聊天变成忠实还原的蔚蓝档案信使——包含可拖动的浮动手机按钮、标志性的弹跳开场画面、分组聊天气泡、Lodestone 头像、可编辑的好友和群组备注、可选的 AI 回复建议，以及按角色保存的本地历史记录。使用 /momotalk 打开，或随时点击浮动的 MomoTalk 图标。",
+   "Original": "Bring Blue Archive's iconic MomoTalk into FINAL FANTASY XIV!\n\nTurn your in-game friend /tells, Free Company, Linkshells, Cross-world Linkshells, and Static party chats into a Blue Archive messenger — with a draggable floating phone button, edge auto-hide, bouncy opening splash, grouped chat bubbles, Lodestone avatars, friend/group notes and tags, chat translation, optional AI reply suggestions, one-way Discord Webhook sync, and per-character local history.\n\nOpen anytime with /momotalk, /momo, or the floating entry button.",
+   "Translated": "将蔚蓝档案标志性的 MomoTalk 带入 FINAL FANTASY XIV！\n\n将游戏内好友 /tell、部队、通讯贝、跨服通讯贝和固定队聊天变成蔚蓝档案即时通讯——带有可拖动的悬浮手机按钮、边缘自动隐藏、弹跳开场动画、分组聊天气泡、Lodestone 头像、好友/群组备注和标签、聊天翻译、可选 AI 回复建议、单向 Discord Webhook 同步，以及按角色保存的本地历史记录。\n\n随时使用 /momotalk、/momo 或悬浮入口按钮打开。",
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/LolipopJ/ffxiv-momotalk/main/pluginmaster.json",
   "Author": "LolipopJ",
   "Icon": "https://raw.githubusercontent.com/LolipopJ/ffxiv-momotalk/main/src/Data/icon.png",
-  "Updated": 1798556067,
+  "Updated": 1798622636,
   "ApiLevel": 15
  },
  "LunaShoppingList": {
@@ -63494,7 +63499,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/vashti1975/Sirens-call-Song-Request-Book/main/pluginmaster.json",
   "Author": "Siren's Call",
-  "Updated": 1798186319,
+  "Updated": 1798644065,
   "ApiLevel": 15
  },
  "TramaticSync": {
@@ -63515,7 +63520,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/vashti1975/Sirens-call-Song-Request-Book/main/pluginmaster.json",
   "Author": "Tramatic",
-  "Updated": 1797879696,
+  "Updated": 1798644065,
   "ApiLevel": 15
  },
  "QuickSynthQueue": {
@@ -66121,24 +66126,24 @@
  },
  "GrabbySlappy": {
   "Name": {
-   "Original": "Slappy & Grabby (Patched)",
-   "Translated": "Slappy & Grabby (Patched)",
+   "Original": "Slappy & Grabby (Smooth Edition)",
+   "Translated": "Slappy & Grabby (Smooth Edition)",
    "Source": "ai"
   },
   "Punchline": {
-   "Original": "Patched Slappy & Grabby — smooth hands, kiss gap + oral crouch fixes, forearm/hand touch (18+)",
-   "Translated": "修补版 Slappy & Grabby——平滑手部、亲吻间隙 + 口部蹲伏修复、前臂/手部接触（18+）",
+   "Original": "Slappy & Grabby 0.2.36.0 + Smooth Edition patches (seated oral fix, relaxed elbows/wrists, Eve's tweaks) (18+)",
+   "Translated": "Slappy & Grabby 0.2.36.0 + Smooth Edition 补丁（坐姿口部修正、放松肘部/手腕、Eve 的调整）（18+）",
    "Source": "ai"
   },
   "Description": {
-   "Original": "Patched 0.2.25.2 build: fixes kiss-target neck craning/180-degree head turns and adds smooth continuous remote hand interpolation + Hand movement speed slider (Settings -> Grab -> Movement -> Hand movement speed).\n\n18+ only.\n\nHold your grab key (Alt) and click a character's body: a quick click slaps, holding grabs and pulls - your character reaches out with a hand, and it all jiggles back when you let go.\n\n- Group grab (Ctrl): both cheeks or both breasts at once.\n- Hand lock (L): your hands keep holding after you let go of the mouse.\n- Up / down mirror (.): group grabs move one side up, the other down.\n- Hold someone's hand and walk off: they walk with you, NPCs included.\n- Leashes (/slappy leash): leashes, chains, retractables, handcuffs and more - on NPCs, your own minion, or pairs who accept.\n\nSync: pair with friends using sync codes and you see each other's grabs and leashes. Holding hands, you really walk together - whoever moves last leads. Pairs are asked first before hand holding or being leashed, unless you chose to always allow them.\n\nSettings: /slappy",
-   "Translated": "修补版 0.2.25.2 构建：修复亲吻目标时颈部伸长/头部 180 度转向，并添加平滑连续的远程手部插值 + 手部移动速度滑块（设置 -> 抓取 -> 移动 -> 手部移动速度）。\n\n仅限 18+。\n\n按住抓取键（Alt）并点击角色身体：快速点击为拍打，按住为抓取并拉拽——你的角色会伸出手，松手后一切都会弹回。\n\n- 群体抓取（Ctrl）：同时抓住两侧臀部或两侧胸部。\n- 手部锁定（L）：松开鼠标后双手仍保持抓握。\n- 上/下镜像（.）：群体抓取时一侧向上、另一侧向下移动。\n- 牵住某人的手并走开：他们会与你同行，包括 NPC。\n- 牵引绳（/slappy leash）：牵引绳、锁链、伸缩绳、手铐等——可用于 NPC、你自己的迷你宠物，或同意的配对。\n\n同步：使用同步码与好友配对，即可看到彼此的抓取和牵引。牵手时，你们会真正一起行走——最后移动的人领路。除非你选择始终允许，否则牵手或被牵引前会先询问配对对象。\n\n设置：/slappy",
+   "Original": "Rebased onto official Slappy & Grabby 0.2.36.0 with Smooth Edition patches.\n\nNew in 0.2.36.3:\n- Fixed DPS oral against sitting/low partners: adaptive low-target lick spine/neck/head shape and forward hip hinge (stops air-licking from standing-only head tilt), drops kneeling bounds cleanly without preferring a half-crouch squat, respects manual Crouch-wheel forward bow, and prevents modded ground-sit/kneel animations from being raised into a half crouch.\n\nNew in 0.2.36.2:\n- Toggleable Relaxed elbows & wrists (APE solver soft cost prefers lower, naturally relaxed elbows and straighter wrists without tightening hard limits, reducing reachability, or hurting fluidity; 100% wire-compatible with official Slappy).\n- New \"Eve's tweaks\" submenu under Interactions grouping all custom Smooth Edition toggles and sliders (Arms & movement, Hair, Skirt, Ears).\n\nIncludes all previous Smooth Edition patches: seated & crouched mouth-to-mouth kissing (APE MeetPoint + C+ lip compensation, 85% seated/crouched partner lean, adaptive meet-point shift, Slappy crouch down-seat & forward hip hinge), crouched/kissed hand touch previews & PosePoint reach checks, APE 3D collision-free arms during kissing & crouching, lower hair physics & brush, tuned single-ear & Viera ear stroking, Ignore others' hair, Skirt lift + pinch finger curl, cuddle arm & collarbone clamps, forearm/hand touch, 3D lip sliders, and smooth remote hands.\n\n18+ only.\n\nHold your grab key (Alt) and click a character's body: a quick click slaps, holding grabs and pulls - your character reaches out with a hand, and it all jiggles back when you let go.\n\n- Group grab (Ctrl): both cheeks or both breasts at once.\n- Hand lock (L): your hands keep holding after you let go of the mouse.\n- Up / down mirror (.): group grabs move one side up, the other down.\n- Hold someone's hand and walk off: they walk with you, NPCs included.\n- Leashes (/slappy leash): leashes, chains, retractables, handcuffs and more - on NPCs, your own minion, or pairs who accept.\n\nSync: pair with friends using sync codes and you see each other's grabs and leashes. Holding hands, you really walk together - whoever moves last leads. Pairs are asked first before hand holding or being leashed, unless you chose to always allow them.\n\nSettings: /slappy",
+   "Translated": "基于官方 Slappy & Grabby 0.2.36.0 重新构建，并包含 Smooth Edition 补丁。\n\n0.2.36.3 新增：\n- 修复 DPS 对坐姿/低矮伙伴的口部动作：自适应低目标舔舐脊柱/颈部/头部形状和前倾髋部铰链（避免仅站立时头部倾斜导致的舔空气），干净地降低跪姿边界而不偏好半蹲，尊重手动 Crouch 轮前倾，并防止模组化的地面坐姿/跪姿动画被抬成半蹲。\n\n0.2.36.2 新增：\n- 可切换的放松肘部和手腕（APE 求解器软成本偏好更低、自然放松的肘部和更直的手腕，而不收紧硬限制、降低可达性或影响流畅度；与官方 Slappy 100% 线路兼容）。\n- Interactions 下新增“Eve's tweaks”子菜单，将所有自定义 Smooth Edition 开关和滑块分组（手臂与移动、头发、裙子、耳朵）。\n\n包含所有先前的 Smooth Edition 补丁：坐姿和蹲姿嘴对嘴接吻（APE MeetPoint + C+ 嘴唇补偿、85% 坐姿/蹲姿伙伴前倾、自适应会合点偏移、Slappy 蹲姿下坐和前倾髋部铰链）、蹲姿/接吻手部接触预览和 PosePoint 可达性检查、接吻和蹲姿期间 APE 3D 无碰撞手臂、降低头发物理和梳理、调校的单耳和维埃拉耳抚摸、忽略他人头发、裙子抬起 + 捏合手指弯曲、拥抱手臂和锁骨夹持、前臂/手部接触、3D 嘴唇滑块，以及平滑远程手部。\n\n仅限 18+。\n\n按住抓取键（Alt）并点击角色身体：快速点击会拍打，按住会抓取并拉拽——你的角色会伸出手，松开后一切都会回弹。\n\n- 群体抓取（Ctrl）：同时抓两侧脸颊或两侧胸部。\n- 手部锁定（L）：松开鼠标后你的手仍保持抓握。\n- 上/下镜像（.）：群体抓取一侧向上，另一侧向下。\n- 牵住某人的手并走开：他们会跟着你走，包括 NPC。\n- 牵引绳（/slappy leash）：牵引绳、锁链、伸缩绳、手铐等——可用于 NPC、你自己的宠物，或同意的配对。\n\n同步：使用同步码与朋友配对，你们可以看到彼此的抓取和牵引绳。牵手时，你们真的会一起走——最后移动的人领路。在牵手或被牵引前会先询问配对，除非你选择始终允许。\n\n设置：/slappy",
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/EveMaellune/dalamud-plugins/main/repo.json",
-  "Author": "CandyApple (patched)",
+  "Author": "CandyApple (Patched by Eve)",
   "Icon": "https://raw.githubusercontent.com/CandyAppleUwU/SlappyGrabby/main/images/icon.png",
-  "Updated": 1798566865,
+  "Updated": 1798657747,
   "ApiLevel": 15
  },
  "Pseudonym": {
@@ -66750,7 +66755,7 @@
   "Repo": "https://puni.sh/api/repository/boxu",
   "Author": "Boxu",
   "Icon": "https://puni.sh/api/plugins/icon/190",
-  "Updated": 1798580695,
+  "Updated": 1798607527,
   "ApiLevel": 15
  },
  "MarketBuddy": {
@@ -67048,7 +67053,7 @@
   "Repo": "https://raw.githubusercontent.com/kaerlath/Poolshark/main/repo.json",
   "Author": "Lynnaes Krasikaz",
   "Icon": "https://raw.githubusercontent.com/kaerlath/Poolshark/main/icon.png",
-  "Updated": 1798428538,
+  "Updated": 1798613114,
   "ApiLevel": 15
  },
  "AetherSync": {
@@ -67122,7 +67127,7 @@
   "Repo": "https://raw.githubusercontent.com/MarshalTitan/Sentinel/main/repo.json",
   "Author": "MTitan",
   "Icon": "https://raw.githubusercontent.com/MarshalTitan/SentinelTrain-Releases/main/assets/icon.png",
-  "Updated": 1798342541,
+  "Updated": 1798605266,
   "ApiLevel": 15
  },
  "EnergyPackAuto": {
@@ -67229,7 +67234,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/hbyunjoe/FFXIV-Lightwarden/main/repo.json",
   "Author": "hbyunjoe",
-  "Updated": 1798513418,
+  "Updated": 1798616078,
   "ApiLevel": 15
  },
  "C4TWardrobe": {
@@ -67434,8 +67439,8 @@
  },
  "JolieAuras": {
   "Name": {
-   "Original": "JolieAuras",
-   "Translated": "JolieAuras",
+   "Original": "Jolie-Auras",
+   "Translated": "Jolie-Auras",
    "Source": "ai"
   },
   "Punchline": {
@@ -67451,7 +67456,7 @@
   "Repo": "https://raw.githubusercontent.com/BeauMonsieur35/Jolie-Auras/main/repo.json",
   "Author": "BeauMonsieur",
   "Icon": "https://raw.githubusercontent.com/BeauMonsieur35/Jolie-Auras/main/icon.png",
-  "Updated": 1798570228,
+  "Updated": 1798654481,
   "ApiLevel": 15
  },
  "CharacterAutoLogin": {
@@ -67516,7 +67521,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/cwharland/MaterialKeeper-Plugins/main/pluginmaster.json",
   "Author": "cwharland",
-  "Updated": 1797134497,
+  "Updated": 1798596321,
   "ApiLevel": 15
  },
  "AutoCollectableTurnIn": {
@@ -67774,7 +67779,7 @@
   "Repo": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/pluginmaster.json",
   "Author": "Aether",
   "Icon": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png",
-  "Updated": 1798570357,
+  "Updated": 1798653647,
   "ApiLevel": 15
  },
  "VenueTCG": {
@@ -68317,7 +68322,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/ventechxiv/Cinema/main/repo.json",
   "Author": "ventechxiv",
-  "Updated": 1798151436,
+  "Updated": 1798657708,
   "ApiLevel": 15
  },
  "HideAndSeek": {
@@ -68548,7 +68553,7 @@
   "Repo": "https://raw.githubusercontent.com/solona-m/plugins/main/repo.json",
   "Author": "Solona",
   "Icon": "https://dl.solona.info/cue-cumber/icon.png",
-  "Updated": 1798546195,
+  "Updated": 1798650834,
   "ApiLevel": 15
  },
  "EasyZoomCustom": {
@@ -68692,7 +68697,7 @@
   "Repo": "https://raw.githubusercontent.com/MarshalTitan/Sentinel/main/repo.json",
   "Author": "MTitan",
   "Icon": "https://raw.githubusercontent.com/MarshalTitan/SentinelLeves/main/assets/leves-crest.png",
-  "Updated": 1798342803,
+  "Updated": 1798609807,
   "ApiLevel": 15
  },
  "Relay": {
@@ -68800,7 +68805,7 @@
   "Repo": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/pluginmaster.json",
   "Author": "Renomaly",
   "Icon": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/chromalink.png",
-  "Updated": 1798524708,
+  "Updated": 1798630093,
   "ApiLevel": 15
  },
  "EstateKeeper": {
@@ -68815,14 +68820,14 @@
    "Source": "ai"
   },
   "Description": {
-   "Original": "Your FFXIV housing companion, with three places in one window. House Hunt: open plots with live entry counts and your estimated chance, a watchlist, and lottery entries, results and refunds on all your characters. Homes: a page for each home and project, with demolition reminders, visitor alerts, decorating in five steps from a Re:MakePlace layout or any furnishing, and an Address Book. Shopping: what you still need and lists for any item, planned as one trip, with automatic shopping as an opt-in beta. A mini window keeps what's next beside the game. Plot data comes live from PaissaDB. EstateKeeper never updates PaissaDB or uploads anything: entry counts come from players using the separate PaissaHouse plugin.",
-   "Translated": "你的 FFXIV 房屋助手，一个窗口包含三个部分。House Hunt：空置地块及实时进入人数和你的预估概率、关注列表，以及所有角色的抽签报名、结果和退款。Homes：每个住宅和项目的页面，包含拆除提醒、访客警报、从 Re:MakePlace 布局或任意家具开始的五步装饰，以及地址簿。Shopping：你还需要什么以及任意物品的清单，规划为一次行程，并可选择启用测试版自动购物。迷你窗口在游戏旁显示下一步。地块数据实时来自 PaissaDB。EstateKeeper 从不更新 PaissaDB，也不上传任何内容：进入人数来自使用独立 PaissaHouse 插件的玩家。",
+   "Original": "Your FFXIV housing companion, with four places in one window. House Hunt: open plots with live entry counts and your estimated chance, a watchlist, and lottery entries, results and refunds on all your characters. Homes: a page for each home and project, with demolition reminders, visitor alerts, decorating in five steps from a Re:MakePlace layout or any furnishing, and an Address Book. Gardening: what grows in each bed, reminders to water and harvest, and crossbreeding plans. Shopping: what you still need and lists for any item, planned as one trip, with automatic shopping as an opt-in beta. Caretaker, an assistant who lives in the window, answers your questions. A mini window keeps what's next beside the game. Plot data comes live from PaissaDB. EstateKeeper never updates PaissaDB or uploads anything: entry counts come from players using the separate PaissaHouse plugin.",
+   "Translated": "你的 FFXIV 住宅助手，一个窗口内包含四个功能。找房：显示空置地块的实时进入人数和你的预估中签率、关注列表，以及所有角色的抽签报名、结果和退款。住宅：每个住宅和项目的页面，包含拆除提醒、访客提醒、从 Re:MakePlace 布局或任意家具开始五步完成装修，以及地址簿。园艺：每个花坛中种植的内容、浇水和收获提醒，以及杂交计划。购物：你还缺少什么以及任意物品的清单，规划为一次行程，并可选择加入自动购物测试版。住在窗口里的助手代管机回答你的问题。迷你窗口在游戏旁显示下一步要做的事。地块数据实时来自 PaissaDB。EstateKeeper 从不更新 PaissaDB 也不上传任何内容：进入人数来自使用独立插件 PaissaHouse 的玩家。",
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/pluginmaster.json",
   "Author": "Renomaly",
   "Icon": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/estatekeeper.png",
-  "Updated": 1798543705,
+  "Updated": 1798641592,
   "ApiLevel": 15
  },
  "FaeMagicSeamFixer": {
@@ -68853,7 +68858,7 @@
   "Repo": "https://raw.githubusercontent.com/TokeyZz/DalamudPlugins/main/repo.json",
   "Author": "TokeyZz",
   "Icon": "https://raw.githubusercontent.com/TokeyZz/SubGuard/main/assets/icon.png",
-  "Updated": 1798385560,
+  "Updated": 1798635587,
   "ApiLevel": 15
  },
  "GiftExchange": {
@@ -68919,7 +68924,7 @@
   "Repo": "https://raw.githubusercontent.com/yaotools/DalamudPlugins/main/pluginmaster.json",
   "Author": "yaotools",
   "Icon": "https://raw.githubusercontent.com/yaotools/DalamudPlugins/main/plugins/CollectMate/icon.png",
-  "Updated": 1798256765,
+  "Updated": 1798651249,
   "ApiLevel": 15
  },
  "SnesInFF14": {
@@ -69173,7 +69178,7 @@
   "Repo": "https://raw.githubusercontent.com/sorcha-xiv/Sorcha/main/repo.json",
   "Author": "Sorcha",
   "Icon": "https://raw.githubusercontent.com/sorcha-xiv/Sorcha/main/Sorcha/images/icon.png",
-  "Updated": 1798480722,
+  "Updated": 1798648109,
   "ApiLevel": 15
  },
  "KittyChronicles": {
@@ -69875,7 +69880,7 @@
   "Repo": "https://raw.githubusercontent.com/MarshalTitan/Sentinel/main/repo.json",
   "Author": "MTitan",
   "Icon": "https://raw.githubusercontent.com/MarshalTitan/Sentinel/scheduler-releases/assets/icon.png",
-  "Updated": 1798342435,
+  "Updated": 1798605135,
   "ApiLevel": 15
  },
  "BozjaKR": {
@@ -70256,7 +70261,7 @@
   "Repo": "https://raw.githubusercontent.com/GitHixy/GitHixy-CustomRepo-FFXIV/main/repo.json",
   "Author": "GitHixy",
   "Icon": "https://raw.githubusercontent.com/GitHixy/AutoPalace/main/icon.png",
-  "Updated": 1798570468,
+  "Updated": 1798648077,
   "ApiLevel": 15
  },
  "LaficiaRepoNotice": {
@@ -70329,7 +70334,7 @@
   "Repo": "https://raw.githubusercontent.com/Z3phy0ne/ShadowRealm/main/repo.json",
   "Author": "Z3phy0ne",
   "Icon": "https://raw.githubusercontent.com/Z3phy0ne/CraftMarket/b6b6a44481dae1117b3913260be15dac97b19c63/images/icon.png",
-  "Updated": 1797153201,
+  "Updated": 1798632295,
   "ApiLevel": 15
  },
  "PvPGuard": {
@@ -70385,7 +70390,7 @@
   "Repo": "https://raw.githubusercontent.com/Ajimsan2096/DalamudPlugins/main/repo.json",
   "Author": "Ajimsan2096",
   "Icon": "https://raw.githubusercontent.com/Ajimsan2096/DalamudPlugins/main/src/SkinStudio/images/icon.png",
-  "Updated": 1798486869,
+  "Updated": 1798633203,
   "ApiLevel": 15
  },
  "KingdomHeartsPartyPlugin": {
@@ -70692,7 +70697,7 @@
   "Repo": "https://raw.githubusercontent.com/realricherich/BoneForge/main/latest/repo.json",
   "Author": "richerich",
   "Icon": "https://raw.githubusercontent.com/realricherich/BoneForge/main/latest/images/icon.png",
-  "Updated": 1798536635,
+  "Updated": 1798538410,
   "ApiLevel": 15
  },
  "SelkenBox": {
@@ -70704,7 +70709,7 @@
   "Repo": "https://raw.githubusercontent.com/selken-ixx/SelkenDalamud/main/pluginmaster.json",
   "Author": "Selken",
   "Icon": "https://raw.githubusercontent.com/selken-ixx/SelkenDalamud/main/assets/FashionCheckHelper/icon.png",
-  "Updated": 1798478628,
+  "Updated": 1798559290,
   "ApiLevel": 15
  },
  "RetainerTreasureFinder": {
@@ -70848,7 +70853,7 @@
   "Repo": "https://raw.githubusercontent.com/sushidogg/SushiTools-Release/main/repo.json",
   "Author": "sushidogg",
   "Icon": "https://raw.githubusercontent.com/sushidogg/SushiTools-Release/main/icon.png",
-  "Updated": 1798263828,
+  "Updated": 1798605652,
   "ApiLevel": 15
  },
  "LeashPlugin": {
@@ -71181,7 +71186,7 @@
   "Repo": "https://raw.githubusercontent.com/ArcaneToast/wheredoigetthat/master/repo.json",
   "Author": "arcanerain",
   "Icon": "https://raw.githubusercontent.com/ArcaneToast/wheredoigetthat/master/Data/rarityui.png",
-  "Updated": 1797316589,
+  "Updated": 1798634120,
   "ApiLevel": 15
  },
  "DoteAll": {
@@ -71471,7 +71476,7 @@
   "Repo": "https://raw.githubusercontent.com/MagworksXIV/PortraitLight/main/repo.json",
   "Author": "MagworksXIV (Brio by Minmoose, Asgard and contributors)",
   "Icon": "https://raw.githubusercontent.com/MagworksXIV/PortraitLight/main/images/icon.png",
-  "Updated": 1798570246,
+  "Updated": 1798657822,
   "ApiLevel": 15
  },
  "Powerl3ssDailyToDo": {
@@ -71915,19 +71920,19 @@
   "Repo": "https://raw.githubusercontent.com/ngandul94-esp/AvisosBoss/main/pluginmaster.json",
   "Author": "ngand",
   "Icon": "https://raw.githubusercontent.com/ngandul94-esp/AvisosBoss/main/images/icon.png",
-  "Updated": 1798028467,
+  "Updated": 1798635170,
   "ApiLevel": 15
  },
  "PortraitStudio": {
   "Name": {
-   "Original": "Portrait Studio",
-   "Translated": "肖像工作室",
+   "Original": "CL Portrait Studio",
+   "Translated": "CL Portrait Studio",
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/XDAJBCK/ChrisLeon/main/repo.json",
   "Author": "ChrisLeon",
   "Icon": "https://raw.githubusercontent.com/XDAJBCK/ChrisLeon/main/icons/PortraitStudio.png",
-  "Updated": 1798377705,
+  "Updated": 1798645957,
   "ApiLevel": 15
  },
  "SmarterPings": {
@@ -72278,14 +72283,14 @@
    "Source": "ai"
   },
   "Description": {
-   "Original": "Replaces the in-game map with a flat ImGui map: search, filters and presets, travel cards, world pins, per-icon settings, Lifestream buttons and window presets. With MappingTheRealm 2.0, preview a walking route to your flag using /atlas mtr preview. Open settings with /atlas.",
-   "Translated": "用扁平 ImGui 地图替换游戏内地图：搜索、筛选和预设、传送卡片、世界标记、逐图标设置、Lifestream 按钮和窗口预设。配合 MappingTheRealm 2.0，可使用 /atlas mtr preview 预览通往标记点的步行路线。使用 /atlas 打开设置。",
+   "Original": "Replaces the in-game map with a flat ImGui map: search, filters and presets, travel cards, world pins, per-icon settings, Lifestream buttons and window presets. With MappingTheRealm 2.0, preview a walking route to your flag using /atlas mtr preview. Open settings with /atlas to choose a theme and font independently.",
+   "Translated": "用扁平 ImGui 地图替换游戏内地图：搜索、筛选和预设、传送卡片、世界标记、逐图标设置、Lifestream 按钮和窗口预设。配合 MappingTheRealm 2.0，可用 /atlas mtr preview 预览到标记点的步行路线。输入 /atlas 打开设置，可分别选择主题和字体。",
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/priestkos/PlogonYes/main/pluginmaster.json",
   "Author": "PriestKos",
   "Icon": "https://raw.githubusercontent.com/priestkos/Atlas14/main/images/icon.png",
-  "Updated": 1798474385,
+  "Updated": 1798652174,
   "ApiLevel": 15
  },
  "RaidingTools": {
@@ -72371,7 +72376,7 @@
   "Repo": "https://raw.githubusercontent.com/viviox/AuraHud/main/pluginmaster.json",
   "Author": "himarabit",
   "Icon": "https://raw.githubusercontent.com/viviox/AuraHud/main/images/icon.png",
-  "Updated": 1798557591,
+  "Updated": 1798596272,
   "ApiLevel": 15
  },
  "VoteNote": {
@@ -72652,7 +72657,7 @@
   "Repo": "https://raw.githubusercontent.com/FlamencoL/FFXIVDalamudPlugins/main/pluginmaster.json",
   "Author": "Flamenco",
   "Icon": "https://raw.githubusercontent.com/FlamencoL/FFXIVDalamudPlugins/main/plugins/PluginRepoProxy/icon.png",
-  "Updated": 1797938619,
+  "Updated": 1798629844,
   "ApiLevel": 15
  },
  "ANARCHY": {
@@ -72715,7 +72720,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/RancourousIvory/CarnivaleMammet/main/repo.json",
   "Author": "RancourousIvory",
-  "Updated": 1797613301,
+  "Updated": 1798640861,
   "ApiLevel": 15
  },
  "CurrencyMammet": {
@@ -72736,7 +72741,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/RancourousIvory/CurrencyMammet/main/repo.json",
   "Author": "RancourousIvory",
-  "Updated": 1798499652,
+  "Updated": 1798658994,
   "ApiLevel": 15
  },
  "EvercoldMammet": {
@@ -72757,7 +72762,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/RancourousIvory/EvercoldMammet/main/repo.json",
   "Author": "RancourousIvory",
-  "Updated": 1798466501,
+  "Updated": 1798659004,
   "ApiLevel": 15
  },
  "IslandMammet": {
@@ -72793,13 +72798,13 @@
    "Source": "ai"
   },
   "Description": {
-   "Original": "Shows leve allowances, the time to the next three, and which phase of the leve achievement plan you're on (unique battlecraft, company leves, every tradecraft and fieldcraft leve per class, ten (L) leves per class, then Payroll), worked out from the leves the game says you've finished.\n\nAlso picks today's leves with gil and a buy list, orders tradecraft leves to clear out materials you hold, adds a leve line to item tooltips, and exports crafting lists for Teamcraft, Artisan and Allagan Tools.\n\nNetwork use: market prices for your data center and home world are downloaded from Universalis.\n\nOptional, off by default: update a list in Allagan Tools of leve materials you no longer need. This unloads Allagan Tools for a moment and edits its config file.\n\nEnglish game clients only for now.",
-   "Translated": "显示理符限额、距离下三次恢复的时间，以及你处于理符成就计划的哪个阶段（独特战斗理符、部队理符、每个职业的所有制作和采集理符、每个职业十个 (L) 理符，然后是 Payroll），根据游戏记录的已完成理符计算。\n\n还会挑选今日理符并附带金币和购买清单，按顺序排列制作理符以清理你持有的材料，在物品提示中添加理符信息，并为 Teamcraft、Artisan 和 Allagan Tools 导出制作清单。\n\n网络使用：从 Universalis 下载你所在数据中心和主服务器的市场价格。\n\n可选，默认关闭：在 Allagan Tools 中更新不再需要的理符材料列表。这会暂时卸载 Allagan Tools 并编辑其配置文件。\n\n目前仅支持英文游戏客户端。",
+   "Original": "Shows leve allowances, the time to the next three, and which phase of the leve achievement plan you're on (unique battlecraft, company leves, every tradecraft and fieldcraft leve per class, ten (L) leves per class, then Payroll), worked out from the leves the game says you've finished.\n\nAlso picks today's leves with gil and a buy list, orders tradecraft leves to clear out materials you hold (or a list of items you want used first), adds a leve line to item tooltips, and exports crafting lists for Teamcraft, Artisan and Allagan Tools.\n\nNetwork use: market prices for your data center and home world are downloaded from Universalis.\n\nOptional, off by default: update a list in Allagan Tools of leve materials you no longer need. This unloads Allagan Tools for a moment and edits its config file.\n\nEnglish game clients only for now.",
+   "Translated": "显示理符限额、接下来三次理符的刷新时间，以及你当前处于理符成就计划的哪个阶段（独特的战斗理符、部队理符、每个职业的所有制作与采集理符、每个职业十个 (L) 理符，然后是 Payroll），这些根据游戏记录的你已完成的理符计算得出。\n\n还会挑选今天带金币奖励的理符并生成购买清单，为制作理符排序以清理你持有的材料（或优先使用你指定的物品列表），在物品提示框中添加理符信息行，并为 Teamcraft、Artisan 和 Allagan Tools 导出制作清单。\n\n网络使用：你的数据中心和主服务器的市场价格从 Universalis 下载。\n\n可选，默认关闭：在 Allagan Tools 中更新一个不再需要的理符材料列表。这会暂时卸载 Allagan Tools 并编辑其配置文件。\n\n目前仅支持英文游戏客户端。",
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/RancourousIvory/LeveMammet/main/repo.json",
   "Author": "RancourousIvory",
-  "Updated": 1798400851,
+  "Updated": 1798657613,
   "ApiLevel": 15
  },
  "MapMammet": {
@@ -73085,8 +73090,8 @@
   },
   "Repo": "https://raw.githubusercontent.com/bluecrimson-dev/dalamud-plugins/main/docs/repo.json",
   "Author": "Elayna",
-  "Icon": "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.2.0.197/icon.png",
-  "Updated": 1798287103,
+  "Icon": "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.2.1.204/icon.png",
+  "Updated": 1798583828,
   "ApiLevel": 15
  },
  "Headroom": {
@@ -73385,7 +73390,7 @@
   "Repo": "https://raw.githubusercontent.com/link-0402/DalamudPlugins/main/repo.json",
   "Author": "Luci",
   "Icon": "https://raw.githubusercontent.com/link-0402/Instant-Pose/main/InstantPose/images/icon.png",
-  "Updated": 1798504254,
+  "Updated": 1798605369,
   "ApiLevel": 15
  },
  "SentinelDuo": {
@@ -73451,7 +73456,7 @@
   "Repo": "https://raw.githubusercontent.com/MarshalTitan/Sentinel/main/repo.json",
   "Author": "MTitan",
   "Icon": "https://raw.githubusercontent.com/MarshalTitan/SentinelGoals/main/assets/icon.png",
-  "Updated": 1798346695,
+  "Updated": 1798605226,
   "ApiLevel": 15
  },
  "SentinelInventory": {
@@ -74029,7 +74034,7 @@
   "Repo": "https://raw.githubusercontent.com/MarshalTitan/Sentinel/main/repo.json",
   "Author": "MTitan",
   "Icon": "https://raw.githubusercontent.com/MarshalTitan/SentinelExchange/main/assets/icon.png",
-  "Updated": 1798342759,
+  "Updated": 1798605228,
   "ApiLevel": 15
  },
  "SentinelWorkshop": {
@@ -74051,7 +74056,7 @@
   "Repo": "https://raw.githubusercontent.com/MarshalTitan/Sentinel/main/repo.json",
   "Author": "MTitan",
   "Icon": "https://raw.githubusercontent.com/MarshalTitan/SentinelWorkshop/main/assets/icon.png",
-  "Updated": 1798342960,
+  "Updated": 1798605282,
   "ApiLevel": 15
  },
  "DoHSkillMaster": {
@@ -74139,7 +74144,7 @@
   "Repo": "https://raw.githubusercontent.com/ajdesk/ffxiv-mit-eu-install/main/repo.json",
   "Author": "Sorc",
   "Icon": "https://raw.githubusercontent.com/ajdesk/ffxiv-mit-eu-install/main/icon.png",
-  "Updated": 1797792155,
+  "Updated": 1798571722,
   "ApiLevel": 15
  },
  "Kurogane": {
@@ -74455,7 +74460,7 @@
   "Repo": "https://raw.githubusercontent.com/priestkos/PlogonYes/main/pluginmaster.json",
   "Author": "PriestKos",
   "Icon": "https://raw.githubusercontent.com/priestkos/Doorbell14/main/images/icon.png",
-  "Updated": 1798474384,
+  "Updated": 1798655344,
   "ApiLevel": 15
  },
  "PartyFinder14": {
@@ -74477,7 +74482,7 @@
   "Repo": "https://raw.githubusercontent.com/priestkos/PlogonYes/main/pluginmaster.json",
   "Author": "PriestKos",
   "Icon": "https://raw.githubusercontent.com/priestkos/PartyFinder14/main/images/icon.png",
-  "Updated": 1798474416,
+  "Updated": 1798655351,
   "ApiLevel": 15
  },
  "CustomizePlusPlus": {
@@ -74543,7 +74548,7 @@
   "Repo": "https://raw.githubusercontent.com/nedris/xiv-plugins/main/repo.json",
   "Author": "Nedris",
   "Icon": "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Lookbook/icon.png",
-  "Updated": 1798569257,
+  "Updated": 1798576145,
   "ApiLevel": 15
  },
  "MedidorDano": {
@@ -74607,7 +74612,7 @@
   "Repo": "https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/docs/repo.json",
   "Author": "Choco",
   "Icon": "https://raw.githubusercontent.com/Kyuwu/Entwine/main/Entwine/images/icon.png",
-  "Updated": 1798554057,
+  "Updated": 1798631748,
   "ApiLevel": 15
  },
  "OishiiNanaOathbound": {
@@ -74953,7 +74958,7 @@
   "Repo": "https://raw.githubusercontent.com/KamiAkuma/rockband-xiv-dist/main/repo.json",
   "Author": "Kami",
   "Icon": "https://raw.githubusercontent.com/KamiAkuma/rockband-xiv-dist/main/AetherHero/icon.png",
-  "Updated": 1798465236,
+  "Updated": 1798611308,
   "ApiLevel": 15
  },
  "BlitzHUD": {
@@ -74974,7 +74979,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/projectsynofficial-hub/BlitzHUD/main/repo.json",
   "Author": "SYN.exe",
-  "Updated": 1798433814,
+  "Updated": 1798582854,
   "ApiLevel": 15
  },
  "QuickCharaSelect": {
@@ -75033,7 +75038,7 @@
   "Repo": "https://raw.githubusercontent.com/priestkos/PlogonYes/main/pluginmaster.json",
   "Author": "PriestKos",
   "Icon": "https://raw.githubusercontent.com/priestkos/CharacterSync14/main/images/icon.png",
-  "Updated": 1798474374,
+  "Updated": 1798655344,
   "ApiLevel": 15
  },
  "DataCompressor": {
@@ -75055,7 +75060,7 @@
   "Repo": "https://raw.githubusercontent.com/priestkos/PlogonYes/main/pluginmaster.json",
   "Author": "PriestKos",
   "Icon": "https://raw.githubusercontent.com/priestkos/DataCompressor/main/images/icon.png",
-  "Updated": 1798474399,
+  "Updated": 1798655344,
   "ApiLevel": 15
  },
  "SorchaRefit": {
@@ -75070,14 +75075,14 @@
    "Source": "ai"
   },
   "Description": {
-   "Original": "The body refit from Proteus by Solona, on its own, for Sorcha's Fit to your body switch. It has no window or command and changes no mod: it refits a piece of clothing only when Sorcha asks, and Sorcha installs the result as a separate mod. It installs beside Proteus, which you can keep or leave out. On first start it downloads Proteus's body texture maps (about 270 MB). Covered by the Proteus Licence 2.0, including Part 1, section B: https://github.com/sorcha-xiv/proteus/blob/sorcha-refit-v2612.2419.0.0/LICENSE",
-   "Translated": "来自 Solona 的 Proteus 身体重塑，单独提供，用于 Sorcha 的 Fit to your body 切换。它没有窗口或命令，也不更改任何 mod：仅在 Sorcha 请求时重塑一件服装，并由 Sorcha 将结果安装为单独的 mod。它与 Proteus 并排安装，你可以保留或省略 Proteus。首次启动时会下载 Proteus 的身体贴图（约 270 MB）。受 Proteus Licence 2.0 保护，包括第 1 部分 B 节：https://github.com/sorcha-xiv/proteus/blob/sorcha-refit-v2612.2419.0.0/LICENSE",
+   "Original": "The body refit from Proteus by Solona, on its own, for Sorcha's Fit to your body switch. It has no window or command and changes no mod: it refits a piece of clothing only when Sorcha asks, and Sorcha installs the result as a separate mod. It installs beside Proteus, which you can keep or leave out. On first start it downloads Proteus's body texture maps (about 270 MB). Covered by the Proteus Licence 2.0, including Part 1, section B: https://github.com/sorcha-xiv/proteus/blob/sorcha-refit-v2612.2438.0.0/LICENSE",
+   "Translated": "来自 Solona 的 Proteus 身体重适配的独立版本，供 Sorcha's Fit 根据你的身体切换使用。它没有窗口或命令，也不会更改任何模组：仅在 Sorcha 请求时重适配一件服装，并由 Sorcha 将结果安装为单独的模组。它会与 Proteus 一起安装，你可以保留或省略 Proteus。首次启动时会下载 Proteus 的身体纹理贴图（约 270 MB）。受 Proteus Licence 2.0 保护，包括第 1 部分 B 节：https://github.com/sorcha-xiv/proteus/blob/sorcha-refit-v2612.2438.0.0/LICENSE",
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/sorcha-xiv/Sorcha/main/repo.json",
   "Author": "Solona, Sorcha",
   "Icon": "https://raw.githubusercontent.com/sorcha-xiv/proteus/refs/heads/sorcha/refit-ipc/SorchaRefit/images/icon.png",
-  "Updated": 1798474730,
+  "Updated": 1798648111,
   "ApiLevel": 15
  },
  "StickBinds": {
@@ -75238,7 +75243,7 @@
   "Repo": "https://raw.githubusercontent.com/imztm123/ZTMminitools/main/pluginmaster.json",
   "Author": "LeftEarbud",
   "Icon": "https://raw.githubusercontent.com/imztm123/ZTMminitools/main/DeepDungeonHelper/images/icon-1.0.0.1.png",
-  "Updated": 1798531497,
+  "Updated": 1798656801,
   "ApiLevel": 15
  },
  "AetherWire": {
@@ -75312,7 +75317,7 @@
   "Repo": "https://raw.githubusercontent.com/leoR8714/TataruHelper-TC-Test/main/pluginmaster.json",
   "Author": "塔塔露幫手",
   "Icon": "https://raw.githubusercontent.com/leoR8714/TataruHelper-TC-Test/main/images/icon-tataru.png",
-  "Updated": 1798564445,
+  "Updated": 1798635070,
   "ApiLevel": 13
  },
  "Afterimage": {
@@ -75425,14 +75430,14 @@
    "Source": "ai"
   },
   "Description": {
-   "Original": "Use /sprism hud to edit shared HUD appearance, renderer choices and presets in Prism, Sentinel HUD or Hub. Liquid Crystal supports native controls, notifications and opt-in chat styling. Includes adaptive controls, UI Coverage, a local Deep UI Scan, optional pre-login styling and Hub controls. Focus changes keep native textures warm. Use /sprism auto, /sprism coverage and /sprism review. Native styling is opt-in and requires game build approval. Use /sprism off to stop it. Manage packs separately in Penumbra. Visual checks in FFXIV remain pending.",
-   "Translated": "使用 /sprism hud 在 Prism、Sentinel HUD 或 Hub 中编辑共享 HUD 外观、渲染器选项和预设。Liquid Crystal 支持原生控件、通知和可选启用的聊天样式。包含自适应控件、UI Coverage、本地 Deep UI Scan、可选的登录前样式和 Hub 控件。焦点变化时保持原生纹理处于热状态。使用 /sprism auto、/sprism coverage 和 /sprism review。原生样式需手动启用，并需要游戏版本批准。使用 /sprism off 将其停止。在 Penumbra 中单独管理包。FFXIV 中的视觉检查仍待进行。",
+   "Original": "HUD Elements now gives embedded controls the active Prism theme. When opened through Hub, the inspector follows Hub while the native game palette stays independent. Use /sprism contrast to find potential text contrast issues in installed layouts. Automatic text contrast now covers Mogpendium objectives and neutral labels on supported panels and rows. Edit Typography and UI Coverage in Prism or Sentinel Hub. Use /sprism hud to manage shared HUD appearance in Prism, Sentinel HUD or Hub. Native styling is opt-in and requires game build approval. Use /sprism off to stop it. Manage packs separately in Penumbra. Visual checks in FFXIV remain pending.",
+   "Translated": "HUD Elements 现在为嵌入式控件提供当前启用的 Prism 主题。通过 Hub 打开时，检查器跟随 Hub，而原生游戏调色板保持独立。使用 /sprism contrast 查找已安装布局中潜在的文本对比度问题。自动文本对比度现在覆盖 Mogpendium 目标以及受支持面板和行上的中性标签。在 Prism 或 护花守墓屋 Hub 中编辑 Typography 和 UI Coverage。使用 /sprism hud 在 Prism、护花守墓屋 HUD 或 Hub 中管理共享 HUD 外观。原生样式需主动启用，并需要游戏版本批准。使用 /sprism off 停止。在 Penumbra 中单独管理包。FFXIV 中的视觉检查仍待进行。",
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/MarshalTitan/Sentinel/main/repo.json",
   "Author": "MTitan",
   "Icon": "https://raw.githubusercontent.com/MarshalTitan/SentinelPrism/main/assets/icon.png",
-  "Updated": 1798348903,
+  "Updated": 1798605213,
   "ApiLevel": 15
  },
  "Slk": {
@@ -75564,7 +75569,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/projectsynofficial-hub/Commsphere---FFXIV-Roleplay-Profiles/main/repo.json",
   "Author": "SYN.exe",
-  "Updated": 1798505112,
+  "Updated": 1798603542,
   "ApiLevel": 15
  },
  "KittyList": {
@@ -75705,7 +75710,7 @@
   "Repo": "https://raw.githubusercontent.com/GaoziRowsic/DalamudPlugins/main/plugins.json",
   "Author": "Gaozi",
   "Icon": "https://raw.githubusercontent.com/GaoziRowsic/DalamudPlugins/main/CrescentPotBridge/icon.png",
-  "Updated": 1798557988,
+  "Updated": 1798617054,
   "ApiLevel": 15
  },
  "LootRolls": {
@@ -75748,7 +75753,7 @@
   "Repo": "https://raw.githubusercontent.com/GitHixy/GitHixy-CustomRepo-FFXIV/main/repo.json",
   "Author": "GitHixy",
   "Icon": "https://raw.githubusercontent.com/GitHixy/AutoOrthos/main/icon.png",
-  "Updated": 1798555176,
+  "Updated": 1798648064,
   "ApiLevel": 15
  },
  "BgmSplit": {
@@ -75904,7 +75909,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/D-alamud-prt/DalamudPlugins/main/repo.json",
   "Author": "D-alamud-prt",
-  "Updated": 1798564844,
+  "Updated": 1798599885,
   "ApiLevel": 15
  },
  "TeleportNoCast": {
@@ -76206,7 +76211,7 @@
   "Repo": "https://raw.githubusercontent.com/Forensax/DalamudPlugins/main/pluginmaster.json",
   "Author": "Forensax",
   "Icon": "https://raw.githubusercontent.com/Forensax/DalamudPlugins/main/plugins/NpcNavigator/icon.png",
-  "Updated": 1798464037,
+  "Updated": 1798624817,
   "ApiLevel": 15
  },
  "Portail": {
@@ -76228,7 +76233,7 @@
   "Repo": "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/repo.json",
   "Author": "Auri",
   "Icon": "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/icon.png",
-  "Updated": 1798397010,
+  "Updated": 1798650805,
   "ApiLevel": 15
  },
  "Silhouette": {
@@ -76874,8 +76879,8 @@
   },
   "Repo": "https://raw.githubusercontent.com/Xeagate/XaiverDraw/main/repo.json",
   "Author": "Xaiver｜Maintained by Xiaoye",
-  "Icon": "https://raw.githubusercontent.com/Xeagate/XaiverDraw/main/packages/0.1.20.0/icon.png",
-  "Updated": 1798478281,
+  "Icon": "https://raw.githubusercontent.com/Xeagate/XaiverDraw/main/packages/0.1.22.0/icon.png",
+  "Updated": 1798608770,
   "ApiLevel": 15
  },
  "GilVacuum": {
@@ -76940,7 +76945,7 @@
   "Repo": "https://raw.githubusercontent.com/GitHixy/GitHixy-CustomRepo-FFXIV/main/repo.json",
   "Author": "GitHixy",
   "Icon": "https://raw.githubusercontent.com/GitHixy/AutoHeaven/main/icon.png",
-  "Updated": 1798555160,
+  "Updated": 1798648075,
   "ApiLevel": 15
  },
  "I-Ching-GL-Fix": {
@@ -76966,13 +76971,14 @@
    "Source": "ai"
   },
   "Description": {
-   "Original": "AI Chat Helper brings your own LLM (OpenAI, DeepSeek, Gemini, and other compatible endpoints) into FFXIV.\r\n\r\nOpen the window with /tr, type a message and get two natural English versions to copy into chat, or switch to Ask mode to question the last 20 messages of your chat context. Recent chat and your character facts are sent along with each request to keep suggestions in character.\r\n\r\nThe plugin is a copy-only overlay: nothing is ever sent to chat on your behalf. Your API key stays on your machine, and the endpoint, model, prompts and tracked channels are configurable.",
-   "Translated": "AI Chat Helper 将你自己的 LLM（OpenAI、DeepSeek、Gemini 及其他兼容端点）引入 FFXIV。\r\n\r\n使用 /tr 打开窗口，输入消息即可获得两个自然的英文版本以复制到聊天中，或切换到 Ask 模式询问你聊天上下文中最近 20 条消息。每次请求都会附带最近的聊天记录和你的角色信息，使建议符合角色设定。\r\n\r\n该插件是仅复制的覆盖层：绝不会代你向聊天发送任何内容。你的 API 密钥保留在本机，端点、模型、提示词和跟踪频道均可配置。",
+   "Original": "AI Chat Helper brings your own LLM (OpenAI, DeepSeek, Gemini, and other compatible endpoints) into FFXIV.\r\n\r\nOpen the window with /tr, type a message and get natural English plus any extra translation variants you configure to copy into chat, or switch to Ask mode to question the last 20 messages of your chat context. Recent chat and your character facts are sent along with each request to keep suggestions in character.\r\n\r\nThe plugin is a copy-only overlay: nothing is ever sent to chat on your behalf. Your API key stays on your machine, and the endpoint, model, prompts and tracked channels are configurable.",
+   "Translated": "AI Chat Helper 将你自己的 LLM（OpenAI、DeepSeek、Gemini 及其他兼容端点）引入 FFXIV。\r\n\r\n使用 /tr 打开窗口，输入消息即可获得自然英语以及你配置的任何额外翻译变体以便复制到聊天中，或切换到 Ask 模式询问你聊天上下文的最近 20 条消息。每次请求都会附带最近的聊天记录和你的角色信息，以保持建议符合角色设定。\r\n\r\n该插件是一个仅复制的覆盖层：绝不会代表你向聊天发送任何内容。你的 API 密钥保留在你的机器上，端点、模型、提示词和跟踪频道均可配置。",
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/Koshacha/ai-chat-helper-english-for-dummies/main/repo.json",
   "Author": "Koshacha",
-  "Updated": 1798159676,
+  "Icon": "https://raw.githubusercontent.com/Koshacha/ai-chat-helper-english-for-dummies/main/assets/plugin-icon.png",
+  "Updated": 1798653469,
   "ApiLevel": 15
  },
  "STrainHelper": {
@@ -77046,7 +77052,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
   "Author": "Vali",
-  "Updated": 1798569831,
+  "Updated": 1798663587,
   "ApiLevel": 15
  },
  "TwitchAudio": {
@@ -77111,7 +77117,7 @@
   "Repo": "https://raw.githubusercontent.com/NeonGhostCinnamon/WillOPlugins/main/repo.json",
   "Author": "NeonGhostCinnamon",
   "Icon": "https://raw.githubusercontent.com/NeonGhostCinnamon/WillOLantern/HEAD/images/icon.png",
-  "Updated": 1798389279,
+  "Updated": 1798642082,
   "ApiLevel": 15
  },
  "TabletopChess": {
@@ -77198,13 +77204,13 @@
    "Source": "ai"
   },
   "Punchline": {
-   "Original": "Navigation mesh builder, pathfinder, and movement controller.",
-   "Translated": "导航网格构建器、寻路器与移动控制器。",
+   "Original": "Builds navigation meshes, finds paths and moves your character along them.",
+   "Translated": "构建导航网格、查找路径并沿路径移动角色。",
    "Source": "ai"
   },
   "Description": {
-   "Original": "Builds and queries Final Fantasy XIV zone navigation meshes and 3D flight volumes, with out-of-process building, path smoothing, movement control, and IPC endpoints.\n\nPlugin from https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
-   "Translated": "构建并查询 Final Fantasy XIV 区域导航网格与 3D 飞行体积，支持进程外构建、路径平滑、移动控制与 IPC 端点。\n\n插件来自 https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
+   "Original": "Builds navigation meshes and 3D flight volumes for Final Fantasy XIV zones, finds paths through them, and moves your character along those paths. It can build meshes in a separate process and smooth the paths it finds, and other plugins can use it over IPC.\n\nPlugin from https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
+   "Translated": "为最终幻想XIV区域构建导航网格和3D飞行体积，查找穿过它们的路径，并沿这些路径移动角色。它可以在独立进程中构建网格并平滑找到的路径，其他插件可以通过IPC使用它。\n\n插件来自 https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
    "Source": "ai"
   },
   "Repo": "https://github.com/TheNickoos/FFXIVPluginRepo/raw/refs/heads/master/repo.json",
@@ -77231,7 +77237,7 @@
   "Repo": "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/repo.json",
   "Author": "FrUct1s",
   "Icon": "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/icon.png",
-  "Updated": 1798551141,
+  "Updated": 1798623063,
   "ApiLevel": 15
  },
  "AutoPilgrim": {
@@ -77253,7 +77259,7 @@
   "Repo": "https://raw.githubusercontent.com/GitHixy/GitHixy-CustomRepo-FFXIV/main/repo.json",
   "Author": "GitHixy",
   "Icon": "https://raw.githubusercontent.com/GitHixy/AutoPilgrim/main/icon.png",
-  "Updated": 1798570465,
+  "Updated": 1798648067,
   "ApiLevel": 15
  },
  "TargetBeacon": {
@@ -77293,10 +77299,10 @@
    "Translated": "使用小型本地 AI 模型或你自己的 API 密钥翻译玩家聊天（说话、小队、部队、跨服通讯贝、悄悄话等），并提供回复框用于反向翻译。包含日文和中文 FFXIV 术语表以及口语化语气选项。",
    "Source": "ai"
   },
-  "Repo": "https://raw.githubusercontent.com/arikirino/Babel/main/repo.json",
+  "Repo": "https://raw.githubusercontent.com/arikirino/Noirons/main/repo.json",
   "Author": "ari",
   "Icon": "https://raw.githubusercontent.com/arikirino/Babel/main/assets/icon.png",
-  "Updated": 1798461183,
+  "Updated": 1798658312,
   "ApiLevel": 15
  },
  "TerrainFeet": {
@@ -77435,7 +77441,7 @@
   "Repo": "https://raw.githubusercontent.com/K1r0h/SimGym/main/pluginmaster.json",
   "Author": "K1r0h, based on AnoMech by Anomek",
   "Icon": "https://raw.githubusercontent.com/K1r0h/SimGym/main/images/icon.png",
-  "Updated": 1798493644,
+  "Updated": 1798595525,
   "ApiLevel": 15
  },
  "SecondScreen": {
@@ -77470,7 +77476,7 @@
  },
  "PowderGif": {
   "Name": {
-   "Original": "粉末"
+   "Original": "Powder · 粉末"
   },
   "Punchline": {
    "Original": "图片与动图特效 / Powder · Image and animation effects",
@@ -77485,7 +77491,7 @@
   "Repo": "https://raw.githubusercontent.com/LLDDDDd1/FFXIV-Powder/main/repo.json",
   "Author": "LLDDDDd1",
   "Icon": "https://raw.githubusercontent.com/LLDDDDd1/FFXIV-Powder/main/icon.png",
-  "Updated": 1798556059,
+  "Updated": 1798609862,
   "ApiLevel": 15
  },
  "GlamourLens": {
@@ -77590,7 +77596,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/Senchi-2020/GPoseCam/main/repo.json",
   "Author": "Senchi-2020",
-  "Updated": 1798541677,
+  "Updated": 1798629468,
   "ApiLevel": 15
  },
  "GPoseCam": {
@@ -77601,7 +77607,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/Senchi-2020/GPoseCam/main/repo.json",
   "Author": "Senchi-2020",
-  "Updated": 1798556565,
+  "Updated": 1798648196,
   "ApiLevel": 15
  },
  "NameSwap": {
@@ -77634,7 +77640,7 @@
   "Repo": "https://raw.githubusercontent.com/priestkos/PlogonYes/main/pluginmaster.json",
   "Author": "PriestKos",
   "Icon": "https://raw.githubusercontent.com/priestkos/MapParty14/main/images/icon.png",
-  "Updated": 1798474476,
+  "Updated": 1798655349,
   "ApiLevel": 15
  },
  "HotbarCopyCharSync": {
@@ -77656,7 +77662,7 @@
   "Repo": "https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/repo.json",
   "Author": "R3BLY5",
   "Icon": "https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/icon.png",
-  "Updated": 1798569837,
+  "Updated": 1798587799,
   "ApiLevel": 15
  },
  "MarketTools": {
@@ -77795,7 +77801,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/nirjiang/MiniTools/main/pluginmaster.json",
   "Author": "Nir",
-  "Updated": 1798562832,
+  "Updated": 1798643879,
   "ApiLevel": 15
  },
  "OishiiNanaCustomizeTriple": {
@@ -77807,7 +77813,7 @@
   "Repo": "https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/docs/repo.json",
   "Author": "Luci、Risa 及贡献者 · Oishii Nana 中文整合",
   "Icon": "https://oishii-nana.github.io/oishii-nana/CustomizeTriple-black-v1.png",
-  "Updated": 1798306599,
+  "Updated": 1798625942,
   "ApiLevel": 15
  },
  "SnapshotCheck": {
@@ -77904,7 +77910,7 @@
   "Repo": "https://raw.githubusercontent.com/worstgirlusagi/GlitterTag/main/repo.json",
   "Author": "Usagi & Miku",
   "Icon": "https://raw.githubusercontent.com/worstgirlusagi/GlitterTag/main/images/icon.png",
-  "Updated": 1798548647,
+  "Updated": 1798608541,
   "ApiLevel": 15
  },
  "DamageWave": {
@@ -77926,7 +77932,7 @@
   "Repo": "https://raw.githubusercontent.com/xozpLe4f/DamageWave/main/repo.json",
   "Author": "xozpLe4f",
   "Icon": "https://raw.githubusercontent.com/xozpLe4f/DamageWave/main/images/icon.png",
-  "Updated": 1798380876,
+  "Updated": 1798631345,
   "ApiLevel": 15
  },
  "HDILOM": {
@@ -78011,7 +78017,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/benji1881/dalamud-plugins/main/repo.json",
   "Author": "Benji",
-  "Updated": 1798562348,
+  "Updated": 1798641272,
   "ApiLevel": 15
  },
  "IslandSteward": {
@@ -78065,7 +78071,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/HarunaAna/DalamudPlugins/main/pluginmaster.json",
   "Author": "HarunaAya, Gemini",
-  "Updated": 1798542842,
+  "Updated": 1798647495,
   "ApiLevel": 15
  },
  "AutoUndercut": {
@@ -78087,7 +78093,7 @@
   "Repo": "https://raw.githubusercontent.com/ais-ww/AutoUndercut/main/repo.json",
   "Author": "Ais",
   "Icon": "https://raw.githubusercontent.com/ais-ww/AutoUndercut/main/images/icon.png",
-  "Updated": 1798465724,
+  "Updated": 1798637767,
   "ApiLevel": 15
  },
  "PFPinger": {
@@ -78109,7 +78115,7 @@
   "Repo": "https://raw.githubusercontent.com/ais-ww/PFPinger/main/repo.json",
   "Author": "Ais",
   "Icon": "https://raw.githubusercontent.com/ais-ww/PFPinger/main/images/icon.png",
-  "Updated": 1798388968,
+  "Updated": 1798638550,
   "ApiLevel": 15
  },
  "MitReminder": {
@@ -78152,7 +78158,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/juush/wardrobe-bridge/main/repo.json",
   "Author": "Wardrobe",
-  "Updated": 1798524993,
+  "Updated": 1798619105,
   "ApiLevel": 15
  },
  "FashionReportPlanner": {
@@ -78230,14 +78236,14 @@
    "Source": "ai"
   },
   "Description": {
-   "Original": "Requires Daily Routines. Open /drenglish to manage English translations. Optional online translation sends missing text to MyMemory and can fall back to local LibreTranslate. Changelog support is experimental. Disable any dev copy before installing.",
-   "Translated": "需要 Daily Routines。使用 /drenglish 管理英文翻译。可选的在线翻译会将缺失文本发送至 MyMemory，并可回退到本地 LibreTranslate。更新日志支持为实验性功能。安装前请禁用任何开发副本。",
+   "Original": "Requires Daily Routines. Open /drenglish to manage English translations. Optional online translation sends missing text to MyMemory and can fall back to local LibreTranslate. Changelog support is experimental. Disable any dev copy before installing.\n\nAdd the shared repository once in /xlsettings → Experimental → Custom Plugin Repositories:\nhttps://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json\nClick +, then Save and Close. In /xlplugins, search for Daily Routines English Toolkit and click Install.",
+   "Translated": "需要 Daily Routines。打开 /drenglish 管理英文翻译。可选的在线翻译会将缺失文本发送到 MyMemory，并可回退到本地 LibreTranslate。更新日志支持为实验性功能。安装前请禁用任何开发副本。\n\n在 /xlsettings → Experimental → Custom Plugin Repositories 中添加一次共享仓库：\nhttps://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json\n点击 +，然后点击 Save and Close。在 /xlplugins 中搜索 Daily Routines English Toolkit 并点击 Install。",
    "Source": "ai"
   },
-  "Repo": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/repo.json",
+  "Repo": "https://raw.githubusercontent.com/SharkCookie17/DalamudPlugins/main/repo.json",
   "Author": "Shark Cookie",
   "Icon": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/images/DrEnglishBridge-3.5.0.1.png",
-  "Updated": 1798344343,
+  "Updated": 1798614460,
   "ApiLevel": 15
  },
  "SyncExamine": {
@@ -78252,14 +78258,14 @@
    "Source": "ai"
   },
   "Description": {
-   "Original": "Switch between vanilla and modded appearances with the wizard hat in Examine. Pick a Penumbra collection for each login preview and save your in-game look. Open /glamourlens for settings. Synced previews require PlayerSync.",
-   "Translated": "在观察中使用巫师帽在原生外观与模组外观之间切换。为每次登录预览选择一个 Penumbra 收藏，并保存你的游戏内外观。使用 /glamourlens 打开设置。同步预览需要 PlayerSync。",
+   "Original": "Switch between vanilla and modded appearances with the wizard hat in Examine. Pick a Penumbra collection for each login preview and save your in-game look. Open /glamourlens for settings. Synced previews require PlayerSync.\n\nAdd the shared repository once in /xlsettings → Experimental → Custom Plugin Repositories:\nhttps://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json\nClick +, then Save and Close. In /xlplugins, search for Glamour Lens and click Install.",
+   "Translated": "在 Examine 中使用巫师帽在原生外观和模组外观之间切换。为每次登录预览选择一个 Penumbra 收藏，并保存你的游戏内外观。打开 /glamourlens 进行设置。同步预览需要 PlayerSync。\n\n在 /xlsettings → Experimental → Custom Plugin Repositories 中添加一次共享仓库：\nhttps://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json\n点击 +，然后点击 Save and Close。在 /xlplugins 中搜索 Glamour Lens 并点击 Install。",
    "Source": "ai"
   },
-  "Repo": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/repo.json",
+  "Repo": "https://raw.githubusercontent.com/SharkCookie17/DalamudPlugins/main/repo.json",
   "Author": "Shark Cookie",
   "Icon": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/images/SyncExamine-1.0.1.1.png",
-  "Updated": 1798344349,
+  "Updated": 1798614466,
   "ApiLevel": 15
  },
  "FormaZh": {
@@ -78268,7 +78274,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/Shiyuan-Luo/Forma-zh/main/repo.json",
   "Author": "Coasted-create 及 contributors（原作者）· 简体中文汉化",
-  "Updated": 1798437730,
+  "Updated": 1798635205,
   "ApiLevel": 15
  },
  "EorzeaFishAlarm": {
@@ -78311,8 +78317,8 @@
   },
   "Repo": "https://raw.githubusercontent.com/neurogl1tch/ReNamer/main/repo.json",
   "Author": "neurogl1tch",
-  "Icon": "https://raw.githubusercontent.com/neurogl1tch/ReNamer/main/icon.png",
-  "Updated": 1798564333,
+  "Icon": "https://cdn.jsdelivr.net/gh/neurogl1tch/ReNamer@v1.4.5/icon.png",
+  "Updated": 1798578935,
   "ApiLevel": 15
  },
  "DesignDyes": {
@@ -78497,7 +78503,7 @@
   "Repo": "https://raw.githubusercontent.com/xozpLe4f/DebuffBand/main/repo.json",
   "Author": "xozpLe4f",
   "Icon": "https://raw.githubusercontent.com/xozpLe4f/DebuffBand/main/images/icon.png",
-  "Updated": 1798424323,
+  "Updated": 1798631382,
   "ApiLevel": 15
  },
  "NearTarget": {
@@ -78571,7 +78577,7 @@
   "Repo": "https://raw.githubusercontent.com/hdwy001/SyncFlow-Mod/main/pluginmaster.json",
   "Author": "SyncFlow (Mod by hdwy001)",
   "Icon": "https://raw.githubusercontent.com/hdwy001/SyncFlow-Mod/main/assets/icon.png",
-  "Updated": 1798464217,
+  "Updated": 1798645958,
   "ApiLevel": 15
  },
  "Cadence": {
@@ -78719,7 +78725,7 @@
   "Repo": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/repo.json",
   "Author": "Kaede",
   "Icon": "https://raw.githubusercontent.com/CafeKaede/third-eye/main/icon.png",
-  "Updated": 1798556650,
+  "Updated": 1798648755,
   "ApiLevel": 15
  },
  "HybridCameraToggle": {
@@ -78917,7 +78923,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/Nainaiowo/project-afterglow/main/repo.json",
   "Author": "Nainaiowo",
-  "Updated": 1798536779,
+  "Updated": 1798636900,
   "ApiLevel": 15
  },
  "RotatieHulp": {
@@ -79080,8 +79086,8 @@
   },
   "Repo": "https://raw.githubusercontent.com/Senchi-2020/GPoseCam/main/repo.json",
   "Author": "Senchi-2020",
-  "Icon": "https://cdn.jsdelivr.net/gh/Senchi-2020/GPoseCam@rel-20261229-230241/plugins/EorzeaArcade/icon.png",
-  "Updated": 1798556572,
+  "Icon": "https://cdn.jsdelivr.net/gh/Senchi-2020/GPoseCam@rel-20261231-002953/plugins/EorzeaArcade/icon.png",
+  "Updated": 1798648199,
   "ApiLevel": 15
  },
  "XIVChatBridge": {
@@ -79103,7 +79109,7 @@
   "Repo": "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json",
   "Author": "ShadowsearFF",
   "Icon": "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/images/icon.png",
-  "Updated": 1798552080,
+  "Updated": 1798640018,
   "ApiLevel": 15
  },
  "MitAxis": {
@@ -79366,7 +79372,7 @@
   "Repo": "https://raw.githubusercontent.com/xozpLe4f/CountdownFlare/main/repo.json",
   "Author": "xozpLe4f",
   "Icon": "https://raw.githubusercontent.com/xozpLe4f/CountdownFlare/main/images/icon.png",
-  "Updated": 1798450543,
+  "Updated": 1798631377,
   "ApiLevel": 15
  },
  "Calyx.Dalamud": {
@@ -79376,7 +79382,7 @@
   "Repo": "https://raw.githubusercontent.com/YYastral/DalamudPlugins/main/pluginmaster.json",
   "Author": "YYastral",
   "Icon": "https://raw.githubusercontent.com/YYastral/DalamudPlugins/main/icons/Calyx.Dalamud.png",
-  "Updated": 1798484925,
+  "Updated": 1798618263,
   "ApiLevel": 15
  },
  "NightgridGP": {
@@ -79391,14 +79397,14 @@
    "Source": "ai"
   },
   "Description": {
-   "Original": "A racing game in a window of its own: eighteen cars of our own on four hover roads through the real Solution Nine, with real driving or arcade, six sets of spells, crashes, a garage full of parts and upgrades, your name on the plates and the tyres, side roads, a cup, a knockout of 32, a race in which the city fights back, and a whole city of streets with traffic to race through your own way. Open it with /nightgrid. While its window is in front, the keys and the controller drive the car; click anywhere else and they belong to your character again. In the garage your own character can become the driver, just as it stands in the game. Alone it runs only on this computer and sends nothing; only the page Multiplayer asks which of your friends' rooms are open. For a race with friends one of you opens a room and gives the others its code; the computers then talk directly to each other, and to a public message board only for finding each other. Friends you add see there, locked for everybody else, whether your room is open. They get a small copy of the driver you chose.",
-   "Translated": "一款独立窗口的赛车游戏：十八辆自创赛车行驶在穿过真实九号解决方案的四条悬浮道路上，支持真实驾驶或街机模式、六套法术、碰撞、装满零件与升级的车库、车牌和轮胎上印有你的名字、支路、杯赛、32强淘汰赛、一场城市会反击的比赛，以及一整座带交通的街道城市，让你按自己的方式竞速。用 /nightgrid 打开。当它的窗口位于前台时，按键和手柄控制赛车；点击其他任何地方，它们就重新归你的角色控制。在车库中，你自己的角色可以成为车手，就像它在游戏中站立的样子。单独运行时只在这台电脑上运行且不发送任何内容；只有多人游戏页面会询问你的哪些好友房间开放。与好友比赛时，你们中一人开房并把代码给其他人；电脑之间随后直接通信，仅为了互相找到对方才使用公共留言板。你添加的好友可以在那里看到你的房间是否开放，其他人则看不到。他们会得到你所选车手的一个小副本。",
+   "Original": "A racing game in a window of its own: eighteen cars of our own on four hover roads through the real Solution Nine, with real driving or arcade, six sets of spells, crashes, a garage full of parts and upgrades, your name on the plates and the tyres, side roads, a cup, a knockout of 32, and a race in which the city fights back. Open it with /nightgrid. While its window is in front, the keys and the controller drive the car; click anywhere else and they belong to your character again. In the garage your own character can become the driver, just as it stands in the game. Alone it runs only on this computer and sends nothing; only the page Multiplayer asks which of your friends' rooms are open. For a race with friends one of you opens a room and gives the others its code; the computers then talk directly to each other, and to a public message board only for finding each other. Friends you add see there, locked for everybody else, whether your room is open. They get a small copy of the driver you chose.",
+   "Translated": "一款独立窗口的竞速游戏：十八辆自制赛车行驶在穿过真实九号解决方案的四条悬浮赛道上，支持真实驾驶或街机模式、六套法术、碰撞、装满零件和升级的车库、印有你名字的车牌和轮胎、支路、杯赛、32 人淘汰赛，以及一场城市会反击的比赛。使用 /nightgrid 打开。当其窗口位于前台时，按键和手柄用于驾驶赛车；点击其他任何位置，它们便重新归你的角色控制。在车库中，你自己的角色可以成为车手，就像它在游戏中的样子。单人模式下它仅在本机运行且不发送任何内容；只有多人游戏页面会询问你的哪些好友房间处于开放状态。与好友竞速时，其中一人开设房间并将代码给其他人；各台电脑随后直接相互通信，仅在寻找彼此时使用公共留言板。你添加的好友可以在那里看到你的房间是否开放，其他人则无法看到。他们会获得你所选车手的一个小型副本。",
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/Zenith-Nyx/plugins/main/repo.json",
   "Author": "Zenith",
   "Icon": "https://raw.githubusercontent.com/Zenith-Nyx/plugins/main/NightgridGP/icon.png",
-  "Updated": 1798559927,
+  "Updated": 1798633582,
   "ApiLevel": 15
  },
  "AnimusGuide": {
@@ -79420,7 +79426,7 @@
   "Repo": "https://raw.githubusercontent.com/Suuria/suuria.github.io/master/pluginmaster.json",
   "Author": "Suuria",
   "Icon": "https://suuria.github.io/plugins/AnimusGuide/icon.png",
-  "Updated": 1798489333,
+  "Updated": 1798664992,
   "ApiLevel": 15
  },
  "GiveMeYourLog": {
@@ -79443,7 +79449,7 @@
   "Repo": "https://github.com/extrant/DalamudPlugins/raw/main/pluginmaster.json",
   "Author": "Siren",
   "Icon": "https://raw.githubusercontent.com/extrant/SirenCraft/main/plugin/icon.png",
-  "Updated": 1798554341,
+  "Updated": 1798657386,
   "ApiLevel": 15
  },
  "BackgroundSaver": {
@@ -79453,7 +79459,7 @@
   "Repo": "https://raw.githubusercontent.com/Forensax/DalamudPlugins/main/pluginmaster.json",
   "Author": "Forensax",
   "Icon": "https://raw.githubusercontent.com/Forensax/DalamudPlugins/main/plugins/BackgroundSaver/icon.png",
-  "Updated": 1798549843,
+  "Updated": 1798614197,
   "ApiLevel": 15
  },
  "UndeFATEable": {
@@ -79475,7 +79481,7 @@
   "Repo": "https://raw.githubusercontent.com/GitHixy/GitHixy-CustomRepo-FFXIV/main/repo.json",
   "Author": "GitHixy",
   "Icon": "https://raw.githubusercontent.com/GitHixy/UndeFATEable/main/icon.png",
-  "Updated": 1798557607,
+  "Updated": 1798571787,
   "ApiLevel": 15
  },
  "DutyWardrobe": {
@@ -79527,7 +79533,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/bloooowfish/MyPluginMaster/main/repo.json",
   "Author": "bloooowfish",
-  "Updated": 1798566971,
+  "Updated": 1798614111,
   "ApiLevel": 15
  },
  "FlipScan": {
@@ -79564,14 +79570,14 @@
    "Source": "ai"
   },
   "Description": {
-   "Original": "Goes through your retainers one by one, checks current market listings in-game, and undercuts the lowest competitor price by a small margin. Skips items when the new price would drop too aggressively, fall below a minimum, or when you are already the cheapest seller.",
-   "Translated": "逐个检查你的雇员，在游戏内查看当前市场挂单，并以小幅差价压过最低竞争对手价格。如果新价格降幅过大、低于最低价，或你已经是价格最低的卖家，则跳过该物品。",
+   "Original": "Goes through your retainers one by one, checks current market listings in-game, and undercuts the lowest competitor price by a small margin. Skips items when the new price would drop too aggressively, fall below a minimum, or when you are already the cheapest seller. Optional auto-repeat with a persisted schedule, skips retainers with nothing on the market board, and yields to AutoRetainer around venture completions.",
+   "Translated": "逐个检查你的雇员，在游戏内查看当前市场挂单，并以小幅差价压低最低竞争对手价格。如果新价格降幅过大、低于最低值，或你已是最低价卖家，则跳过该物品。可选自动重复并保存计划，跳过市场板上没有物品的雇员，并在雇员探索完成前后让位于 AutoRetainer。",
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/cheebers-plogs/DalamudRepo/main/repo.json",
   "Author": "cheebers",
   "Icon": "https://raw.githubusercontent.com/cheebers-plogs/RetainerPriceAdjuster/main/icon.png",
-  "Updated": 1798558885,
+  "Updated": 1798621725,
   "ApiLevel": 15
  },
  "TomestoneProfit": {
@@ -79812,13 +79818,13 @@
    "Source": "ai"
   },
   "Description": {
-   "Original": "Adds random holes, slashes and claw marks to your character's gear as you lose health or durability, showing whichever body you have installed underneath, until the gear is destroyed. Needs Penumbra. Players paired with you in Lightless Sync or Sundouleia can see it too.",
-   "Translated": "随着生命值或耐久度下降，为你的角色装备添加随机的破洞、裂口和爪痕，露出你安装的任意身体模组，直到装备被摧毁。需要 Penumbra。与你配对在 Lightless Sync 或 Sundouleia 中的玩家也能看到。",
+   "Original": "Adds random holes, slashes and claw marks to your character's gear as you lose health or durability, showing whichever body you have installed underneath, until the gear is destroyed. Torn gloves and boots show the sleeves and trousers inside them. Draw your own tears, or sew them up in a small game that makes your gear stronger. Can be set for everyone, for roles and for single jobs. Needs Penumbra. Players paired with you in Lightless Sync or Sundouleia can see it too.",
+   "Translated": "随着生命值或耐久度降低，为你的角色装备添加随机破洞、裂口和爪痕，露出你安装的任意身体，直到装备被破坏。撕裂的手套和靴子会露出里面的袖子和裤子。你可以自己绘制撕裂痕迹，或通过一个小游戏将其缝补，使装备更强。可设置为对所有人、按职能和按单个职业生效。需要 Penumbra。在 Lightless Sync 或 Sundouleia 中与你配对的玩家也能看到。",
    "Source": "ai"
   },
   "Repo": "https://raw.githubusercontent.com/SkulledRabbit/ClothingDamage/main/repo.json",
   "Author": "SkulledRabbit",
-  "Updated": 1798483597,
+  "Updated": 1798652316,
   "ApiLevel": 15
  },
  "OwnedLoot": {
@@ -79893,7 +79899,7 @@
   },
   "Repo": "https://raw.githubusercontent.com/MinamiHashiRun0/PerigeeCN/main/pluginmaster.json",
   "Author": "PerigeeCN",
-  "Updated": 1798505212,
+  "Updated": 1798579738,
   "ApiLevel": 15
  },
  "Aetherfolio": {
@@ -79902,8 +79908,8 @@
   },
   "Repo": "https://raw.githubusercontent.com/plumrain-io/dalamud-repo/main/public/cn/pluginmaster.json",
   "Author": "Plumrain.io",
-  "Icon": "https://raw.githubusercontent.com/plumrain-io/Aetherfolio/7d1c958efb602976f104b210e9399cadf2024c41/src/Aetherfolio/Resources/icon.png",
-  "Updated": 1798554377,
+  "Icon": "https://raw.githubusercontent.com/plumrain-io/Aetherfolio/2622b9c5bb4b7a9860fa85eef397520e8e590b5d/src/Aetherfolio/Resources/icon.png",
+  "Updated": 1798639770,
   "ApiLevel": 15
  },
  "UmbraInspector": {
@@ -80010,7 +80016,7 @@
   "Repo": "https://raw.githubusercontent.com/Zenith-Nyx/Zen-Salon/main/repo.json",
   "Author": "Zenith",
   "Icon": "https://raw.githubusercontent.com/Zenith-Nyx/Zen-Salon/main/ZenSalon/icon.png",
-  "Updated": 1798556683,
+  "Updated": 1798646610,
   "ApiLevel": 15
  },
  "CurrencyTrackerReborn": {
@@ -80032,7 +80038,935 @@
   "Repo": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/pluginmaster.json",
   "Author": "nxships",
   "Icon": "https://raw.githubusercontent.com/NexusFFXIV/CurrencyTrackerReborn/main/CurrencyTrackerReborn.Plugin/images/icon.png",
-  "Updated": 1798582906,
+  "Updated": 1798608411,
+  "ApiLevel": 15
+ },
+ "SubLogistics": {
+  "Name": {
+   "Original": "潛艦後勤系統"
+  },
+  "Repo": "https://raw.githubusercontent.com/GuoziLab/DalamudPlugins/main/pluginmaster.json",
+  "Author": "YangGuozi",
+  "Updated": 1798659165,
+  "ApiLevel": 15
+ },
+ "Kithlight": {
+  "Name": {
+   "Original": "Kithlight",
+   "Translated": "Kithlight",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Befriend, raise and battle original creatures in the FFXIV world.",
+   "Translated": "在 FFXIV 世界中结交、培育并战斗原创生物。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Type /kith and FFXIV becomes Kithlight, an original creature-collecting game. Wild kith roam the real zones, rival Keepers wait on the roads, and eight Elders guard the old aetherytes. You play as your own character, and can meet, duel and trade with other players who have it switched on.",
+   "Translated": "输入 /kith，FFXIV 就会变成 Kithlight，一款原创生物收集游戏。野生 kith 游荡在真实区域中，敌对 Keeper 守在道路上，八位 Elder 守护着古老的以太之光。你以自己的角色身份游玩，并可与开启该功能的其他玩家相遇、决斗和交易。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/ImTheFakeOne/Kithlight/main/repo.json",
+  "Author": "ImTheFakeOne",
+  "Icon": "https://raw.githubusercontent.com/ImTheFakeOne/Kithlight/main/images/icon.png",
+  "Updated": 1798653841,
+  "ApiLevel": 15
+ },
+ "DmuAutoPilot": {
+  "Name": {
+   "Original": "DmuAutoPilot",
+   "Translated": "DmuAutoPilot",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/is5ueee/dmu-autopilot/main/pluginmaster.json",
+  "Author": "is5ueee",
+  "Updated": 1798618935,
+  "ApiLevel": 15
+ },
+ "JunkAway": {
+  "Name": {
+   "Original": "JunkAway",
+   "Translated": "JunkAway",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Sell, list, toss and organize your inventory without losing anything you care about.",
+   "Translated": "出售、上架、丢弃并整理你的背包，同时不会丢失任何你在意的东西。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "An all-in-one inventory cleaner and organizer.\n\n- Sells junk to vendors, lists valuables on the market board through your retainers, and discards true trash.\n- Trades spare gear for company seals or desynthesizes it.\n- Compares vendor value with live market prices for your home world.\n- Never touches gear set items, equipped gear, or anything you have locked, and warns about items you probably want to keep.\n- Organizes your bags and armoury chest by job, food, materia, materials and more, and stores duplicates in your saddlebag or with your retainers.\n\nThis version is new and has not been tested in the running game yet. It starts in practice mode, which only shows what it would do. Try each feature with something cheap first.",
+   "Translated": "一体化背包清理与整理工具。\n\n- 将垃圾卖给商人，通过雇员将贵重物品上架市场板，并丢弃真正的废品。\n- 将多余装备兑换为军票或进行精制。\n- 将商人收购价与所在服务器的实时市场价格进行比较。\n- 绝不触碰套装物品、已装备物品或任何你锁定的物品，并对你可能想保留的物品发出警告。\n- 按职业、食物、魔晶石、材料等整理背包和兵装库，并将重复物品存入鞍囊或交给雇员。\n\n此版本较新，尚未在运行中的游戏里测试过。它默认以练习模式启动，只显示它会做什么。请先用便宜的东西尝试各项功能。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Droxous/Aethervault/main/repo.json",
+  "Author": "Droxous",
+  "Icon": "https://raw.githubusercontent.com/Droxous/JunkAway/5d6ecf2b52fd502443b6eeec2f0941a5b6c33e95/JunkAway/images/icon.png",
+  "Updated": 1798657860,
+  "ApiLevel": 15
+ },
+ "Tireless": {
+  "Name": {
+   "Original": "Tireless",
+   "Translated": "Tireless",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Does quests, dungeons and daily activities for you, and keeps going when something fails.",
+   "Translated": "为你完成任务、副本和日常活动，并在出错时继续运行。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Plays through quests, dungeons, allied society dailies, custom deliveries, FATEs and hunt bills for you, one after another, in the order you plan.\n\nBuilt to run unattended: when it can't get somewhere it tries other ways, does the step again, skips a quest that keeps failing and comes back to it later. The run log shows what happened while you were away.\n\nType /tireless to open it (/qst works too).\n\nTireless is a fork of Questionable (https://github.com/PunishXIV/Questionable) and uses its quest paths. Please report problems with Tireless on its own page, not to the authors of Questionable. Turn Questionable off while you use Tireless.\n\nRequired plugins: Tireless Navigation, TextAdvance\nRecommended for combat: Boss Mod\nNeeded for dungeons: AutoDuty",
+   "Translated": "按你规划的顺序，依次为你完成剧情任务、副本、友好部族日常、定制交付、FATE 和狩猎通缉令。\n\n专为无人值守运行而设计：无法到达某处时会尝试其他方式，重新执行该步骤，跳过持续失败的任务并在之后回来处理。运行日志会显示你离开期间发生了什么。\n\n输入 /tireless 打开（/qst 也可用）。\n\n体力消耗无效是 Questionable（https://github.com/PunishXIV/Questionable）的分支，并使用其任务路径。请在本插件自己的页面报告体力消耗无效的问题，不要报告给 Questionable 的作者。使用体力消耗无效时请关闭 Questionable。\n\n必需插件：Tireless Navigation、TextAdvance\n战斗推荐：Boss Mod\n副本需要：AutoDuty",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Droxous/Aethervault/main/repo.json",
+  "Author": "Droxous, based on Questionable by the Puni.sh Quest Squad",
+  "Updated": 1798659101,
+  "ApiLevel": 15
+ },
+ "TirelessBoss": {
+  "Name": {
+   "Original": "Tireless Boss",
+   "Translated": "Tireless Boss",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Everything Boss Mod does, and it gets you out of the circle.",
+   "Translated": "Boss Mod 能做的一切，还能让你走出圈外。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Boss fight radar, rotations, cooldown plans and automatic movement, based on Boss Mod.\n\nOn top of that it watches how long you have until a mechanic hits. While you run from one, it holds everything that would turn you back to the boss or root you, on every job, and starts attacking again the moment you are safe. It steps out of the circle when time runs out and back in afterwards, learns the shapes of unknown attacks, warns about head markers and tells you what killed you.",
+   "Translated": "基于 Boss Mod 的 Boss 战雷达、循环、冷却规划和自动移动。\n\n除此之外，它还会监视距离机制命中还剩多少时间。当你躲避某个机制时，它会在所有职业上暂停一切会让你转向 Boss 或定身的动作，并在你安全的那一刻立即重新开始攻击。时间耗尽时它会走出圈外，之后再走回来，学习未知攻击的形状，对头部标记发出警告，并告诉你是什么杀死了你。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Droxous/Aethervault/main/repo.json",
+  "Author": "Droxous, based on Boss Mod by veyn, xan and contributors",
+  "Icon": "https://github.com/Droxous/TirelessBoss/releases/latest/download/icon.png",
+  "Updated": 1798659104,
+  "ApiLevel": 15
+ },
+ "TirelessCombat": {
+  "Name": {
+   "Original": "Tireless Combat",
+   "Translated": "Tireless Combat",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Fights for you: attacks, healing and defensive skills, for every combat job.",
+   "Translated": "为你战斗：攻击、治疗和防御技能，适用于所有战斗职业。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Fights for you, or puts a whole rotation on one button.\n\n- Every combat job, the base classes and the limited jobs.\n- Picks enemies by role, fights back, and never pulls more unless you allow it.\n- Automatic, one button, or only suggestions.\n- Works with Tireless Boss, which moves the character and knows the mechanics.\n- Tireless and Tireless Duty can use it for their fights.\n\nThe rotations started from Wrath Combo by Team Wrath.\n\nThis version is new and has not been tested in the running game yet. Start at a training dummy.",
+   "Translated": "为你战斗，或将整套循环绑定到一个按键上。\n\n- 所有战斗职业、基础职业和限定职业。\n- 按职能选择敌人，进行反击，除非你允许，否则绝不额外拉怪。\n- 自动、单键或仅提示。\n- 与 Tireless Boss 配合使用，后者负责移动角色并了解机制。\n- 体力消耗无效和 Tireless Duty 可在其战斗中使用它。\n\n循环源自 Team Wrath 的 Wrath Combo。\n\n此版本较新，尚未在运行中的游戏里测试过。请先在训练木桩上开始。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Droxous/Aethervault/main/repo.json",
+  "Author": "Droxous",
+  "Icon": "https://raw.githubusercontent.com/Droxous/TirelessCombat/14e4c01e925421a17748af0024a30cb5115b9871/TirelessCombat/images/icon.png",
+  "Updated": 1798639522,
+  "ApiLevel": 15
+ },
+ "TirelessDuty": {
+  "Name": {
+   "Original": "Tireless Duty",
+   "Translated": "Tireless Duty",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Queues for dungeons, trials, raids and roulettes, and plays them with NPCs or real parties.",
+   "Translated": "自动排队进入迷宫、讨伐战、大型任务和随机任务，并与NPC或真实队伍一同游玩。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Goes through your duties: with NPCs, with an unrestricted party, with several of your own characters, or with other players through the Duty Finder.\n\n- Queues for duties and roulettes, checks what comes up and accepts it.\n- Plays dungeons along a path, follows the tank in real parties, and learns the path while it does.\n- Works through a list of duties, or all of today's roulette bonuses, and stops when you want.\n- Trust, squadrons, variant dungeons, the Hall of the Novice and the Crucible of the Unbroken.\n- Repairs, gear, materia, desynthesis, deliveries, retainers and more in between.\n- Walks with Tireless Navigation, runs duties for Tireless, and lets JunkAway tidy up in between.\n\nThis version is new and has not been tested in the running game yet. Stay with it, and start with Duty Support.",
+   "Translated": "自动完成你的任务：与NPC、无限制队伍、你自己的多个角色，或通过任务搜索器与其他玩家一起。\n\n- 为任务和随机任务排队，检查出现的内容并接受。\n- 沿路径游玩迷宫，在真实队伍中跟随坦克，并在过程中学习路径。\n- 按任务列表或今日所有随机任务奖励依次完成，并可在你希望时停止。\n- 亲信战友、 squadron、多变迷宫、初学者学堂和斗兽奇弈。\n- 期间进行修理、装备、魔晶石、精制、交付、雇员等。\n- 使用 Tireless Navigation 行走，为体力消耗无效执行任务，并让 JunkAway 在期间整理。\n\n此版本是新的，尚未在运行中的游戏里测试。请保持使用，并从任务支援开始。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Droxous/Aethervault/main/repo.json",
+  "Author": "Droxous",
+  "Icon": "https://raw.githubusercontent.com/Droxous/TirelessDuty/1fb22b2e613d029c69e4c978a20d390dcc97af8e/TirelessDuty/images/icon.png",
+  "Updated": 1798659106,
+  "ApiLevel": 15
+ },
+ "TirelessNavigation": {
+  "Name": {
+   "Original": "Tireless Navigation",
+   "Translated": "Tireless Navigation",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Navigation that gets itself unstuck, made for Tireless.",
+   "Translated": "为体力消耗无效打造、可自行脱困的导航。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Takes your character anywhere on foot, mounted or flying, and gets itself unstuck. Type /tln to open it. Based on MappingTheRealm by Knightmore (Puni.sh), which began as a fork of vnavmesh by Andrew Gilewsky (awgil). Other plugins reach it through the same calls as MappingTheRealm, so do not run it together with the original.",
+   "Translated": "以步行、骑乘或飞行方式将你的角色带到任何地方，并能自行脱困。输入 /tln 打开。基于 Knightmore（Puni.sh）的 MappingTheRealm，后者最初是 Andrew Gilewsky（awgil）的 vnavmesh 的分支。其他插件通过与 MappingTheRealm 相同的调用访问它，因此不要与原版同时运行。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Droxous/Aethervault/main/repo.json",
+  "Author": "Droxous, based on MappingTheRealm by Knightmore",
+  "Icon": "https://github.com/Droxous/FFXIV-NAV/releases/latest/download/icon.png",
+  "Updated": 1798659103,
+  "ApiLevel": 15
+ },
+ "TirelessShopper": {
+  "Name": {
+   "Original": "Tireless Shopper",
+   "Translated": "Tireless Shopper",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Buys what you need from the game's vendors, and counts your bags to be sure.",
+   "Translated": "从游戏商人处购买你需要的物品，并清点背包以确保无误。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Finds who sells an item, goes there with Tireless Navigation, buys the right amount and closes the shop again.\n\n- Gil, company seals, tomestones, scrips, hunt currencies, MGP, PvP, bicolor gemstones, Firmament, Cosmocredits, Occult Crescent, and tokens such as those from raids.\n- Uses another currency when the one that another plugin asks for doesn't work out.\n- Shopping lists with a preview of cost, vendors and order.\n- Counts your bags before and after each purchase, so nothing is bought twice.\n- Keeps a minimum of each currency, with an optional limit per trip.\n- Every wait has a time limit, and when it gives up it says why.\n- Buys for Tireless without any setup.\n\nThis version is new and has not been tested in the running game yet. Start with one cheap item for gil.",
+   "Translated": "查找谁出售某物品，使用 Tireless Navigation 前往，购买正确数量并再次关闭商店。\n\n- 金币、军票、诗学神典石、巧手/大地白票、狩猎货币、MGP、PvP、双色宝石、天穹街、宇宙信用点、新月岛，以及来自大型任务等的代币。\n- 当另一个插件要求的货币不适用时，使用另一种货币。\n- 带费用、商人和顺序预览的购物清单。\n- 每次购买前后清点背包，确保不会重复购买。\n- 保留每种货币的最低数量，并可选设置每次行程上限。\n- 每次等待都有时间限制，放弃时会说明原因。\n- 无需设置即可为体力消耗无效购买。\n\n此版本是新的，尚未在运行中的游戏里测试。请先用一件便宜的金币物品开始。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Droxous/Aethervault/main/repo.json",
+  "Author": "Droxous",
+  "Icon": "https://raw.githubusercontent.com/Droxous/TirelessShopper/ece361f4d14b20d64362e7e500a8ba0ad53bb8f3/TirelessShopper/images/icon.png",
+  "Updated": 1798659108,
+  "ApiLevel": 15
+ },
+ "IdlePocket": {
+  "Name": {
+   "Original": "Idle Pocket",
+   "Translated": "Idle Pocket",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Choose your poses and dances, and give them faces.",
+   "Translated": "选择你的姿势和舞蹈，并为它们配上表情。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "See which mod plays each pose and dance, try others before turning them on, and give any of them a face, several faces over time, or no intro. Every change can be undone. Open it with /ip or /idlepocket. Needs Penumbra.",
+   "Translated": "查看每个姿势和舞蹈由哪个模组播放，在启用前尝试其他模组，并为任意模组配上表情、随时间变化的多套表情，或不设置开场。每次更改都可撤销。使用 /ip 或 /idlepocket 打开。需要 Penumbra。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Elawuh/afterglow-plugins/main/repo.json",
+  "Author": "Chocomisu",
+  "Updated": 1798656702,
+  "ApiLevel": 15
+ },
+ "Murmur": {
+  "Name": {
+   "Original": "Murmur",
+   "Translated": "Murmur",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "A small chat window with tabs and popouts.",
+   "Translated": "带标签页和弹出窗口的小型聊天窗口。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Chat window with tabs, popouts, name colours, emoji and chat logs.",
+   "Translated": "带标签页、弹出窗口、名字颜色、表情符号和聊天记录的聊天窗口。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Elawuh/afterglow-plugins/main/repo.json",
+  "Author": "elawuh",
+  "Icon": "https://raw.githubusercontent.com/elawuh/Murmur/main/Murmur/images/icon.png",
+  "Updated": 1798655677,
+  "ApiLevel": 15
+ },
+ "SkinCensorSync": {
+  "Name": {
+   "Original": "Skin Censor Sync",
+   "Translated": "Skin Censor Sync",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Censors your skin, for you and your pairs.",
+   "Translated": "为你和你的配对对象审查皮肤。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Covers your skin with blocks, a blur, any color or shiny latex, whatever you wear. Your face too, if you want, or only your chest, butt, crotch or feet.\n\nNew clothes are covered by themselves, until you take it off. Everything it needs comes with it, and none of your mods are changed: it is a temporary mod of Penumbra. Only you need the plugin. Who is synced with you sees it without.\n\n/scs or /censor opens the window. /scs on, /scs off, /censor on and /censor off do it without.",
+   "Translated": "无论你穿什么，都用方块、模糊、任意颜色或闪亮乳胶覆盖你的皮肤。如果你愿意，也可以覆盖脸部，或只覆盖胸部、臀部、裆部或脚部。\n\n新衣服会自行被覆盖，直到你脱下。所需内容全部自带，且不会更改你的任何模组：它是 Penumbra 的临时模组。只有你需要该插件。与你同步的人无需插件也能看到。\n\n/scs 或 /censor 打开窗口。/scs on、/scs off、/censor on 和 /censor off 可直接执行。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Elawuh/afterglow-plugins/main/repo.json",
+  "Author": "Snom & Chocomisu",
+  "Icon": "https://raw.githubusercontent.com/SnomPaw/SkinCensorSync/main/SkinCensorSync/images/icon.png",
+  "Updated": 1798609304,
+  "ApiLevel": 15
+ },
+ "Spotter": {
+  "Name": {
+   "Original": "Spotter",
+   "Translated": "Spotter",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "See who is around you, and who targets you.",
+   "Translated": "查看你周围的人，以及谁以你为目标。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Lists everyone around you with their sync plugin, points an arrow at whoever you are looking for, and shows who targets you now and who did before.",
+   "Translated": "列出你周围的每个人及其同步插件，用箭头指向你正在寻找的人，并显示当前以及之前谁以你为目标。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Elawuh/afterglow-plugins/main/repo.json",
+  "Author": "Snom",
+  "Icon": "https://raw.githubusercontent.com/SnomPaw/Spotter/main/Spotter/images/icon.png",
+  "Updated": 1798603832,
+  "ApiLevel": 15
+ },
+ "CherryPie": {
+  "Name": {
+   "Original": "Cherry Pie",
+   "Translated": "Cherry Pie",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Radial and grid hotbars for FFXIV.",
+   "Translated": "FFXIV 的径向和网格热键栏。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "A fork of Tischel's TPie with a big performance overhaul, a new floating Grid (Dropdown) layout, redesigned settings with drag-to-reorder and custom fonts/styling, slash-command autocomplete, multiline macros, smoother animations, and one-click TPie import. Lets you summon radial or grid hotbars for Actions, Items, Gear Sets, Macros, Emotes, Commands, and nested menus.",
+   "Translated": "Tischel 的 TPie 的分支，进行了大幅性能优化，新增悬浮网格（下拉）布局，重新设计的设置支持拖动重新排序和自定义字体/样式，支持斜杠命令自动补全、多行宏、更平滑的动画，以及一键导入 TPie。可召唤用于技能、物品、套装、宏、情感动作、命令和嵌套菜单的径向或网格热键栏。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/arikirino/Noirons/main/repo.json",
+  "Author": "ari (forked from Tischel's TPie)",
+  "Icon": "https://raw.githubusercontent.com/arikirino/CherryPie/master/CherryPie/Media/icon.png",
+  "Updated": 1798658314,
+  "ApiLevel": 15
+ },
+ "AetherialEviction": {
+  "Name": {
+   "Original": "Aetherial Eviction",
+   "Translated": "Aetherial Eviction",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Reduce resource pressure across multiple FFXIV clients.",
+   "Translated": "降低多个 FFXIV 客户端的资源压力。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Trims the FFXIV client's memory, stops background rendering, restores window placement, labels character config folders, and automatically logs back in after disconnects. Use /ae to open.",
+   "Translated": "精简 FFXIV 客户端内存，停止后台渲染，恢复窗口位置，标记角色配置文件夹，并在断线后自动重新登录。使用 /ae 打开。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/baanderson40/dalamud_plugins/main/repo.json",
+  "Author": "baanderson40",
+  "Icon": "https://raw.githubusercontent.com/baanderson40/Aetherial-Eviction/main/images/icon.png",
+  "Updated": 1798653788,
+  "ApiLevel": 15
+ },
+ "GatherBuddyEvolved": {
+  "Name": {
+   "Original": "Gather Buddy Evolved",
+   "Translated": "采集伙伴进化版",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Simplify Gathering and Fishing to the extreme.",
+   "Translated": "将群狼大厅和钓鱼简化到极致。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Adds commands that find gathering nodes, fish and their locations by item name, and a UI that tracks special uptimes and weather. It can also gather the items on your lists automatically when those conditions are met. Automated gathering requires NavReborn, vnavmesh or MappingTheRealm.",
+   "Translated": "添加按物品名称查找群狼大厅节点、鱼类及其位置的命令，以及跟踪特殊出现时间和天气的 UI。当条件满足时，它还可以自动采集你列表中的物品。自动采集需要 NavReborn、vnavmesh 或 MappingTheRealm。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/baanderson40/dalamud_plugins/main/repo.json",
+  "Author": "baanderson40",
+  "Icon": "https://raw.githubusercontent.com/baanderson40/GatherBuddyEvolved/main/images/icon.png",
+  "Updated": 1798657122,
+  "ApiLevel": 15
+ },
+ "PlotWatch": {
+  "Name": {
+   "Original": "PlotWatch",
+   "Translated": "PlotWatch",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Track housing lotteries, bids, and available plots.",
+   "Translated": "追踪房屋抽签、竞价和可用地块。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Tracks housing lottery bids and results, shows live plot availability from PaissaDB, and keeps a watchlist of plots. Lifestream is optional for plot travel. Use /plotwatch (or /pw) to open.",
+   "Translated": "追踪房屋抽签竞价和结果，显示来自 PaissaDB 的实时地块可用情况，并维护地块关注列表。Lifestream 可选，用于前往地块。使用 /plotwatch（或 /pw）打开。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/baanderson40/dalamud_plugins/main/repo.json",
+  "Author": "baanderson40",
+  "Icon": "https://raw.githubusercontent.com/baanderson40/PlotWatch/main/images/icon.png",
+  "Updated": 1798652955,
+  "ApiLevel": 15
+ },
+ "RetainerRepricer": {
+  "Name": {
+   "Original": "Retainer Repricer",
+   "Translated": "雇员改价助手",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Retainer market repricing.",
+   "Translated": "雇员市场重新定价。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Automates retainer item listing and repricing by cycling through retainers, reading market prices, and updating listings safely. Includes inventory context menu integration, shared item blocklists and vendor item lists. Optionally runs after AutoRetainer. Use /repricer or /rr to open.",
+   "Translated": "通过轮流切换雇员、读取市场价格并安全更新上架信息，自动完成雇员物品上架和重新定价。包含背包上下文菜单集成、共享物品黑名单和商人物品列表。可选在 AutoRetainer 之后运行。使用 /repricer 或 /rr 打开。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/baanderson40/dalamud_plugins/main/repo.json",
+  "Author": "baanderson40",
+  "Icon": "https://raw.githubusercontent.com/baanderson40/Retainer-Repricer/main/images/icon.png",
+  "Updated": 1798655818,
+  "ApiLevel": 15
+ },
+ "Tradesies": {
+  "Name": {
+   "Original": "Tradesies",
+   "Translated": "Tradesies",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Trade items and gil between your characters.",
+   "Translated": "在你的角色之间交易物品和金币。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "A mule character collects items and gil from your alts, hands them out, or keeps each alt at a set amount, using two game clients on one PC. Requires AutoRetainer (character list), Lifestream (relogs and world travel) and MappingTheRealm (walking). Use /tradesies to open.",
+   "Translated": "一个仓库角色从你的小号收集物品和金币、分发出去，或将每个小号保持在设定数量，使用同一台 PC 上的两个游戏客户端。需要 AutoRetainer（角色列表）、Lifestream（重新登录和跨服旅行）和 MappingTheRealm（行走）。使用 /tradesies 打开。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/baanderson40/dalamud_plugins/main/repo.json",
+  "Author": "baanderson40",
+  "Icon": "https://raw.githubusercontent.com/baanderson40/Tradesies/main/images/icon.png",
+  "Updated": 1798654768,
+  "ApiLevel": 15
+ },
+ "Waitingway": {
+  "Name": {
+   "Original": "Waitingway",
+   "Translated": "Waitingway",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Because something is always almost ready.",
+   "Translated": "因为总有东西快要准备好了。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Tracks useful FFXIV timers and displays them in the server info bar. Supports Ocean Fishing, optional AutoRetainer deployable and retainer data, and custom Local/Eorzea timers with chat, toast and popup notifications. Use /waitingway to open settings.",
+   "Translated": "追踪有用的 FFXIV 计时器并显示在服务器信息栏中。支持出海垂钓、可选的 AutoRetainer 可派遣和雇员数据，以及自定义本地/艾欧泽亚计时器，带聊天、提示和弹窗通知。使用 /waitingway 打开设置。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/baanderson40/dalamud_plugins/main/repo.json",
+  "Author": "baanderson40",
+  "Icon": "https://raw.githubusercontent.com/baanderson40/Waitingway/main/images/icon.png",
+  "Updated": 1798652978,
+  "ApiLevel": 15
+ },
+ "JolieMiroir": {
+  "Name": {
+   "Original": "Jolie-Miroir",
+   "Translated": "Jolie-Miroir",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Change la race de ton personnage, pour tes yeux seulement.",
+   "Translated": "更改你角色的种族，仅对你自己可见。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Affiche ton personnage avec une autre race ou un autre genre. Visible par toi seule, rien n'est envoyé au serveur.",
+   "Translated": "以另一种种族或性别显示你的角色。仅你自己可见，不会向服务器发送任何内容。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/BeauMonsieur35/Jolie-Miroir/main/repo.json",
+  "Author": "BeauMonsieur",
+  "Icon": "https://raw.githubusercontent.com/BeauMonsieur35/Jolie-Miroir/main/icon.png",
+  "Updated": 1798654207,
+  "ApiLevel": 15
+ },
+ "FaloopTracker": {
+  "Name": {
+   "Original": "Faloop S-Rank Tracker",
+   "Translated": "Faloop S怪追踪器",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Faloop S-rank spawns, in-game.",
+   "Translated": "游戏内 Faloop S 级恶名精英刷新。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Posts S-rank spawn/death notifications from faloop.app into FFXIV chat (the same info the Faloop Discord bot sends), with clickable map links and a per-region data-center filter, so you never have to watch Discord. Command: /ftracker",
+   "Translated": "将来自 faloop.app 的 S 级恶名精英刷新/击杀通知发布到 FFXIV 聊天中（与 Faloop Discord 机器人发送的信息相同），带可点击地图链接和按区域数据中心筛选，让你无需再盯着 Discord。命令：/ftracker",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/cheebers-plogs/DalamudRepo/main/repo.json",
+  "Author": "cheebers",
+  "Icon": "https://raw.githubusercontent.com/cheebers-plogs/FaloopTracker/main/icon.png",
+  "Updated": 1798621006,
+  "ApiLevel": 15
+ },
+ "DanceCue": {
+  "Name": {
+   "Original": "DanceCue 舞序"
+  },
+  "Repo": "https://raw.githubusercontent.com/Cooperrrr428/DanceCue-PluginRepo/main/pluginmaster.json",
+  "Author": "Cooperrrr428",
+  "Updated": 1798624724,
+  "ApiLevel": 15
+ },
+ "BozjaKR_NoT": {
+  "Name": {
+   "Original": "보즈야 전선 도우미 KR_NoT",
+   "Translated": "보즈야 전선 도우미 KR_NoT",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "보즈야와 자트노르 돌발 및 비상 교전",
+   "Translated": "博兹雅与扎杜诺尔突发及紧急交战",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "보즈야 전선 도우미 KR 0.6.2의 수정본. 시크족과 재회하다 참여 중 로스트 리플렉트 자동 사용, 리레이저 자동 사용, 우회 5회 실패 시 바로 이동 추가. /bzkr 메인 창 · /bzkr config 설정 · /bzkr stop 중지. 원본 BozjaKR은 끄고 사용하세요.",
+   "Translated": "博兹雅战线助手 KR 0.6.2 的修改版。与希克族重逢期间自动使用失落反射、自动使用复活器、绕路失败 5 次后立即传送。 /bzkr 主窗口 · /bzkr config 设置 · /bzkr stop 停止。请关闭原版 BozjaKR 后使用。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/D-alamud-prt/DalamudPlugins/main/repo.json",
+  "Author": "BozjaKR (수정: D-alamud-prt)",
+  "Icon": "https://raw.githubusercontent.com/D-alamud-prt/DalamudPlugins/main/plugins/BozjaKR_NoT/icon.png",
+  "Updated": 1798584461,
+  "ApiLevel": 15
+ },
+ "RaidRecast": {
+  "Name": {
+   "Original": "RaidRecast",
+   "Translated": "RaidRecast",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Track raid buff, mitigation and healing cooldowns at a glance.",
+   "Translated": "一目了然地跟踪团队增益、减伤和治疗冷却。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Experimental PvE tracker. Use /raidrecast to configure. Timers estimate recast from observed actions.",
+   "Translated": "实验性 PvE 跟踪器。使用 /raidrecast 进行配置。计时器根据观察到的动作估算冷却。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/repo.json",
+  "Author": "RaidRecast",
+  "Updated": 1798659415,
+  "ApiLevel": 15
+ },
+ "BreastSquish": {
+  "Name": {
+   "Original": "BreastSquish",
+   "Translated": "BreastSquish",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Real-time soft-body breast squish for GPose (JP/EN) / GPose向け胸へこみ (/bsquish)",
+   "Translated": "GPose 实时软体胸部挤压 (JP/EN) / GPose向け胸へこみ (/bsquish)",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "GPose 撮影向けのリアルタイム胸軟体衝突・へこみプラグインです。自分の太もも・腕・手（5本指）、近くにいる他キャラの手・腕・脚（2人ポーズ）、手動の押し当て玉との接触に合わせて、胸のへこみ・体積保存の盛り上がり・谷間の押し合い・影やツヤ（法線）をリアルタイムに計算します。裸ボディおよび複数パーツ構成の服（標準胸ボーン j_mune_l/r と IVCS 系 iv_c_mune_l/r 両対応）、同じモデルの 2 人並び分離にも対応しています。",
+   "Translated": "面向 GPose 拍摄的实时胸部软体碰撞与凹陷插件。根据与自己的大腿、手臂、手（5 根手指）、附近其他角色的手、手臂、腿（双人姿势）以及手动按压球的接触，实时计算胸部凹陷、体积守恒的隆起、乳沟相互挤压、阴影与光泽（法线）。支持裸体以及由多个部件构成的服装（同时支持标准胸骨 j_mune_l/r 与 IVCS 系 iv_c_mune_l/r），也支持同一模型的两人并排分离。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/manmarurere/BreastSquish/main/repo.json",
+  "Author": "manmarurere",
+  "Updated": 1798646299,
+  "ApiLevel": 15
+ },
+ "AetherStrike.Plugin": {
+  "Name": {
+   "Original": "AetherStrike",
+   "Translated": "AetherStrike",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "First-person practice and private matches.",
+   "Translated": "第一人称练习与私人对战。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Open /astrike for practice, private matches and your local profile. Hold Tab in a match for scores. Native weapons require Penumbra. Internet rooms run the bundled Link helper and share positions and shots with the host.",
+   "Translated": "输入 /astrike 打开练习、私人对战和本地档案。对战中按住 Tab 查看比分。原生武器需要 Penumbra。互联网房间会运行内置的 Link 辅助程序，并与主机共享位置和射击信息。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Noxphyxia/AetherStrike-Releases/main/repo.json",
+  "Author": "Noxphyxia",
+  "Icon": "https://raw.githubusercontent.com/Noxphyxia/AetherStrike-Releases/main/icon.png",
+  "Updated": 1798650074,
+  "ApiLevel": 15
+ },
+ "DuckbillLedger": {
+  "Name": {
+   "Original": "DuckbillLedger",
+   "Translated": "DuckbillLedger",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "자동으로 적는 길 기록. 어디서 벌고 어디에 썼는지. (베타)",
+   "Translated": "自动记录金币流水。在哪里赚的、花在哪里。（测试版）",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "길이 어디서 들어오고 어디로 나갔는지 자동으로 기록해서 보여 줍니다. 직접 입력할 것은 없습니다. 첫 베타 버전입니다.\n\n• 현재 길과 기간별 수입·지출, 많이 번 곳과 많이 쓴 곳\n• 임무 보너스, 퀘스트 보상, 장터·NPC 매매, 텔레포, 장비 수리 등 출처 자동 구분\n• 길과 아이템이 바뀐 내역, 임무마다 한 줄로 묶어 보기\n• 출처별 합계, 기간 비교, 날짜별 그래프\n• 가방·장비함·집사 등에 가진 아이템과 보관 위치\n• 백업과 되돌리기, CSV 저장\n\n열기: /dbld 또는 /duckbillledger\n설정: /dbld config\n\n기록은 이 PC에만 저장하고 어디에도 보내지 않습니다. 접속 중인 캐릭터를 플러그인이 켜져 있는 동안만 기록하며, 설치하기 전의 내역은 알 수 없습니다.\n베타라서 이유를 찾지 못한 변화는 출처 모름이나 수량 변화로 보일 수 있습니다.\n한국 서버용, Dalamud API 15.\n대표 아이콘의 오리너구리는 AI 이미지 도구로 만든 그림입니다.",
+   "Translated": "自动记录并显示金币从哪里来、到哪里去。无需手动输入。首个测试版本。\n\n• 当前金币与各时间段的收入、支出，赚得最多和花得最多的地方\n• 自动区分任务奖励、任务报酬、市场与 NPC 交易、传送、装备修理等来源\n• 金币和物品变动记录，按任务合并为一行查看\n• 按来源汇总、时间段对比、按日期图表\n• 背包、装备箱、雇员等处持有的物品及存放位置\n• 备份与还原、保存 CSV\n\n打开：/dbld 或 /duckbillledger\n设置：/dbld config\n\n记录仅保存在本机，不会发送到任何地方。插件开启期间仅记录当前登录角色，无法得知安装前的记录。\n由于是测试版，无法查明原因的变化可能显示为来源未知或数量变化。\n仅限韩服，Dalamud API 15。\n代表图标中的鸭嘴兽由 AI 图像工具生成。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillRepo/main/pluginmaster.json",
+  "Author": "PlatyDuckbill",
+  "Icon": "https://raw.githubusercontent.com/PlatyDuckbill/DuckbillLedger/v0.1.0.0/assets/duckbillledger-icon.png",
+  "Updated": 1798647970,
+  "ApiLevel": 15
+ },
+ "CtrlClickTryOn": {
+  "Name": {
+   "Original": "Ctrl+Click Try On",
+   "Translated": "Ctrl+Click Try On",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Ctrl+Click gear to try it on.",
+   "Translated": "按住 Ctrl 点击装备即可试穿。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Hold Ctrl and left-click a piece of equipment, or an item link in chat, to open it in the Try On window. Ctrl+Click it there to remove it.",
+   "Translated": "按住 Ctrl 并左键点击一件装备，或聊天框中的物品链接，即可在试穿窗口中打开它。在试穿窗口中按住 Ctrl 点击它即可移除。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Radvo/CtrlClickTryOn/main/repo.json",
+  "Author": "Radvo",
+  "Updated": 1798583110,
+  "ApiLevel": 15
+ },
+ "PluginControl": {
+  "Name": {
+   "Original": "Plugin Control",
+   "Translated": "Plugin Control",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Verwaltet deine Plugins an einem Ort: ein Reiter je Plugin mit den wichtigsten Schaltern / Manage your plugins in one place: one tab per plugin with the main switches",
+   "Translated": "在一个地方管理你的插件：每个插件一个标签页，包含主要开关",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Verwaltet deine Plugins an einem Ort: ein Reiter je Plugin mit den wichtigsten Schaltern\n\nEN: Manage your plugins in one place: one tab per plugin with the main switches\n\nBefehle / Commands: /plugincontrol",
+   "Translated": "在一个地方管理你的插件：每个插件一个标签页，包含主要开关\n\n命令：/plugincontrol",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/repo.json",
+  "Author": "R3BLY5",
+  "Icon": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/icon.png",
+  "Updated": 1798587802,
+  "ApiLevel": 15
+ },
+ "DistantSeasKR": {
+  "Name": {
+   "Original": "Distant Seas (KR)",
+   "Translated": "Distant Seas (KR)",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "먼바다 낚시 도우미",
+   "Translated": "远洋钓鱼助手",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "먼바다 낚시용 미끼 추천, 항해 기록, 업적 진행도 추적, 전 세계 순위표를 제공합니다.\n\n아이콘 출처: Mutant Standard",
+   "Translated": "提供远洋钓鱼用的鱼饵推荐、航行记录、成就进度追踪和全球排行榜。\n\n图标来源：Mutant Standard",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/redraker/DalamudPlugins/main/pluginmaster.json",
+  "Author": "NotNite",
+  "Icon": "https://raw.githubusercontent.com/NotNite/DistantSeas/main/Data/icon.png",
+  "Updated": 1798609221,
+  "ApiLevel": 15
+ },
+ "InventoryToolsKR": {
+  "Name": {
+   "Original": "Allagan Tools (KR)",
+   "Translated": "Allagan Tools (KR)",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "캐릭터와 집사의 보유 아이템을 한 번에 검색하세요.",
+   "Translated": "一次搜索角色和管家的持有物品。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "소지품과 보관 위치를 검색하고 아이템 획득처와 장터 가격을 확인할 수 있습니다.",
+   "Translated": "可以搜索背包和存放位置，并查看物品获取途径和市场价格。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/redraker/DalamudPlugins/main/pluginmaster.json",
+  "Author": "Critical_Impact",
+  "Icon": "https://raw.githubusercontent.com/Critical-Impact/InventoryTools/main/InventoryTools/Images/icon.png",
+  "Updated": 1798607600,
+  "ApiLevel": 15
+ },
+ "Whetstone": {
+  "Name": {
+   "Original": "Whetstone",
+   "Translated": "Whetstone",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Make a relic weapon, one task at a time.",
+   "Translated": "一次一个任务地制作一把 relic 武器。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Whetstone guides you through a relic weapon one task at a time: what to do now, where to go and what comes next.\n\n• Guides for all six series, from A Relic Reborn to Phantom Weapons.\n• The weapon of every step in 3D, and a button to try it on.\n• A tracker for the relics of every job.\n• A shopping list for the relics you're working on.\n• An overlay that counts for you while you play and tells you when you have enough.\n\nWhetstone is still being tested. Where it can't see how far you are, it asks you.\n\nOpen with /whetstone.",
+   "Translated": "磨鳞训练场一次一个任务地引导你制作 relic 武器：现在该做什么、去哪里以及接下来是什么。\n\n• 全部六个系列的指南，从 A Relic Reborn 到幻境武器。\n• 每个步骤武器的 3D 模型，以及一个试穿按钮。\n• 每个职业 relic 的追踪器。\n• 你正在制作的 relic 的购物清单。\n• 一个在你游玩时为你计数的悬浮窗，并在数量足够时告诉你。\n\n磨鳞训练场仍在测试中。在它无法看到你的进度时，它会询问你。\n\n使用 /whetstone 打开。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/pluginmaster.json",
+  "Author": "Renomaly",
+  "Icon": "https://raw.githubusercontent.com/Renomaly/Renomaly-Plugins/main/icons/whetstone.png",
+  "Updated": 1798596021,
+  "ApiLevel": 15
+ },
+ "CraftPilot": {
+  "Name": {
+   "Original": "CraftPilot",
+   "Translated": "CraftPilot",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Pick an item and a quantity; CraftPilot gathers, goes to the inn and crafts it with Vulcan.",
+   "Translated": "选择一个物品和数量；CraftPilot 会采集、前往旅馆并使用 Vulcan 制作。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Controller over GatherBuddy Reborn's Automation IPC (Vulcan + AutoGather) and Lifestream. Inn-only crafting. UI theme adapted from Artisan (BSD-3-Clause).",
+   "Translated": "通过 GatherBuddy Reborn 的 Automation IPC（Vulcan + AutoGather）和 Lifestream 进行控制。仅限旅馆内制作。UI 主题改编自 Artisan（BSD-3-Clause）。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/rubixxfreeze/CraftPilot/main/repo.json",
+  "Author": "rubixxfreeze",
+  "Updated": 1798637397,
+  "ApiLevel": 15
+ },
+ "Whisperglass": {
+  "Name": {
+   "Original": "Whisperglass",
+   "Translated": "Whisperglass",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "An elegant roleplay companion for chat tracking, scene recording, searchable history, and personalized alerts.",
+   "Translated": "优雅的角色扮演聊天追踪、场景记录、可搜索历史和个性化提醒伴侣。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Whisperglass brings your roleplay conversations together in one beautifully customizable interface. Follow multiple characters, pin conversations, record scenes, and rediscover past encounters through a searchable local archive.\n\nFeaturing personalized keyword alerts, custom sounds, character styling, bookmarks, private notes, IC/OOC filtering, and seamless Snooper history imports.\n\nYour conversations remain stored locally, with built-in backup and recovery tools.\n\nEvery whisper preserved. Every story remembered.",
+   "Translated": "Whisperglass 将你的角色扮演对话汇集到一个可精美自定义的界面中。关注多个角色、置顶对话、记录场景，并通过可搜索的本地档案重新发现过去的相遇。\n\n提供个性化关键词提醒、自定义声音、角色样式、书签、私人笔记、IC/OOC 过滤，以及无缝导入 Snooper 历史记录。\n\n你的对话保存在本地，并内置备份和恢复工具。\n\n每一条密语都被保留。每一个故事都被铭记。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/SableBluhsom/Whisperglass-Releases/main/repo.json",
+  "Author": "SableBluhsom",
+  "Updated": 1798644781,
+  "ApiLevel": 15
+ },
+ "EorzeaAdventure": {
+  "Name": {
+   "Original": "EorzeaAdventure",
+   "Translated": "EorzeaAdventure",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Senchi-2020/GPoseCam/main/repo.json",
+  "Author": "Senchi-2020",
+  "Icon": "https://cdn.jsdelivr.net/gh/Senchi-2020/GPoseCam@rel-20261231-002953/plugins/EorzeaAdventure/icon.png",
+  "Updated": 1798648203,
+  "ApiLevel": 15
+ },
+ "AkagiXIV": {
+  "Name": {
+   "Original": "AkagiXIV",
+   "Translated": "AkagiXIV",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Doman Mahjong with the Akagi AI and Doman yaku scoring.",
+   "Translated": "使用 Akagi AI 和国士无双役种计分的国士无双麻将。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Reads Doman Mahjong and suggests (or plays) the best move, using the Akagi neural net blended with Doman yaku/han values. Fork of MahjongXIV by kuchris, using the Akagi bot by shinkuan (Apache-2.0).",
+   "Translated": "读取国士无双麻将并建议（或执行）最佳出牌，使用 Akagi 神经网络并结合国士无双役种/番数。基于 kuchris 的 MahjongXIV 分支，使用 shinkuan 的 Akagi 机器人（Apache-2.0）。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/Krieger626/AkagiXIV/main/repo.json",
+  "Author": "Krieger626",
+  "Icon": "https://raw.githubusercontent.com/Krieger626/AkagiXIV/main/MahjongXiv/Images/Icon.png",
+  "Updated": 1798659268,
+  "ApiLevel": 15
+ },
+ "xivfdonline": {
+  "Name": {
+   "Original": "XIV FD Online",
+   "Translated": "XIV FD Online",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Get notified when friends come online or go offline.",
+   "Translated": "好友上线或下线时收到通知。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Notifies you when a friend comes online or goes offline. Your friends do not need to install anything.\n\nFriends on your current world are covered by the friend list. Friends on other worlds are looked up one by one, for the friend groups you choose in the settings (★ by default).\n\nThe plugin sends friend list requests automatically while you play. Use at your own risk. Slash command: /fdonline",
+   "Translated": "好友上线或下线时通知你。你的好友无需安装任何东西。\n\n当前服务器上的好友由好友列表覆盖。其他服务器上的好友会逐个查询，范围为你设置中选择的好友分组（默认 ★）。\n\n插件会在你游玩时自动发送好友列表请求。使用风险自负。命令：/fdonline",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/kuchris/DalamudPlugins/main/repo.json",
+  "Author": "kuchris",
+  "Updated": 1798615375,
+  "ApiLevel": 15
+ },
+ "TailTailor": {
+  "Name": {
+   "Original": "Tail Tailor",
+   "Translated": "Tail Tailor",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Cuts a neat hole for your tail into whatever you wear.",
+   "Translated": "在你穿的任何衣服上为尾巴剪出一个整齐的洞。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Makes a hole for your tail in tops and bottoms when you change gear, with a hem, piping, metal ring, stitches, studs or a ribbon bow around it. Fits itself to your tail, and size, position, shape and border can all be changed, also for single pieces. Needs Penumbra. Works together with Clothing Damage. Players paired with you in Lightless Sync or Sundouleia can see it too.",
+   "Translated": "更换装备时在上衣和下装上为尾巴开洞，洞口可带下摆、滚边、金属环、缝线、铆钉或丝带蝴蝶结。它会自动贴合你的尾巴，尺寸、位置、形状和边缘均可更改，也可针对单件装备设置。需要 Penumbra。可与 Clothing Damage 配合使用。在 Lightless Sync 或 Sundouleia 中与你配对的玩家也能看到。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/SkulledRabbit/FFXIVmods/main/repo.json",
+  "Author": "SkulledRabbit",
+  "Updated": 1798584900,
+  "ApiLevel": 15
+ },
+ "PluginManager": {
+  "Name": {
+   "Original": "插件管理器"
+  },
+  "Repo": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/main/pluginmaster.json",
+  "Author": "MuAi",
+  "Icon": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/880620cdd88762ac3bf6aabff2bef3d9afabc6f6/assets/PluginManager/icon.png",
+  "Updated": 1798653227,
+  "ApiLevel": 15
+ },
+ "Pawmarks": {
+  "Name": {
+   "Original": "Pawmarks",
+   "Translated": "Pawmarks",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Waymarks for your raid, up as you walk in.",
+   "Translated": "进入副本时自动放置团队标点。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Enter a raid and Pawmarks puts up its waymarks from Em-Six's public FFXIVWaymarkPresets wiki.\n\nWhen a fight has more than one set, pick another from the dropdown. Your choice is remembered for next time. One button takes the waymarks down.\n\nWaymarks are shown to your whole party. Pawmarks never replaces waymarks someone else has put up unless you pick a set yourself.\n\nCommands:\n/pawmarks - open the window\n/pawmarks place - put the waymarks up now\n/pawmarks clear - take them down\n/pawmarks on | off | update | changelog",
+   "Translated": "进入副本后，Pawmarks 会根据 Em-Six 的公开 FFXIVWaymarkPresets wiki 放置标点。\n\n当一场战斗有多套标点时，可从下拉菜单中选择另一套。你的选择会被记住，供下次使用。一个按钮即可清除标点。\n\n标点会显示给整个小队。除非你自行选择一套标点，否则 Pawmarks 绝不会替换他人已放置的标点。\n\n命令：\n/pawmarks - 打开窗口\n/pawmarks place - 立即放置标点\n/pawmarks clear - 清除标点\n/pawmarks on | off | update | changelog",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/ventechxiv/DalamudPlugins/main/repo.json",
+  "Author": "ventechxiv",
+  "Updated": 1798649916,
+  "ApiLevel": 15
+ },
+ "Purrtrait": {
+  "Name": {
+   "Original": "Purrtrait",
+   "Translated": "Purrtrait",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Your portrait always works, on every job.",
+   "Translated": "你的肖像在所有职业上始终有效。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Change jobs and Purrtrait puts on the glamour plate your portrait was taken in, so the portrait is never reset for not matching your look.\n\nIt works out which plate belongs to which portrait by itself and links it to the gear set for you.\n\nThe window lists every gear set with a portrait and says in plain words whether it will work. If a portrait no longer fits any plate, one button saves it again in the look you are wearing.\n\nCommands:\n/purrtrait - open the window\n/purrtrait fix - put the right plate on now\n/purrtrait links - link every gear set to the plate its portrait needs\n/purrtrait on | off | changelog",
+   "Translated": "切换职业时，Purrtrait 会换上拍摄肖像时所用的幻化模板，因此肖像不会因外观不匹配而被重置。\n\n它会自行判断哪个模板属于哪个肖像，并为你将其关联到装备套装。\n\n窗口会列出每个带有肖像的装备套装，并用通俗的话说明它是否有效。如果某个肖像不再匹配任何模板，一个按钮即可用你当前的外观重新保存它。\n\n命令：\n/purrtrait - 打开窗口\n/purrtrait fix - 立即换上正确的模板\n/purrtrait links - 将每个装备套装关联到其肖像所需的模板\n/purrtrait on | off | changelog",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/ventechxiv/DalamudPlugins/main/repo.json",
+  "Author": "ventechxiv",
+  "Updated": 1798648920,
+  "ApiLevel": 15
+ },
+ "XelaForma": {
+  "Name": {
+   "Original": "Xela Forma",
+   "Translated": "Xela Forma",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Adjust your character's proportions with /xforma.",
+   "Translated": "使用 /xforma 调整角色比例。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Adjust torso, neck, leg and tail length independently. Save named presets and optionally carry proportions into GPose. Local character only. No Customize+ or Penumbra dependency.",
+   "Translated": "可分别调整躯干、颈部、腿部和尾巴的长度。保存命名预设，并可选将比例带入 GPose。仅限本地角色。不依赖 Customize+ 或 Penumbra。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/XelaShade/Xela-Forma/main/repo.json",
+  "Author": "XelaShade",
+  "Icon": "https://raw.githubusercontent.com/XelaShade/Xela-Forma/main/assets/icon.png",
+  "Updated": 1798585560,
+  "ApiLevel": 15
+ },
+ "MitTimelineCN": {
+  "Name": {
+   "Original": "药丸减伤"
+  },
+  "Repo": "https://raw.githubusercontent.com/YaoWan-ART/mit-timeline-cn/main/repo.json",
+  "Author": "YaoWan",
+  "Updated": 1798654196,
+  "ApiLevel": 15
+ },
+ "ARafiReborn": {
+  "Name": {
+   "Original": "A Rafi Reborn",
+   "Translated": "A Rafi Reborn",
+   "Source": "ai"
+  },
+  "Punchline": {
+   "Original": "Turn your own Gallant Shepherd into Rafi.",
+   "Translated": "将你自己的勇敢牧羊犬变成 Rafi。",
+   "Source": "ai"
+  },
+  "Description": {
+   "Original": "Summon Tiny Rat and open /rafi to show Rafi with Royal Hound motion through Penumbra.",
+   "Translated": "召唤小松鼠并打开 /rafi，通过 Penumbra 以王家猎犬的动作显示 Rafi。",
+   "Source": "ai"
+  },
+  "Repo": "https://raw.githubusercontent.com/zw5dwv5j8t-cell/a-rafi-reborn/testing/repo.json",
+  "Author": "Hani",
+  "Updated": 1798654076,
   "ApiLevel": 15
  }
 }
